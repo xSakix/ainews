@@ -26,3 +26,9 @@ No major provider released a new model or major model version today, so Releases
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-29-november-2026.md`. Top stories: the Claude capability-limit dispute, the list-price cost of a multi-agent painting, GigaChat 3.5 Omni, malicious GGUF files and Trainium3 serving economics. The five primary-source pages were opened; the painting page was unavailable to the fetch service, so its figures remain attributed to the author and the checked briefing. Paywalled and headline-only claims remain labelled.
+## Translation notes
+
+`content/posts/ai-daily-digest-for-29-november-2026.sk.md`: ok: 10 headings, 115 paragraphs and 84 source URLs match ai-daily-digest-for-29-november-2026.md
+
+`content/posts/the-agent-could-fix-what-it-failed-to-detect.sk.md`: ok: 6 headings, 26 paragraphs, 3 list items and 3 source URLs match the-agent-could-fix-what-it-failed-to-detect.md
+

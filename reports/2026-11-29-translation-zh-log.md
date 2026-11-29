@@ -5,3 +5,6 @@ Skipped: the digest identifies a vulnerable project and how to access a private 
 
 ## the-agent-could-fix-what-it-failed-to-detect.zh.md (missing)
 ok: 6 headings, 26 paragraphs, 3 list items and 3 source URLs match the-agent-could-fix-what-it-failed-to-detect.md
+
+## can-users-tell-a-claude-limit-from-sabotage.zh.md (missing)
+ok: 5 headings, 15 paragraphs, 3 list items and 3 source URLs match can-users-tell-a-claude-limit-from-sabotage.md

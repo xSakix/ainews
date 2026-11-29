@@ -22,3 +22,7 @@ Tension 2 — malicious GGUF files: the files looked like ordinary model weights
 Tension 2 — Trainium3: AWS's chip has far less peak dense FP4 compute than GB300, while SemiAnalysis's pricing assumptions give it a better serving margin at the tested interactivity level (https://newsletter.semianalysis.com/p/trainium3-inferencex ; https://www.nvidia.com/en-us/data-center/gb300-nvl72/).
 
 No major provider released a new model or major model version today, so Releases has one top-story slot. All five required slots are filled.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-29-november-2026.md`. Top stories: the Claude capability-limit dispute, the list-price cost of a multi-agent painting, GigaChat 3.5 Omni, malicious GGUF files and Trainium3 serving economics. The five primary-source pages were opened; the painting page was unavailable to the fetch service, so its figures remain attributed to the author and the checked briefing. Paywalled and headline-only claims remain labelled.

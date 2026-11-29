@@ -1,0 +1,7 @@
+# French edition log — 29 November 2026
+
+## ai-daily-digest-for-29-november-2026.fr.md (missing)
+Skipped: the digest identifies a vulnerable project and how to access a private credential.
+
+## the-agent-could-fix-what-it-failed-to-detect.fr.md (missing)
+ok: 6 headings, 26 paragraphs, 3 list items and 3 source URLs match the-agent-could-fix-what-it-failed-to-detect.md

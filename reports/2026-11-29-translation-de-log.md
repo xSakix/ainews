@@ -8,3 +8,6 @@ ok: 6 headings, 26 paragraphs, 3 list items and 3 source URLs match the-agent-co
 
 ## can-users-tell-a-claude-limit-from-sabotage.de.md (missing)
 ok: 5 headings, 15 paragraphs, 3 list items and 3 source URLs match can-users-tell-a-claude-limit-from-sabotage.md
+
+## Run summary
+29 November edition: translated 2 (missing 2 / stale 0 / backlog 0). Skipped 1 digest containing details of credential exposure. Recent queue left: 5. Backlog left: 93.

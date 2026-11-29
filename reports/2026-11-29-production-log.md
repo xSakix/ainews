@@ -32,3 +32,7 @@ Published `content/posts/ai-daily-digest-for-29-november-2026.md`. Top stories: 
 
 `content/posts/the-agent-could-fix-what-it-failed-to-detect.sk.md`: ok: 6 headings, 26 paragraphs, 3 list items and 3 source URLs match the-agent-could-fix-what-it-failed-to-detect.md
 
+## LinkedIn edition
+
+`content/linkedin/2026-11-29.sk.md`: Anthropic odmietol, že Claude trénuje na sabotáž. Päť top stories a osem ďalších položiek; validácia prešla bez problémov.
+

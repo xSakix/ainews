@@ -8,3 +8,6 @@ ok: 6 headings, 22 paragraphs, 5 list items and 5 source URLs match the-model-kn
 
 ## googles-introductory-gemini-4-prices-double-on-1-december.zh.md (missing)
 ok: 5 headings, 11 paragraphs, 5 list items and 5 source URLs match googles-introductory-gemini-4-prices-double-on-1-december.md
+
+## Run summary
+30 November edition: translated 2 (missing 2 / stale 0 / backlog 0). Skipped 1 digest containing details of policy-record forgery. Recent queue left: 5. Backlog left: 112.

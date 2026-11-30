@@ -31,3 +31,7 @@ No major provider released a new model or major model version today, so Releases
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-30-november-2026.md`. Top stories: Gemini 4 repricing, the Texas construction-labour shift, the US offshore chip-access rule, Sophon-Realtime, vLLM's NVMe KV-cache test and NHS administration pilots. All six top-story sources were opened; CNBC blocked direct retrieval, so those stories retain the briefings' tier-one reporting and vendor/analyst caveats. Strict validation passed.
+
+## Translation notes
+
+content/posts/ai-daily-digest-for-30-november-2026.sk.md: ok: 12 headings, 121 paragraphs and 91 source URLs match ai-daily-digest-for-30-november-2026.md

@@ -1,0 +1,7 @@
+# German edition log — 30 November 2026
+
+## ai-daily-digest-for-30-november-2026.de.md (missing)
+Skipped: the PolicyGate item describes how to forge policy records accepted by a verifier.
+
+## the-model-knew-the-word-but-could-not-say-it.de.md (missing)
+ok: 6 headings, 22 paragraphs, 5 list items and 5 source URLs match the-model-knew-the-word-but-could-not-say-it.md

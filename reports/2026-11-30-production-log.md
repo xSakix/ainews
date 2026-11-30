@@ -27,3 +27,7 @@ Tension 2 — Antigravity: a measured 4x quota multiplier for custom agents agai
 Tension 2 — Rocket: an earlier target of $20–25 million in annual recurring revenue against the service winding down within a year (https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/).
 
 No major provider released a new model or major model version today, so Releases has one top-story slot. The sixth place went to a third economy-and-work item, following the profile's slot rules.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-30-november-2026.md`. Top stories: Gemini 4 repricing, the Texas construction-labour shift, the US offshore chip-access rule, Sophon-Realtime, vLLM's NVMe KV-cache test and NHS administration pilots. All six top-story sources were opened; CNBC blocked direct retrieval, so those stories retain the briefings' tier-one reporting and vendor/analyst caveats. Strict validation passed.

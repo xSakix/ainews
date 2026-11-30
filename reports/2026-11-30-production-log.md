@@ -36,3 +36,7 @@ Published `content/posts/ai-daily-digest-for-30-november-2026.md`. Top stories: 
 
 content/posts/ai-daily-digest-for-30-november-2026.sk.md: ok: 12 headings, 121 paragraphs and 91 source URLs match ai-daily-digest-for-30-november-2026.md
 content/posts/the-model-knew-the-word-but-could-not-say-it.sk.md: ok: 6 headings, 22 paragraphs, 5 list items and 5 source URLs match the-model-knew-the-word-but-could-not-say-it.md
+
+## LinkedIn edition
+
+content/linkedin/2026-11-30.sk.md: Google zdvojnásobí ceny Gemini 4 Carbon a Argon. All six top stories, followed by eight further items; strict validation passed.

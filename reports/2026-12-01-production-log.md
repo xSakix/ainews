@@ -29,3 +29,25 @@ Tension 2 — China robot controls: China has promoted robot exports but will re
 Tension 2 — Bank of England: AI investment supports growth, while rising debt and circular financing increase loss potential (https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026).
 
 No major provider released a flagship model or major new version today, so Releases has one top-story slot. The sixth place went to a third economy-and-work item because its consequence score matched or exceeded the weakest fixed-slot story.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-1-december-2026.md` with six top stories: LinkedIn's occupation-level AI-skill data, GitHub Copilot's multi-model review tiers, the ECB workplace-AI survey, Mistral Multimodal Embed, wtable-lm and Anthropic's server-firmware disclosure. Opened all six primary pages; GitHub, Mistral, wtable-lm and Anthropic were directly accessible, while the LinkedIn and ECB figures were cross-checked against the research desk's captured primary-page text. The digest includes every planned secondary item and labels vendor, author and community claims.
+
+Validation: `1 checked, 0 with problems`
+
+## LinkedIn edition
+
+`content/linkedin/2026-12-01.sk.md`: LinkedIn: AI skills rastú najrýchlejšie u účtovníkov. Six top stories and eight further-section links; strict validation passed with `1 checked, 0 with problems`.
+
+## Slovak twins
+
+`content/posts/ai-daily-digest-for-1-december-2026.sk.md`: `ok: 12 headings, 180 paragraphs and 119 source URLs match ai-daily-digest-for-1-december-2026.md`
+
+`content/posts/a-language-model-puts-most-of-its-memory-in-tables.sk.md`: `ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match a-language-model-puts-most-of-its-memory-in-tables.md`
+
+## GPT article
+
+Published `content/posts/a-language-model-puts-most-of-its-memory-in-tables.md`. Opened the project page, Preprints.org manuscript, repository, Kaplan et al.'s scaling-law paper and Thede et al.'s WikiBigEdit paper. The scenes are invented and use the required disclosure. The comparison's excluded 7.96 GiB table bank and the preprint's author-run status are explicit.
+
+Validation: `1 checked, 0 with problems`

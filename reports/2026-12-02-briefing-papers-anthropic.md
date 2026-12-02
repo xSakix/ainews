@@ -78,7 +78,6 @@ Consequence and society
 Agents, methods and open releases
 - DR Tulu 2 (Ai2, 1 Dec 2026): a 4B open deep-research agent trained in simulated search environments sets state of the art among open agents on 9 of 10 benchmarks, 9.7 points above Tongyi DeepResearch with a summariser on average; search API cost in training was $17.52 in simulation against $4,548 on the live web. Weights, code, data and environments are released; the figures are Ai2's own comparisons. Source: https://allenai.org/blog/dr-tulu2
 - LoopTitan: a careful negative result. With matched non-revisit controls, reusing layer parameters across depths in a looped mixture-of-experts "buys almost nothing"; most of the reported gain comes from network shape and the rest from residual scale (which acts as a lower learning rate on revisited layers). 17 pretrained models are released and the experiment log is public with pre-registered predictions; this is a phase-1 report. Source: https://arxiv.org/abs/2611.34821
-- Mixture-of-Loops Transformer (same looped-transformer thread as LoopTitan): reuses keys and values as memory across loops, with a variant that allows single-traversal decoding beyond the training loop horizon. The abstract gives no headline number. Source: https://arxiv.org/abs/2611.34923
 - Coding agents are zero-shot coordinators: an LLM plus an off-the-shelf coding harness writes policies as code, refined by self-play, and reaches state of the art on Overcooked V2 and Yokai, and with shared natural-language conventions beats baselines in cross-play with the Will-Hanabi bot. Code is released (https://shshnkreddy.github.io/coding-agent-zsc). Source: https://arxiv.org/abs/2611.37528
 - Month-long autoresearch with humans steering: Praxist-RA raised the Virtual Cell Challenge 2026 official validation score from 0.1041 to 0.2342 over a month, with a learned local proxy for the rationed grader rising in correlation from 0.24 to about 0.8; interpreting results helped more than proposing methods. Final test ranking is cut off in the abstract. Source: https://arxiv.org/abs/2611.37759
 - CARE (concept directions): decomposes a concept direction into a shared part plus an environment-specific residual so it transfers across prompt styles and datasets; code at https://github.com/blei-lab/care. Source: https://arxiv.org/abs/2611.40128
@@ -146,7 +145,6 @@ https://arxiv.org/abs/2611.38336
 https://arxiv.org/abs/2611.40350
 https://allenai.org/blog/dr-tulu2
 https://arxiv.org/abs/2611.34821
-https://arxiv.org/abs/2611.34923
 https://shshnkreddy.github.io/coding-agent-zsc
 https://arxiv.org/abs/2611.37528
 https://arxiv.org/abs/2611.37759
@@ -157,4 +155,4 @@ https://arxiv.org/abs/2611.37934
 https://arxiv.org/abs/2611.35765
 https://arxiv.org/abs/2611.41186
 
-Total sources: 55
+Total sources: 54

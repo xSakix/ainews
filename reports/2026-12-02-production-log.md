@@ -31,3 +31,9 @@ Amazon, a major cloud provider but not one of the profile's named major model pr
 Published `content/posts/ai-daily-digest-for-2-december-2026.md`. Opened the primary sources for all six top stories: the Kalibrate complaint coverage, Requesty's cache analysis, Amazon Ergo's model card, OpenAI's pricing page, Nod's repository and IBM's CUGA write-up. The OpenAI pooling details beyond the pricing-page sentence remain secondary-source reporting and are labelled as such. Reddit was unavailable.
 
 Validation: `1 checked, 0 with problems`
+
+## Translation notes
+
+content/posts/ai-daily-digest-for-2-december-2026.sk.md: ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-december-2026.md
+
+content/posts/ai2-trained-a-research-agent-without-the-live-web.sk.md: ok: 6 headings, 22 paragraphs, 4 list items and 4 source URLs match ai2-trained-a-research-agent-without-the-live-web.md

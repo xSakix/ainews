@@ -37,3 +37,7 @@ Validation: `1 checked, 0 with problems`
 content/posts/ai-daily-digest-for-2-december-2026.sk.md: ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-december-2026.md
 
 content/posts/ai2-trained-a-research-agent-without-the-live-web.sk.md: ok: 6 headings, 22 paragraphs, 4 list items and 4 source URLs match ai2-trained-a-research-agent-without-the-live-web.md
+
+## LinkedIn edition
+
+content/linkedin/2026-12-02.sk.md: Vodiči žalujú šesť sietí pre ceny určované pomocou AI. Six top stories in digest order and eight further-section items; strict validation passed.

@@ -25,3 +25,9 @@ Tension 2 — Ergo: Amazon calls the model open weight, while its licence forbid
 Tension 2 — Weli: the startup says Opus handled $984 of about $1,280 in daily model spend, while Anthropic suspended access without a completed appeal (https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ ; https://news.ycombinator.com/item?id=50716345).
 
 Amazon, a major cloud provider but not one of the profile's named major model providers, released Ergo. The Releases slot therefore has one top story. A third economy-and-work story filled the remaining place.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-2-december-2026.md`. Opened the primary sources for all six top stories: the Kalibrate complaint coverage, Requesty's cache analysis, Amazon Ergo's model card, OpenAI's pricing page, Nod's repository and IBM's CUGA write-up. The OpenAI pooling details beyond the pricing-page sentence remain secondary-source reporting and are labelled as such. Reddit was unavailable.
+
+Validation: `1 checked, 0 with problems`

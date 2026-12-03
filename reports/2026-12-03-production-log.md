@@ -25,3 +25,9 @@ Tension 2 — MolmoWeb 2: Ai2 reports its 27B agent ahead of Claude Opus 4.6 on 
 Tension 2 — AISI: frontier agents solve harder tasks while visible reasoning and action-only monitoring weaken (https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor ; https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems).
 
 Google, a major provider, released Gemini 4 Live and Live Translate, so the Releases slot has two stories. The selection keeps six stories and leaves all fixed slots filled.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-3-december-2026.md`. Opened the primary sources for all six top stories: the ServiceNow report, Indeed analysis, Google Gemini 4 Live announcement, Ai2 MolmoWeb 2 release, Warpspec write-up and Amber Eye report. Warpspec's page was fetched directly after the browsing service failed to open it. Reddit was unavailable.
+
+Validation: `1 checked, 0 with problems`

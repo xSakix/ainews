@@ -36,3 +36,7 @@ Validation: `1 checked, 0 with problems`
 
 - `content/posts/ai-daily-digest-for-3-december-2026.sk.md`: `ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md`
 - `content/posts/a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.sk.md`: `ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.md`
+
+## LinkedIn edition
+
+content/linkedin/2026-12-03.sk.md: ServiceNow vďaka AI nemuselo prijať 9 500 ľudí. Six top stories in digest order and eight further items; strict validation passed.

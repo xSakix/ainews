@@ -31,3 +31,8 @@ Google, a major provider, released Gemini 4 Live and Live Translate, so the Rele
 Published `content/posts/ai-daily-digest-for-3-december-2026.md`. Opened the primary sources for all six top stories: the ServiceNow report, Indeed analysis, Google Gemini 4 Live announcement, Ai2 MolmoWeb 2 release, Warpspec write-up and Amber Eye report. Warpspec's page was fetched directly after the browsing service failed to open it. Reddit was unavailable.
 
 Validation: `1 checked, 0 with problems`
+
+## Translation notes
+
+- `content/posts/ai-daily-digest-for-3-december-2026.sk.md`: `ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md`
+- `content/posts/a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.sk.md`: `ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.md`

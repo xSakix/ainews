@@ -5,3 +5,9 @@ Skipped: reproduces the trigger for duplicate execution of an approved payment a
 
 ## three-billion-active-parameters-and-the-price-of-enough.nl.md (missing)
 ok: 4 headings, 20 paragraphs and 20 source URLs match three-billion-active-parameters-and-the-price-of-enough.md
+
+## one-approval-became-two-payments-after-an-agent-crash.nl.md (missing)
+Skipped: reproduces the trigger for duplicate execution of an approved payment across named frameworks.
+
+## agencies-warn-on-encryption-after-ai-disclosures.nl.md (missing)
+ok: 5 headings, 13 paragraphs, 10 list items and 10 source URLs match agencies-warn-on-encryption-after-ai-disclosures.md

@@ -1,6 +1,6 @@
 +++
 title = "Tri miliardy aktívnych parametrov a cena modelu, ktorý už stačí"
-slug = "tri-miliardy-aktivnych-parametrov-a-cena-modelu-ktory-uz-staci"
+slug = "tri-miliardy-aktivnych-parametrov-a-cena-modelu"
 description = "Alibaba vydala Qwen4-35B-A3B pod licenciou Apache 2.0. Svoju riedku architektúru novej generácie tak zmenšila do modelu, ktorý pri každom tokene aktivuje len tri miliardy parametrov. Na vývojárskych fórach aj v komunitách okolo lokálneho hardvéru táto novinka odklonila debatu od otázky, kto drží absolútne prvenstvo v benchmarkoch, k praktickejšej dileme: aký lacný a rýchly musí byť otvorený model pod vlastnou kontrolou, aby dvestodolárové predplatné v cloude prestalo dávať zmysel."
 tags = ["models", "community", "business"]
 date = 2026-12-04T06:00:00+01:00

@@ -25,3 +25,9 @@ Tension 2 — Call4Agents: all 140 default crash runs paid twice, while all 180 
 Tension 2 — DeepSeek local serving: the one-GPU headline depends on roughly 468 GiB of host RAM (https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 ; https://news.ycombinator.com/item?id=50751970).
 
 Alibaba/Qwen, a major provider, released a new model, so the Releases slot has two stories. All fixed slots are filled; the lead remains the highest-scoring economy-and-work story after applying the slot rule.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-4-december-2026.md`. Opened the primary sources for the six top stories: the Goldman report was inaccessible, the WSJ page exposed only its headline, the Qwen model card and UT post were inaccessible to the browsing service, while the Call4Agents leaderboard and Ai2 Molmo 3 post opened fully. Their briefing entries remain the basis where access failed. Reddit was unavailable.
+
+Validation: `1 checked, 0 with problems`

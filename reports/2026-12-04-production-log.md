@@ -31,3 +31,12 @@ Alibaba/Qwen, a major provider, released a new model, so the Releases slot has t
 Published `content/posts/ai-daily-digest-for-4-december-2026.md`. Opened the primary sources for the six top stories: the Goldman report was inaccessible, the WSJ page exposed only its headline, the Qwen model card and UT post were inaccessible to the browsing service, while the Call4Agents leaderboard and Ai2 Molmo 3 post opened fully. Their briefing entries remain the basis where access failed. Reddit was unavailable.
 
 Validation: `1 checked, 0 with problems`
+
+## Translation notes
+
+- `content/posts/ai-daily-digest-for-4-december-2026.sk.md`: `ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md`
+- `content/posts/one-approval-became-two-payments-after-an-agent-crash.sk.md`: `ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md`
+
+## LinkedIn edition
+
+`content/linkedin/2026-12-04.sk.md`: Goldman Sachs pripisuje AI 208 000 prepustení. Six top stories in digest order and eight further-section items; strict LinkedIn validation passed.

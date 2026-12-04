@@ -11,3 +11,6 @@ Skipped: gives the reproduction sequence for duplicate payments in named framewo
 
 ## agencies-warn-on-encryption-after-ai-disclosures.de.md (missing)
 ok: 5 headings, 13 paragraphs, 10 list items and 10 source URLs match agencies-warn-on-encryption-after-ai-disclosures.md
+
+## Run summary
+4 December edition: translated 2 (missing 2 / stale 0 / backlog 0). Skipped 2: the digest and the payment article both give the duplicate-payment reproduction sequence. Recent queue left: 9. Backlog left: 102.

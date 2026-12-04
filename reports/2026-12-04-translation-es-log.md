@@ -5,3 +5,9 @@ Skipped: gives the reproduction sequence for duplicate payments in named framewo
 
 ## three-billion-active-parameters-and-the-price-of-enough.es.md (missing)
 ok: 4 headings, 20 paragraphs and 20 source URLs match three-billion-active-parameters-and-the-price-of-enough.md
+
+## one-approval-became-two-payments-after-an-agent-crash.es.md (missing)
+Skipped: gives the reproduction sequence for duplicate payments in named frameworks.
+
+## agencies-warn-on-encryption-after-ai-disclosures.es.md (missing)
+ok: 5 headings, 13 paragraphs, 10 list items and 10 source URLs match agencies-warn-on-encryption-after-ai-disclosures.md

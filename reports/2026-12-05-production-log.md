@@ -37,3 +37,7 @@ Published `content/posts/ai-daily-digest-for-5-december-2026.md` with six top st
 content/posts/ai-daily-digest-for-5-december-2026.sk.md: ok: 11 headings, 61 paragraphs and 51 source URLs match ai-daily-digest-for-5-december-2026.md
 
 content/posts/the-hidden-cost-of-a-coding-agent-harness.sk.md: ok: 6 headings, 24 paragraphs, 4 list items and 4 source URLs match the-hidden-cost-of-a-coding-agent-harness.md
+
+## LinkedIn edition
+
+content/linkedin/2026-12-05.sk.md: AI používa viac než polovica pracovníkov eurozóny. Six top stories, eight further items; `Stručne` was dropped from the further-items list under the eight-section limit.

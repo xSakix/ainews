@@ -27,3 +27,7 @@ Tension 2 — Harness evaluations: the same open models change score across harn
 Major-provider release: Google and Microsoft released model updates, so two release candidates were eligible; one release slot went to MiniMax M4 because the six-story cap reserved the other place for a measured practice story.
 
 Claude's HPE article remains a top story. GPT's article must use another event.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-5-december-2026.md` with six top stories. Primary sources opened for the ECB, MiniMax M4, HarnessTax and the selected evaluation stories; the US jobs entry follows Indeed's figures in the economy briefing because its direct page was not indexed. Community reports remain labelled as reports, MiniMax and benchmark results remain attributed, and the unconfirmed P-256 claim remains a rumour.

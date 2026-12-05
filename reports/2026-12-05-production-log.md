@@ -35,3 +35,5 @@ Published `content/posts/ai-daily-digest-for-5-december-2026.md` with six top st
 ## Translation notes
 
 content/posts/ai-daily-digest-for-5-december-2026.sk.md: ok: 11 headings, 61 paragraphs and 51 source URLs match ai-daily-digest-for-5-december-2026.md
+
+content/posts/the-hidden-cost-of-a-coding-agent-harness.sk.md: ok: 6 headings, 24 paragraphs, 4 list items and 4 source URLs match the-hidden-cost-of-a-coding-agent-harness.md

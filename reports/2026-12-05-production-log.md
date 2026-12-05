@@ -31,3 +31,7 @@ Claude's HPE article remains a top story. GPT's article must use another event.
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-5-december-2026.md` with six top stories. Primary sources opened for the ECB, MiniMax M4, HarnessTax and the selected evaluation stories; the US jobs entry follows Indeed's figures in the economy briefing because its direct page was not indexed. Community reports remain labelled as reports, MiniMax and benchmark results remain attributed, and the unconfirmed P-256 claim remains a rumour.
+
+## Translation notes
+
+content/posts/ai-daily-digest-for-5-december-2026.sk.md: ok: 11 headings, 61 paragraphs and 51 source URLs match ai-daily-digest-for-5-december-2026.md

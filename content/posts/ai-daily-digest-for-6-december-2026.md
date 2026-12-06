@@ -50,7 +50,7 @@ Source: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
 
 ## Research
 
-**Models often answered the medical question asked without discovering the fact that determined urgency.** US Triage Bench contains 50 conversational cases reviewed by two emergency physicians, with deciding details withheld until the model asks. Across 4,500 conversations, flagship models gave unsafe advice in 20 to 45 percent under a one-line prompt and correctly handled 34 to 69 percent of patients who needed same-day care. Source: https://arxiv.org/abs/2612.06333
+**Models often answered the medical question asked without discovering the fact that determined urgency.** US Triage Bench contains 50 conversational cases reviewed by two emergency physicians, with deciding details withheld until the model asks. Across 4,500 conversations, flagship models gave unsafe advice in 20 to 48 percent under a one-line prompt and correctly handled 34 to 69 percent of patients who needed same-day care. Source: https://arxiv.org/abs/2612.04587
 
 **An Erasure Index found that supposedly forgotten facts returned in 16 to 31 percent of the steps needed to learn them from scratch.** The method compares LoRA relearning speed after unlearning with learning invented facts. On TOFU, 15 of 24 configurations that passed ordinary forgetting checks still relearned unusually fast at every seed. Source: https://arxiv.org/abs/2612.06259
 

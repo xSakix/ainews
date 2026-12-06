@@ -28,3 +28,5 @@ The joint cryptography statement scored highly but remains in `In brief`: an ear
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-6-december-2026.md` with five top stories. Opened primary sources for MMM-Bench, the BSC model cards, Qwen4 Basalt recipes and the agent-memory essay. The Challenger/OECD comparison remains attributed to the tracker and survey methods, the cryptography details remain explicitly unverifiable, and headline-only financial items stay labelled as such.
+
+Correction before Pass 2: the papers briefing's US Triage Bench title resolves to arXiv 2612.04587, not the provisional identifier copied into the plan. The digest source and unsafe-rate upper bound were corrected against the paper.

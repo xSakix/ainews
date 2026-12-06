@@ -34,3 +34,5 @@ Correction before Pass 2: the papers briefing's US Triage Bench title resolves t
 ## Translation notes
 
 `content/posts/ai-daily-digest-for-6-december-2026.sk.md`: ok: 10 headings, 55 paragraphs and 54 source URLs match `ai-daily-digest-for-6-december-2026.md`.
+
+`content/posts/the-medical-question-an-ai-forgets-to-ask.sk.md`: ok: 6 headings, 24 paragraphs, 4 list items and 4 source URLs match `the-medical-question-an-ai-forgets-to-ask.md`.

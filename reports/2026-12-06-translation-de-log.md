@@ -5,3 +5,6 @@ Skipped: the complete digest would republish a linked code-execution attack tool
 
 ## the-medical-question-an-ai-forgets-to-ask.de.md (missing)
 ok: 6 headings, 24 paragraphs, 4 list items and 4 source URLs match the-medical-question-an-ai-forgets-to-ask.md
+
+## employers-named-ai-in-20-992-job-cuts-as-payrolls-fell-6000.de.md (missing)
+ok: 5 headings, 13 paragraphs, 8 list items and 8 source URLs match employers-named-ai-in-20-992-job-cuts-as-payrolls-fell-6000.md

@@ -24,3 +24,7 @@ Tension 2 — Joint cryptography statement: the labs restrict access while quoti
 No major provider released a new model or major version today, so Releases receives one top-story slot.
 
 The joint cryptography statement scored highly but remains in `In brief`: an earlier article covered the same underlying event, and today's material development is preserved in the digest without displacing the fixed cross-section.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-6-december-2026.md` with five top stories. Opened primary sources for MMM-Bench, the BSC model cards, Qwen4 Basalt recipes and the agent-memory essay. The Challenger/OECD comparison remains attributed to the tracker and survey methods, the cryptography details remain explicitly unverifiable, and headline-only financial items stay labelled as such.

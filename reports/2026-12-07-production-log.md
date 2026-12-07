@@ -19,3 +19,7 @@ Tension 2 — small-business AI revenue: regular AI payers gained about $47,000 
 No major provider released a new model or major version today, so Releases receives one top-story slot.
 
 All fixed slots qualified. A third Economy and work story scored at least as high as the weakest fixed-slot story, so the digest uses six top stories.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-7-december-2026.md` with six top stories. Opened primary sources for the consumer-demand paper, CompTIA employment data, JPMorganChase report, Chronos-3, Anthropic honeytokens and oMLX. The consumer-demand source was corrected from Fortune to the NBER working paper, and the technology-employment item adds CompTIA's primary release. Paywalled market and robotaxi claims remain labelled as headline-level and unverified.

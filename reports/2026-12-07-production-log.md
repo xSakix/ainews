@@ -23,3 +23,11 @@ All fixed slots qualified. A third Economy and work story scored at least as hig
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-7-december-2026.md` with six top stories. Opened primary sources for the consumer-demand paper, CompTIA employment data, JPMorganChase report, Chronos-3, Anthropic honeytokens and oMLX. The consumer-demand source was corrected from Fortune to the NBER working paper, and the technology-employment item adds CompTIA's primary release. Paywalled market and robotaxi claims remain labelled as headline-level and unverified.
+
+## Translation notes
+
+content/posts/ai-daily-digest-for-7-december-2026.sk.md: ok: 10 headings, 133 paragraphs and 96 source URLs match ai-daily-digest-for-7-december-2026.md
+1 checked, 0 with problems
+
+content/posts/the-same-causal-problem-became-a-story.sk.md: ok: 5 headings, 22 paragraphs, 5 list items and 5 source URLs match the-same-causal-problem-became-a-story.md
+1 checked, 0 with problems

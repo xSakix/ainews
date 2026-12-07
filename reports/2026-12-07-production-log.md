@@ -31,3 +31,7 @@ content/posts/ai-daily-digest-for-7-december-2026.sk.md: ok: 10 headings, 133 pa
 
 content/posts/the-same-causal-problem-became-a-story.sk.md: ok: 5 headings, 22 paragraphs, 5 list items and 5 source URLs match the-same-causal-problem-became-a-story.md
 1 checked, 0 with problems
+
+## LinkedIn edition
+
+content/linkedin/2026-12-07.sk.md: Za veľkú AI službu platilo iba 2,9 % spotrebiteľov v USA. Six top stories and eight further items; strict validation passed.

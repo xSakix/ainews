@@ -1,0 +1,21 @@
+# Production log — 7 December 2026
+
+## Planning
+
+| Slot | Novelty | Consequence | Evidence | Tension | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Consumer AI retention | 2 | 2 | 2 | 1 | 2 | 9 | Consequence |
+| US tech hiring split | 1 | 2 | 2 | 1 | 2 | 8 | Consequence |
+| Small-business AI revenue | 1 | 2 | 2 | 2 | 2 | 9 | Consequence |
+| Chronos-3 | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Agent honeytokens | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| oMLX Qwen4 path | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Anthropic scenarios | 1 | 1 | 1 | 1 | 1 | 5 | Consequence |
+| BIS foreign-currency borrowing | 1 | 1 | 1 | 1 | 1 | 5 | Consequence |
+| Anything shutdown | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+
+Tension 2 — small-business AI revenue: regular AI payers gained about $47,000 in year one, while firms eight years or older and nonemployers showed no lasting significant gain: https://www.jpmorganchase.com/content/dam/jpmorganchase/institute/documents/small-business-and-ai-firm-performance.pdf and https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/scaling-up-estimating-small-business-financials-after-ai-use
+
+No major provider released a new model or major version today, so Releases receives one top-story slot.
+
+All fixed slots qualified. A third Economy and work story scored at least as high as the weakest fixed-slot story, so the digest uses six top stories.

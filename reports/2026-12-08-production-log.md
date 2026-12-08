@@ -29,3 +29,7 @@ Published `content/posts/ai-daily-digest-for-8-december-2026.md` with six top st
 ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-december-2026.md
 
 content/posts/the-model-remembered-russia-for-the-wrong-person.sk.md: ok: 6 headings, 23 paragraphs, 4 list items and 4 source URLs match the-model-remembered-russia-for-the-wrong-person.md
+
+## LinkedIn edition
+
+content/linkedin/2026-12-08.sk.md: Programátorskí agenti priniesli o 14 % viac projektov. Six top stories and eight further items; strict validation passed.

@@ -20,3 +20,7 @@ No major provider released a new model or major version today, so Releases recei
 
 A third Economy and work candidate scored above the weakest fixed-slot stories, so the digest uses six top stories. The Intuit account remains a full Economy and work item because Claude's article covers it, but the higher-scoring randomized trial, federal measurement review and task-force data fill the three economy slots.
 
+## Digest
+
+Published `content/posts/ai-daily-digest-for-8-december-2026.md` with six top stories. Opened the primary sources for the randomized trial, CRS measurement review, Revelio task-force analysis, Cohere Transcribe 2, NVlabs nanolize and Datadog Ephyra. The federal review supplies no causal employment estimate; Revelio and company benchmarks remain attributed to their publishers. Secondary, paywalled or headline-only claims are labelled in their items.
+

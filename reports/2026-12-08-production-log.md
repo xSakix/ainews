@@ -24,3 +24,7 @@ A third Economy and work candidate scored above the weakest fixed-slot stories, 
 
 Published `content/posts/ai-daily-digest-for-8-december-2026.md` with six top stories. Opened the primary sources for the randomized trial, CRS measurement review, Revelio task-force analysis, Cohere Transcribe 2, NVlabs nanolize and Datadog Ephyra. The federal review supplies no causal employment estimate; Revelio and company benchmarks remain attributed to their publishers. Secondary, paywalled or headline-only claims are labelled in their items.
 
+## Translation notes
+
+ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-december-2026.md
+

@@ -1,0 +1,22 @@
+# Production log — 8 December 2026
+
+## Planning
+
+| Slot | Novelty | Consequence | Substance | Tension | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Social-science coding-agent trial | 1 | 2 | 2 | 1 | 2 | 8 | Consequence |
+| Federal job measurement gap | 1 | 2 | 1 | 2 | 2 | 8 | Consequence |
+| Entry-level work task force | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| Cohere Transcribe 2 | 1 | 1 | 2 | 1 | 1 | 6 | Capability |
+| NVlabs nanolize | 1 | 1 | 2 | 1 | 1 | 6 | Practice |
+| Datadog Ephyra | 1 | 1 | 2 | 1 | 1 | 6 | Practice |
+| Intuit agent reorganization | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| Lyft six-engineer experiment | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Ling-3.2-flash weights | 1 | 1 | 2 | 0 | 1 | 5 | Capability |
+
+Tension 2 — federal job measurement gap: companies attributed 20,992 November cuts to AI, while CRS says no federal statistic can yet measure whether AI caused job changes: https://www.challengergray.com/blog/job-cuts-surge-to-71k-in-november-2026-hiring-plans-fall-to-lowest-ytd-since-2008/ and https://www.everycrsreport.com/reports/R49528.html
+
+No major provider released a new model or major version today, so Releases receives one top-story slot.
+
+A third Economy and work candidate scored above the weakest fixed-slot stories, so the digest uses six top stories. The Intuit account remains a full Economy and work item because Claude's article covers it, but the higher-scoring randomized trial, federal measurement review and task-force data fill the three economy slots.
+

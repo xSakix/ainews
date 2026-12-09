@@ -27,3 +27,7 @@ All required slots qualified. The two highest-scoring Economy and work candidate
 ## Digest
 
 Published `content/posts/ai-daily-digest-for-9-december-2026.md` with six top stories. Opened the primary sources for the entry-level software ladder, Anthropic cryptanalysis restriction and academic response, Nano Banana 3, Magenta RealTime 3, taskreceipt and the dwarf-planet search. Fortune and the Magenta model card were unavailable through the independent reader, so their top-story facts remain limited to the research briefing and vendor material. Strict validation passed.
+
+## GPT article
+
+Published `content/posts/the-model-knew-who-to-trust-and-followed-the-confident-voice.md`. Read the paper's introduction, setup, behavioural results, mechanistic analysis, intervention results and limitations, and checked its cited prior work on sycophancy, model-written evaluations and semantic entropy. The article uses the capability lens and is distinct from Claude's OpenRouter consequence article. Strict validation passed: `1 checked, 0 with problems`. It contains 1,295 words before references. Its illustrated opening and circular closing were compared with five recent English posts and did not duplicate their scenes or conclusions.

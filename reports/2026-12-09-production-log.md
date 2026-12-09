@@ -1,0 +1,25 @@
+# Production log — 9 December 2026
+
+## Planning
+
+| Slot | Novelty | Consequence | Substance | Tension | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Entry-level software ladder | 1 | 2 | 2 | 2 | 2 | 9 | Consequence |
+| Anthropic cryptanalysis restriction | 1 | 2 | 2 | 2 | 2 | 9 | Consequence |
+| Nano Banana 3 | 2 | 1 | 1 | 0 | 1 | 5 | Capability |
+| Magenta RealTime 3 | 2 | 1 | 2 | 0 | 1 | 6 | Capability |
+| taskreceipt | 1 | 1 | 2 | 1 | 1 | 6 | Practice |
+| Dwarf-planet search | 2 | 1 | 2 | 1 | 1 | 7 | Practice |
+| Canva AI relaunch | 1 | 2 | 1 | 2 | 2 | 8 | Consequence |
+| GitHub Copilot Fusion | 1 | 1 | 1 | 1 | 1 | 5 | Consequence |
+| SQLite 3.55.0 | 1 | 1 | 1 | 1 | 0 | 4 | Practice |
+
+Tension 2 — entry-level software ladder: overall developer employment kept growing while the share of postings asking for two years of experience or less fell from 19.3% to 14.1%: https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/ and https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/
+
+Tension 2 — Anthropic cryptanalysis restriction: Anthropic says safeguards should affect under 0.006% of Opus sessions, while a University of Michigan cryptographer says legitimate academic work is already being refused: https://claude.com/changelog/cyber-safeguards-cryptanalysis and https://web.eecs.umich.edu/~paulgrub/essay.html
+
+Tension 2 — Canva AI relaunch: Canva says AI delivery costs fell by more than 90%, while its first AI push did not fit a large freemium base and its growth forecast fell from 30% to 20%: https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/ and https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/
+
+Google, a major provider, released Nano Banana 3 today, so Releases receives two top-story slots.
+
+All required slots qualified. The two highest-scoring Economy and work candidates fill the two consequence slots; Canva remains the next candidate because the two release slots, one builder slot and one worth-reading slot fill the six-story maximum.

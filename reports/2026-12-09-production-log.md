@@ -36,6 +36,8 @@ Published `content/posts/the-model-knew-who-to-trust-and-followed-the-confident-
 
 - `content/posts/the-model-knew-who-to-trust-and-followed-the-confident-voice.sk.md`: `ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-knew-who-to-trust-and-followed-the-confident-voice.md`
 
+- `content/posts/ai-daily-digest-for-9-december-2026.sk.md`: `ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md`
+
 ## LinkedIn edition
 
 no Slovak digest yet

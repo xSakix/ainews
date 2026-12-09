@@ -23,3 +23,7 @@ Tension 2 — Canva AI relaunch: Canva says AI delivery costs fell by more than 
 Google, a major provider, released Nano Banana 3 today, so Releases receives two top-story slots.
 
 All required slots qualified. The two highest-scoring Economy and work candidates fill the two consequence slots; Canva remains the next candidate because the two release slots, one builder slot and one worth-reading slot fill the six-story maximum.
+
+## Digest
+
+Published `content/posts/ai-daily-digest-for-9-december-2026.md` with six top stories. Opened the primary sources for the entry-level software ladder, Anthropic cryptanalysis restriction and academic response, Nano Banana 3, Magenta RealTime 3, taskreceipt and the dwarf-planet search. Fortune and the Magenta model card were unavailable through the independent reader, so their top-story facts remain limited to the research briefing and vendor material. Strict validation passed.

@@ -41,3 +41,7 @@ Published `content/posts/the-model-knew-who-to-trust-and-followed-the-confident-
 ## LinkedIn edition
 
 no Slovak digest yet
+
+## LinkedIn edition
+
+content/linkedin/2026-12-09.sk.md: V USA klesol podiel ponúk pre začínajúcich vývojárov. Six top stories on software hiring, cryptography safeguards, image editing, live accompaniment, agent costs and the dwarf-planet candidate, followed by eight further items.

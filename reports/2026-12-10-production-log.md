@@ -17,3 +17,4 @@ One release slot. No new major-provider model. All four slots filled. The Coloss
 
 ## English digest
 Opened ADP Research, OpenAI's resource study, Black Forest Labs, Relecture's repository and recall-eval. Independent accuracy comparisons for Relecture were unavailable. The digest attributes the FLUX timing to the developer. Strict post check: 1 checked, 0 with problems.
+content/posts/ai-daily-digest-for-10-december-2026.sk.md: ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-december-2026.md

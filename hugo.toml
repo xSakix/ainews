@@ -16,6 +16,17 @@ enableRobotsTXT = true   # rendered from layouts/robots.txt
 [taxonomies]
   tag = "tags"
 
+# Daily digests are long and split into sections (Top stories, Releases,
+# Research, ...): give them an open table of contents at the top so readers
+# can jump straight to a section. Narrative articles stay without one.
+# The path glob matches every edition's copy of a digest.
+[[cascade]]
+  [cascade.params]
+    ShowToc = true
+    TocOpen = true
+  [cascade.target]
+    path = "/posts/*-digest-*"
+
 [pagination]
   pagerSize = 12
 

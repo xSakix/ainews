@@ -1,0 +1,16 @@
+# Production log — 10 December 2026
+
+All eight desks delivered. Reddit redirected to login. Video coverage rests on descriptions and chapters. The 8 December digest already covered the vLLM sleep results. Version-specific releases at previously used changelog URLs qualify as new events.
+
+| Candidate | Slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ADP payroll study | Economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| OpenAI resource accounting | Economy | 2 | 1 | 1 | 2 | 2 | 8 | Consequence |
+| FLUX video | Release | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| Relecture | Builder | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| recall-eval | Reading | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Ultra coding pilot | Access | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Colossus emissions | Economy | 2 | 1 | 1 | 1 | 1 | 6 | Consequence |
+| Paper Trail | Builder | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+
+One release slot. No new major-provider model. All four slots filled. The Colossus comparison refers to controls for the permanent turbines, not a finding that the temporary units violated their permit.

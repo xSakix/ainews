@@ -22,3 +22,4 @@ Opened Adobe earnings call, Anthropic Institute, Google, Ai2, DiffCI Core and Ep
 
 ## Translation notes
 content/posts/ai-daily-digest-for-11-december-2026.sk.md: ok: 10 headings, 146 paragraphs and 94 source URLs match ai-daily-digest-for-11-december-2026.md
+content/posts/the-test-diffci-skipped.sk.md: ok: 4 headings, 15 paragraphs, 4 list items and 4 source URLs match the-test-diffci-skipped.md

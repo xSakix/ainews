@@ -16,3 +16,6 @@ All eight desks supplied reports. Earlier coverage excluded the Claude async API
 
 Adobe's growing subscription sales against flat Creativity guidance: https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm and https://www.fool.com/earnings/call-transcripts/2026/12/10/adobe-adbe-q4-2026-earnings-call-transcript/.
 Google released Gemini Transcribe, opening two release slots. Olmo is a preview. All slots filled.
+
+## Digest
+Opened Adobe earnings call, Anthropic Institute, Google, Ai2, DiffCI Core and Epoch AI. The SEC Adobe exhibit was unavailable through the web reader. Used the earnings transcript. The DiffCI timing subset had no failing tests. Olmo post-training was in progress. Arizona and UK grid figures available only in headlines. Strict validation passed.

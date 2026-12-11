@@ -19,3 +19,6 @@ Google released Gemini Transcribe, opening two release slots. Olmo is a preview.
 
 ## Digest
 Opened Adobe earnings call, Anthropic Institute, Google, Ai2, DiffCI Core and Epoch AI. The SEC Adobe exhibit was unavailable through the web reader. Used the earnings transcript. The DiffCI timing subset had no failing tests. Olmo post-training was in progress. Arizona and UK grid figures available only in headlines. Strict validation passed.
+
+## Translation notes
+content/posts/ai-daily-digest-for-11-december-2026.sk.md: ok: 10 headings, 146 paragraphs and 94 source URLs match ai-daily-digest-for-11-december-2026.md

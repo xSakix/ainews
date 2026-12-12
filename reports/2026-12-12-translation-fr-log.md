@@ -5,3 +5,6 @@ ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-
 
 ## four-agents-had-every-clue-and-still-needed-the-board.fr.md (missing)
 ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-had-every-clue-and-still-needed-the-board.md
+
+## 286-of-429-texas-data-centers-seeking-power-had-no-customer.fr.md (missing)
+ok: 5 headings, 14 paragraphs, 5 list items and 5 source URLs match 286-of-429-texas-data-centers-seeking-power-had-no-customer.md

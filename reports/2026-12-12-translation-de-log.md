@@ -24,3 +24,6 @@ ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-d
 
 ## why-a-coding-agent-loses-the-verdict-of-a-code-review.de.md (missing)
 ok: 4 headings, 12 paragraphs, 4 list items and 4 source URLs match why-a-coding-agent-loses-the-verdict-of-a-code-review.md
+
+## a-satellite-measured-the-gas-plant-behind-colossus-2.de.md (missing)
+ok: 4 headings, 13 paragraphs, 9 list items and 9 source URLs match a-satellite-measured-the-gas-plant-behind-colossus-2.md

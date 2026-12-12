@@ -1,0 +1,18 @@
+# Production log — 12 December 2026
+
+All eight desks supplied briefings. Checked source matches and the last 14 days of titles. Omitted previously published ZAYA, async tools, DSpark, vLLM sleep and the Lovable and Cognition interviews. The ERCOT customer figures extend the earlier grid-queue story. The cache tariff applies specifically to writes. Unverified headlines were excluded. Video coverage rests on descriptions and chapters.
+
+| Topic | Slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| ERCOT customer disclosures | Economy | 2 | 2 | 2 | 1 | 2 | 9 | Consequence |
+| GPT-6.3 Astra | Release | 2 | 2 | 1 | 1 | 2 | 8 | Capability |
+| Gemini cache fee | Economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Inkling base weights | Release | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Trio live inference | Builder | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Shared agent boards | Reading | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Copilot counting change | Economy | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Agent verification workload | Economy | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Memory revision | Research | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+
+ERCOT’s facilities seeking power and their reported customer commitments: https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf and https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf.
+OpenAI released a major model, filling two release slots. All editorial slots filled.

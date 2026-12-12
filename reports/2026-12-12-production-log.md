@@ -25,3 +25,6 @@ Correction during feature reporting: the 60-question HiddenBench trial divided 6
 ## Translation notes
 content/posts/ai-daily-digest-for-12-december-2026.sk.md: ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-december-2026.md
 content/posts/four-agents-had-every-clue-and-still-needed-the-board.sk.md: ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-had-every-clue-and-still-needed-the-board.md
+
+## LinkedIn edition
+V Texase žiada o pripojenie 286 dátových centier bez zákazníka. Six lead stories and eight further sections. Strict newsletter validation passed.

@@ -21,3 +21,6 @@ The article dates the call to 9 December, while the 11 December digest says Thur
 
 ## ai-daily-digest-for-10-december-2026.fr.md (missing)
 ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-december-2026.md
+
+## why-a-coding-agent-loses-the-verdict-of-a-code-review.fr.md (missing)
+ok: 4 headings, 12 paragraphs, 4 list items and 4 source URLs match why-a-coding-agent-loses-the-verdict-of-a-code-review.md

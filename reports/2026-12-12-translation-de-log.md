@@ -18,3 +18,6 @@ ok: 4 headings, 15 paragraphs, 4 list items and 4 source URLs match the-test-dif
 ## adobe-expects-its-core-creative-business-to-stop-growing.de.md (missing)
 ok: 5 headings, 14 paragraphs, 9 list items and 9 source URLs match adobe-expects-its-core-creative-business-to-stop-growing.md
 The article dates the call to 9 December, while the 11 December digest says Thursday. Both wordings are preserved.
+
+## ai-daily-digest-for-10-december-2026.de.md (missing)
+ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-december-2026.md

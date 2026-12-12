@@ -1,0 +1,52 @@
++++
+title = "Texas: 286 von 429 Rechenzentren mit Netzantrag hatten keine Kunden"
+slug = "texas-286-von-429-rechenzentren-mit-netzantrag-ohne-kunden"
+description = "Laut dem texanischen Netzbetreiber ERCOT nannten zwei Drittel von 429 Rechenzentrumsentwicklern keine Abnehmer für ihre Rechenleistung, und ein zweiter ERCOT-Bericht gab 344 Projekte frei, ohne die größte Gruppe nach Kunden zu fragen. Alle veröffentlichten Zahlen beruhen auf Eigenangaben der Entwickler, und die gewählte Gouverneurin hat einen Genehmigungsstopp angekündigt."
+tags = ["business", "policy", "hardware"]
+date = 2026-12-12T03:10:45+01:00
+draft = false
++++
+
+In Abschnitt F des Fragebogens sollte jeder Projektentwickler angeben, ob die Anlage einen Endkunden hat, also jemanden, der ihre Rechenleistung nutzt. Das Formular ging am 14. September an die Entwickler der Rechenzentren, die auf einen Anschluss an das texanische Stromnetz warten. Alle hatten 28 Tage Zeit zu antworten und bestätigten die Richtigkeit ihrer Angaben mit einer notariell beglaubigten Erklärung. Auf die Frage, warum die Wahl auf Texas gefallen sei, schrieb ein mittelgroßer Projektentwickler: „Die beiden wichtigsten Gründe für die Wahl dieses Standorts für unser KI-Rechenzentrum waren das unternehmensfreundliche Umfeld in Texas und der ‚schnelle Zugang zu Strom‘ bei ERCOT.“
+
+Am 10. Dezember veröffentlichte der Electric Reliability Council of Texas, der den Großteil des Stromnetzes im Bundesstaat betreibt, die Ergebnisse. Von 429 ausgewerteten Anlagen meldeten 286 keine Endkunden. Auf sie entfallen 61 % der beantragten Anschlussleistung. 39 Anlagen haben Abnehmer für einen Teil der Kapazität, 104 für die gesamte Kapazität. Laut ERCOT-Bericht beantragen die meisten Anlagen „den Netzanschluss, bevor sie einen Kunden haben“.
+
+## Was ERCOT wissen wollte
+
+Gouverneur Greg Abbott wies ERCOT und die Public Utility Commission mit Schreiben vom 3. August an, jedes Rechenzentrum im laufenden Netzanschlussverfahren eingehend zu prüfen. Sie sollten Daten zu Strom, Wasser, Kühlung, öffentlichen Zuschüssen, örtlichen Auswirkungen und Eigentumsverhältnissen erheben. ERCOT legte am 10. Dezember zwei Dokumente vor. Der *Data Center State and Community Impact Report* fasst die Antworten auf den Fragebogen zusammen. Der *Batch Zero Eligibility Verification and Audit Report* prüft gesondert, ob die Projekte die Zulassungskriterien für die nächste Runde der Netzstudien erfüllen.
+
+Der Fragebogen ging an 465 Anlagen. Von 433 Antworten waren 429 im Datenauszug vom 20. Oktober enthalten. Alle 245 größeren Projekte mit mindestens 75 Megawatt antworteten. Die 32 ausstehenden Antworten entfielen ausnahmslos auf kleinere Projekte.
+
+Die Summen sind beträchtlich. Die 429 Anlagen beantragen zusammen 177,4 Gigawatt Netzleistung. Die höchste Last, die das texanische Netz je gedeckt hat, betrug am 22. Juli 2026 91,1 Gigawatt. Für 2032 erwarten die Entwickler zusammen eine Spitzenlast von 184,3 Gigawatt. Damit würde sich laut ERCOT die Gesamtnachfrage im Netz verdreifachen. Geplant sind Investitionen von etwa 4,0 Billionen Dollar, umgerechnet rund 22,5 Millionen Dollar pro Megawatt beantragter Netzleistung. Server und Chips sind darin enthalten. Rund 63 % der Ausgaben haben keinen Bezug zu Unternehmen oder Einwohnern in Texas. Als Grund für die Standortwahl nannten 85 % der Anlagen den schnellen Zugang zu Strom.
+
+Bei großen Projekten gibt es mehr als dreimal so häufig Abnehmer für die gesamte Kapazität wie bei mittelgroßen, mit 35 % gegenüber 11 %. Auch die Eigentumsverhältnisse sind in Bewegung. 54 % der Anlagen, auf die 64 % der beantragten Leistung entfallen, melden einen Eigentümerwechsel in den vergangenen 24 Monaten oder erwarten einen solchen Wechsel.
+
+## Was ERCOT nicht behauptet
+
+Der Bericht benennt seine Grenzen ausdrücklich. Alle Angaben stammen von den Entwicklern und wurden „von ERCOT nicht unabhängig überprüft“. Die Summen ergeben sich aus den eingereichten Angaben. Sie sind keine Prognose und dürften den tatsächlichen Ausbau überschätzen. Die Befragung erfasst weder Rechenzentren, die bereits am ERCOT-Netz laufen, noch solche, die ihren Strom abseits des Netzes selbst erzeugen. Eine vollständige Zählung für den Bundesstaat liegt damit nicht vor. Bei 17 % der Antworten stand „Nicht zutreffend oder keine Antwort möglich“.
+
+Auch ein fehlender Kunde belegt noch nicht, dass ein Projekt scheitern wird. Laut Bericht zieht ERCOT keine Schlüsse darüber, wie wahrscheinlich die Fertigstellung einzelner Projekte ist. Ein Entwickler kann Kapazitäten erst aufbauen und später verkaufen. Der Bericht definiert Endkunden als Nutzer der Rechenleistung einer Anlage und veröffentlicht nur Fallzahlen. Wie die 286 Anlagen die Lücke schließen wollen, lässt sich daraus nicht ablesen.
+
+## Die Prüfung, bei der die Kundenfrage ausblieb
+
+Wer weiterkommt, entscheidet sich im zweiten Bericht. ERCOT prüfte 362 Großprojekte und ließ 344 mit insgesamt 180.072 Megawatt zu. 18 Projekte mit zusammen 11.237 Megawatt schieden aus. Die Prüfer verschickten drei Fragerunden mit allein rund 5.140 Fragen in der ersten Runde. Am häufigsten fehlten ausreichende Nachweise über die Verfügungsrechte am Standort, Belege für die Bestellung von Geräten mit 18 Monaten Lieferzeit oder eine verbindliche Vereinbarung mit einem Endkunden, wo diese vorgeschrieben war. Auch zu niedrige oder in falscher Form hinterlegte Sicherheiten gehörten zu den häufigsten Mängeln. Laut ERCOT bescheinigte die interne Revision dem Verfahren eine gute Organisation. Dem Bericht zufolge setzte das Prüfteam KI-Werkzeuge zur Auswertung der Antworten ein. Ein Mensch prüfte jedes Ergebnis, bevor es in eine Schlussfolgerung einfloss. ERCOT entwickelte die Software für den Fragebogen mit KI-Unterstützung in rund drei Wochen.
+
+Alle 12 Ausschlüsse bei der Grundlast betrafen dieselbe Gruppe von Projekten, die weit genug fortgeschritten waren, um als „in der Umsetzung“ zu gelten. In der größten Gruppe, den 136 zugelassenen Projekten mit 107.296 Megawatt im Verfahrenszweig „bereits untersucht“, ging es bei der Prüfung um Verfügungsrechte am Standort, finanzielle Sicherheiten und Eigentumsverhältnisse. In der Tabelle mit den Fragen von ERCOT an diese Entwickler findet sich keine zu Kunden. Sechs bereits untersuchte Projekte schieden aus.
+
+Fortune hat über beide Dokumente berichtet und ergänzt die Vorgeschichte aus Sicht der Kommissionsmitarbeiter. Diese warnten im vergangenen Frühjahr vor „einer gewaltigen Kluft zwischen den Angaben der Kunden und dem, was die Planer des Übertragungsnetzes für realistische Anschlussanträge halten“. Für die am weitesten fortgeschrittenen Projekte schlugen sie vor, einen Mieter mit unterschriebenem Vertrag oder einen Stromliefervertrag nachzuweisen. Laut Fortune wandten sich die Entwickler gegen die Vorgabe zum Stromliefervertrag. Die Mitarbeiter fassten die Kritik im Mai mit den Worten „eine verfrühte und unpraktikable Hürde“ zusammen und empfahlen eine Lockerung. Fortune berichtet außerdem, die Mitarbeiter hätten die Sicherheit für bereits untersuchte Lasten auf 50.000 Dollar je Megawatt festgesetzt. In der Umfrage lag der Median der geplanten Ausgaben bei 12,0 Millionen Dollar je Megawatt. Diese Aussagen der Mitarbeiter stammen aus der Auswertung interner Vermerke durch Fortune. Für diesen Artikel lagen die Vermerke selbst nicht vor.
+
+## Die Politik hinter der Zahl
+
+Die Daten erscheinen mitten im Machtwechsel. Laut Fortune besiegte die Demokratin Gina Hinojosa Abbott am 3. November auch deshalb, weil sie sich im Wahlkampf gegen den Ausbau stellte. Sie tritt ihr Amt am 19. Januar mit dem Versprechen an, die Genehmigung von Rechenzentren auszusetzen, bis das Parlament Schutzvorschriften verabschiedet hat. Abbott, der Texas im November 2025 als „Epizentrum der KI-Entwicklung“ bezeichnet hatte, setzte die Genehmigungen für die Dauer der Prüfung aus. ERCOT wird der Kommission in ihrer Sitzung am 17. Dezember einen neuen Zeitplan für die Netzstudien vorlegen. Nach dem alten Plan hätten die bereits untersuchten Projekte bis zum kommenden Frühjahr erfahren, wie viel Leistung ihnen zugeteilt wird. Danach wären ihnen 60 Tage geblieben, um die Vereinbarungen zu unterzeichnen und die Finanzierung zu sichern. Andernfalls hätten sie ihren Platz verloren. Laut Begleitschreiben von ERCOT haben bislang die Entwickler von 55 Projekten einer Offenlegung zugestimmt. ERCOT rechnet damit, im Januar Angaben zu einzelnen Projekten zu veröffentlichen.
+
+Laut Fortune erklärt ERCOT, die Kundenzahl werde bei der Entscheidung über die Stromzuteilung keine Rolle spielen. Die Voraussetzungen für einen Platz auf der Warteliste fasst das Magazin so zusammen: Ein Entwickler brauchte dieses Jahr ein Grundstück, ein Akkreditiv und eine Gerätebestellung. Einen Kunden brauchte er meist nicht.
+
+Owen Lamont, Ökonom bei Acadian Asset Management, schrieb diesen Monat über seinen Großvater Robinson Newcomb, der für die US-Regierung den Wohnungsbauboom der 1920er-Jahre untersuchte. 1934 beschrieb Newcomb die damaligen Verhältnisse in Cleveland so: „Grundstücke kamen auf den Markt, weil die Leute sie kauften, und die Leute kauften sie, weil sie auf den Markt kamen und weil andere Leute sie kauften.“ Wie Fortune anmerkt, schrieb Lamont, er habe „keine Sorge, dass wir uns mit übermäßiger Bautätigkeit in eine zweite Weltwirtschaftskrise manövrieren“. Bei den KI-Ausgaben sei die Frage, ob der Nutzen die Kosten überwiege.
+
+## Quellen
+
+- ERCOT (2026). *Batch Zero Eligibility Verification and Audit Report*. https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf
+- ERCOT (2026). *Cover Letter for PUC Filing of Batch Zero Eligibility Verification and Audit Report*. https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf
+- ERCOT (2026). *Cover Letter for PUC Filing of Data Center State and Community Impact Report*. https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+- ERCOT (2026). *ERCOT Data Center State and Community Impact Report*. https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf
+- Lichtenberg, N. (2026). *Greg Abbott's data center audit cleared 344 Texas projects. Most proposed sites have no customers*. Fortune. https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/

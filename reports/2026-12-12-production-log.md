@@ -16,3 +16,6 @@ All eight desks supplied briefings. Checked source matches and the last 14 days 
 
 ERCOT’s facilities seeking power and their reported customer commitments: https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf and https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf.
 OpenAI released a major model, filling two release slots. All editorial slots filled.
+
+## Digest
+Read ERCOT's report, OpenAI's announcement, Artificial Analysis, Google's changelog, Hugging Face model metadata, Trio's README and the shared-board experiments. The base checkpoint's metadata was verified through the Hugging Face Hub after the web reader could not retrieve its card. Trio's 128-call result is in-process; the server achieved 64. Used GitHub's own incident update for the revised breach scope. English digest passed strict validation.

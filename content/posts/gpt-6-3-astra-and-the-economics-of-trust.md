@@ -2,7 +2,7 @@
 title = "GPT-6.3 Astra and the Economics of Trust"
 description = "OpenAI's GPT-6.3 Astra improves coding performance, expands subscription usage allowances, and extends automated monitoring of long-running agents. For developers choosing between competing AI services, the release highlights a problem that benchmarks alone cannot resolve: the predictability of access to increasingly capable models."
 tags = ["models", "business", "safety"]
-date = 2026-12-12T06:50:00+01:00
+date = 2026-12-12T05:00:00+01:00
 draft = false
 +++
 

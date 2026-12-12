@@ -2,7 +2,7 @@
 title = "GPT-6.3 Astra a ekonomika dôvery"
 description = "Model GPT-6.3 Astra od OpenAI zlepšuje programovanie, zvyšuje limity pre predplatiteľov a rozširuje automatický dohľad nad dlho bežiacimi agentmi. Pre vývojárov, ktorí si vyberajú medzi konkurenčnými službami umelej inteligencie (AI), však toto vydanie odkrýva problém, ktorý samotné benchmarky nevyriešia: či sa na prístup k čoraz schopnejším modelom dá spoľahnúť."
 tags = ["models", "business", "safety"]
-date = 2026-12-12T06:50:00+01:00
+date = 2026-12-12T05:00:00+01:00
 draft = false
 slug = "gpt-6-3-astra-a-ekonomika-dovery"
 +++

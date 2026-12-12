@@ -8,3 +8,6 @@ ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-
 
 ## 286-of-429-texas-data-centers-seeking-power-had-no-customer.fr.md (missing)
 ok: 5 headings, 14 paragraphs, 5 list items and 5 source URLs match 286-of-429-texas-data-centers-seeking-power-had-no-customer.md
+
+## ai-daily-digest-for-11-december-2026.fr.md (missing)
+ok: 10 headings, 146 paragraphs and 94 source URLs match ai-daily-digest-for-11-december-2026.md

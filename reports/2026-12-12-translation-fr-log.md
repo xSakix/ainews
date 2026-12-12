@@ -11,3 +11,6 @@ ok: 5 headings, 14 paragraphs, 5 list items and 5 source URLs match 286-of-429-t
 
 ## ai-daily-digest-for-11-december-2026.fr.md (missing)
 ok: 10 headings, 146 paragraphs and 94 source URLs match ai-daily-digest-for-11-december-2026.md
+
+## the-test-diffci-skipped.fr.md (missing)
+ok: 4 headings, 15 paragraphs, 4 list items and 4 source URLs match the-test-diffci-skipped.md

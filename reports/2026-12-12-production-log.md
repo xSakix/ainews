@@ -19,3 +19,5 @@ OpenAI released a major model, filling two release slots. All editorial slots fi
 
 ## Digest
 Read ERCOT's report, OpenAI's announcement, Artificial Analysis, Google's changelog, Hugging Face model metadata, Trio's README and the shared-board experiments. The base checkpoint's metadata was verified through the Hugging Face Hub after the web reader could not retrieve its card. Trio's 128-call result is in-process; the server achieved 64. Used GitHub's own incident update for the revised breach scope. English digest passed strict validation.
+
+Correction during feature reporting: the 60-question HiddenBench trial divided 64 or 128 generated tokens among four agents. The 4,096-token figure belongs to a different comparison. Corrected the English digest before translation.

@@ -50,7 +50,7 @@ Source: https://github.com/triody-ai/trio
 
 **Four agents gained even when they all had the same clues.**
 
-Ben Burtenshaw and Kashif Rasul gave agents 4,096 tokens to solve a problem together. Four independent answers could be put to a vote, or the agents could first write to a shared board. They used one quantised Qwen3-4B model and 60 held-out questions, keeping the total token budget fixed.
+Ben Burtenshaw and Kashif Rasul compared teams with shared generation budgets of 64 or 128 tokens per question. Four independent answers could be put to a vote, or the agents could first write to a shared board. They used one quantised Qwen3-4B model and 60 held-out questions, keeping the total token budget fixed.
 
 When clues were divided among the agents, the board helped them solve ten more questions than voting alone. Even with identical clues, the board group solved 29 questions against 18 for the vote. Hiding the board cut the score to 17. The result isolates a benefit on this small benchmark. It leaves open whether a larger model or a different task would gain as much.
 

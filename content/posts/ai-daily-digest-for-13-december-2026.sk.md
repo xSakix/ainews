@@ -1,6 +1,6 @@
 +++
 title = "Denný prehľad AI – 13. decembra 2026"
-description = "Wikimedia očakáva výdavky na hardvér vo výške 13 miliónov dolárov. ECB preverí úvery na dátové centrá a Google zmení cenu zápisu do vyrovnávacej pamäte Gemini 4."
+description = "Wikimedia očakáva výdavky na hardvér vo výške 13 miliónov dolárov. ECB preverí úvery na dátové centrá a Gradium pridalo desať jazykov do svojich rečových modelov."
 tags = ["business", "tools", "research", "agents"]
 date = 2026-12-13T03:59:06+01:00
 draft = false
@@ -25,13 +25,13 @@ Dohľad musí preskúmať aj bežné podnikové úvery. Výrobca, ktorý príde 
 
 Zdroje: https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html, https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm, https://www.bis.org/publications/qr-202612
 
-**Google od 12. januára spoplatní zápis do vyrovnávacej pamäte Gemini 4.**
+**Gradium pridalo do svojich rečových modelov pre koncové zariadenia desať jazykov.**
 
-Ak tím opakovane posiela dlhý pokyn či dokument, už dnes môže za vstup platiť menej, keď Gemini rozpozná rovnaký začiatok textu. Zápis do vyrovnávacej pamäte je dnes bez príplatku a Google nezaručuje, ako dlho sa dá text opätovne použiť.
+Phonon teraz pokrýva 15 jazykov s približne 40 miliónmi parametrov na model. Podľa Gradia na jednom jadre Apple M5 Pro zaznie prvý zvuk približne po piatich milisekundách. V posluchových skúškach firmy účastníci uprednostnili jej výstup v deviatich z desiatich nových jazykov.
 
-Od januára bude zápis stáť 1,25-násobok základnej ceny vstupu v príslušnej tarife. Predvolená minimálna doba uchovania bude päť minút. Čítanie uloženého začiatku textu bude naďalej stáť 5 % základnej sadzby. Aplikácia môže zápis vypnúť a už uložený text ďalej čítať. V rozhraní Interactions API musí túto voľbu poslať pri každom kroku. Dávkové úlohy a staršie generácie modelov si ponechajú doterajšie podmienky.
+V zaslepených porovnaniach expresívnych viet získal Phonon v deviatich jazykoch 78 až 97 % hlasov rodených hovoriacich. Gradium porovnávalo rôzne modely podľa jazyka. Výsledky preto opisujú výber medzi konkrétnymi dvojicami hlasov, ktoré účastníci počuli.
 
-Zdroje: https://aistudio.google.com/docs/caching, https://ai.google.dev/gemini-api/docs/changelog
+Zdroj: https://huggingface.co/blog/phonon-15-languages
 
 **V 579 z 1 075 pokusov hľadala AI cenu, ktorú už vopred odhadla.**
 
@@ -86,12 +86,6 @@ Zdroj: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthi
 Podľa Googlu môže Gemini 4 Live zobrazovať postupy, porovnania a odkazy v lokalitách a jazykoch, ktoré podporuje AI Mode. Firma neuviedla merania odozvy.
 
 Zdroj: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-
-**Gradium pridalo do svojich rečových modelov pre koncové zariadenia desať jazykov.**
-
-Phonon teraz pokrýva 15 jazykov s približne 40 miliónmi parametrov na model. Podľa Gradia na jednom jadre Apple M5 Pro zaznie prvý zvuk približne po piatich milisekundách. V posluchových skúškach firmy účastníci uprednostnili jej výstup v deviatich z desiatich nových jazykov.
-
-Zdroj: https://huggingface.co/blog/phonon-15-languages
 
 **Hugging Face skopíroval zo služby S3 viac ako 1 000 TiB za necelých šesť hodín.**
 

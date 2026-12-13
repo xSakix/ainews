@@ -1,6 +1,6 @@
 +++
 title = "AI Daily Digest for 13 December 2026"
-description = "Wikimedia expects a $13 million hardware bill. The ECB will inspect data-centre lending, and Google has set a price for writing to the Gemini 4 cache."
+description = "Wikimedia expects a $13 million hardware bill. The ECB will inspect data-centre lending, and Gradium added ten languages to its on-device speech models."
 tags = ["business", "tools", "research", "agents"]
 date = 2026-12-13T03:59:06+01:00
 draft = false
@@ -24,13 +24,13 @@ Supervisors also have to examine ordinary business loans. A manufacturer that lo
 
 Sources: https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html, https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm, https://www.bis.org/publications/qr-202612
 
-**Google will charge for Gemini 4 cache writes from 12 January.**
+**Gradium added ten languages to its on-device speech models.**
 
-A team that sends the same long instruction or document on successive requests can already pay a lower input rate when Gemini recognises the repeated text. Today, writing that text to the cache carries no surcharge, and Google offers no minimum window for reuse.
+Phonon now covers 15 languages with roughly 40 million parameters per model. Gradium reports first audio in about five milliseconds on one Apple M5 Pro core. Its own listening tests favoured its output in nine of the ten new languages.
 
-Under the January terms, writing costs 1.25 times the service tier’s base input price. The default minimum lifetime becomes five minutes and reading a cached prefix still costs 5% of the base rate. Applications can turn off writes while continuing to read previously cached text. On the Interactions API that choice must accompany each turn. Batch jobs and earlier model generations keep their existing terms.
+In blind comparisons of expressive sentences, Phonon received 78% to 97% of native listeners’ votes in nine languages. Gradium chose different comparison models for different languages. The figures therefore describe preferences between the particular pairs of voices the listeners heard.
 
-Sources: https://aistudio.google.com/docs/caching, https://ai.google.dev/gemini-api/docs/changelog
+Source: https://huggingface.co/blog/phonon-15-languages
 
 **In 579 of 1,075 runs, an AI searched for a price it had already guessed.**
 
@@ -85,12 +85,6 @@ Source: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synth
 Google says Gemini 4 Live can display steps, comparisons and links in supported AI Mode locations and languages. It gives no latency measurements.
 
 Source: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-
-**Gradium added ten languages to its on-device speech models.**
-
-Phonon now covers 15 languages with roughly 40 million parameters per model. Gradium reports first audio in about five milliseconds on one Apple M5 Pro core. Its own listening tests favoured its output in nine of the ten new languages.
-
-Source: https://huggingface.co/blog/phonon-15-languages
 
 **Hugging Face copied more than 1,000 TiB from S3 in under six hours.**
 

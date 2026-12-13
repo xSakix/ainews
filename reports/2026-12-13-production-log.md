@@ -18,3 +18,4 @@ No new major-provider flagship on 13 December. One release slot. All slots fille
 Digest: opened Wikimedia Diff, Elderson’s ECB speech, Google’s cache documentation, Shapiro’s experiment and Superlog’s founder account. Other items use the desks’ attributed findings. Nanocodec’s demo did not load independently; its results remain the developer’s measurements. No independent reproduction of model benchmarks.
 ## Translation notes
 content/posts/ai-daily-digest-for-13-december-2026.sk.md: ok: 10 headings, 158 paragraphs and 66 source URLs match ai-daily-digest-for-13-december-2026.md
+content/posts/the-price-that-entered-the-search-box-too-soon.sk.md: ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-that-entered-the-search-box-too-soon.md

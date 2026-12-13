@@ -22,3 +22,6 @@ content/posts/the-price-that-entered-the-search-box-too-soon.sk.md: ok: 5 headin
 
 Correction before the newsletter: the December 12 newsletter identifies the cache pricing story under a different URL. Removed the repeated item from both digests and promoted the release runner-up, Phonon. Opened Gradium’s announcement and checked the language count and blind-test comparison. Updated the plan to record the correction.
 content/posts/ai-daily-digest-for-13-december-2026.sk.md: ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-december-2026.md
+
+## LinkedIn edition
+content/linkedin/2026-12-13.sk.md: Wikimedia očakáva výdavky na hardvér vo výške 13 miliónov dolárov. Five stories (Wikimedia, ECB, Phonon, Shapiro, Photon) and eight further sections. Strict newsletter check passed.

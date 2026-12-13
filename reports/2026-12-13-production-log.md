@@ -14,3 +14,5 @@ All eight desk reports present. Checked source URLs with seen.py and the 14-day 
 | Nanocodec, builders | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
 
 No new major-provider flagship on 13 December. One release slot. All slots filled. Wikimedia leads on the direct budget consequence. The correction in Claude’s article notes governs the ECB lending denominator.
+
+Digest: opened Wikimedia Diff, Elderson’s ECB speech, Google’s cache documentation, Shapiro’s experiment and Superlog’s founder account. Other items use the desks’ attributed findings. Nanocodec’s demo did not load independently; its results remain the developer’s measurements. No independent reproduction of model benchmarks.

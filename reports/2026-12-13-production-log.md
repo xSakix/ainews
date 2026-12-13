@@ -1,0 +1,16 @@
+# Production log — 13 December 2026
+
+All eight desk reports present. Checked source URLs with seen.py and the 14-day title list. Texas interconnection was yesterday’s lead. Retained new version-specific results for recurring release URLs. Omitted secondhand announcements without accessible primary evidence. The ECB feature and its Slovak twin are already on main.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Wikimedia, economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| ECB supervision, economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Gemini cache, release | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| Shapiro, reading | 2 | 1 | 1 | 2 | 1 | 7 | Practice |
+| Photon, builders | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Phonon, release | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| SemiAnalysis, economy | 1 | 1 | 1 | 1 | 1 | 5 | Consequence |
+| Nanocodec, builders | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+
+No new major-provider flagship on 13 December. One release slot. All slots filled. Wikimedia leads on the direct budget consequence. The correction in Claude’s article notes governs the ECB lending denominator.

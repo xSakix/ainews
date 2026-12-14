@@ -1,0 +1,16 @@
+# Production log — 14 December 2026
+
+All eight Claude desks filed. Checked URLs with seen.py and the 14-day title list. The story about Astra is the accounting change, not the previously covered launch. Kotrys and the skills benchmark each appear in two desks and run once. Excluded headline-only claims without accessible evidence, the old evolution-strategies paper and previously reported events without new results.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| California notice, economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| GitHub reporting, economy | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| CANOS, release | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Kudowa-Zdrój, builder | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Rubin, reading | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Decision models, release | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Fork heads, builder | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| Evaluation keynote, reading | 1 | 1 | 1 | 0 | 1 | 4 | Practice |
+
+No new general-purpose flagship. One release slot for the specialised grid models, all other slots filled. Used the July committee analysis for legislative history only. The signed-law provisions are attributed to Littler. The chaptered text did not load. The builders desk rounds the Codex subscription to about $100, while Kotrys describes paying just under $100. Use the latter.

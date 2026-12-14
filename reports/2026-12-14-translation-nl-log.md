@@ -20,3 +20,6 @@ ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4
 
 ## ai-daily-digest-for-12-december-2026.nl.md (missing)
 ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-december-2026.md
+
+## gpt-6-3-astra-and-the-economics-of-trust.nl.md (missing)
+ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-astra-and-the-economics-of-trust.md

@@ -26,3 +26,6 @@ ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-as
 
 ## four-agents-had-every-clue-and-still-needed-the-board.nl.md (missing)
 ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-had-every-clue-and-still-needed-the-board.md
+
+## 286-of-429-texas-data-centers-seeking-power-had-no-customer.nl.md (missing)
+ok: 5 headings, 14 paragraphs, 5 list items and 5 source URLs match 286-of-429-texas-data-centers-seeking-power-had-no-customer.md

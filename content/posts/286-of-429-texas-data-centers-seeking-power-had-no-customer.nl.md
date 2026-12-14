@@ -1,0 +1,52 @@
++++
+title = "286 van 429 Texaanse datacenters vroegen stroom aan zonder klant"
+slug = "286-texaanse-datacenters-vroegen-stroom-aan-zonder-klant"
+description = "De Texaanse netbeheerder ERCOT maakte de antwoorden van ontwikkelaars van 429 datacenters openbaar. Twee derde noemde geen afnemer voor de rekenkracht. Bij een aparte toets liet ERCOT 344 projecten door zonder de grootste groep naar klanten te vragen. De cijfers komen van de ontwikkelaars zelf. De aankomende gouverneur wil de goedkeuringen opschorten."
+tags = ["business", "policy", "hardware"]
+date = 2026-12-12T03:10:45+01:00
+draft = false
++++
+
+In onderdeel F van de vragenlijst moest elke ontwikkelaar aangeven of het datacenter een eindafnemer had, iemand die de rekenkracht zou gebruiken. Op 14 september ging het formulier naar de ontwikkelaars van datacenters die op een aansluiting op het Texaanse stroomnet wachten. Ze kregen 28 dagen om te antwoorden en ondertekenden elk een notariële verklaring dat hun antwoorden klopten. Op de vraag waarom de keuze op Texas was gevallen, schreef een middelgrote ontwikkelaar: ‘Het gunstige ondernemingsklimaat in Texas en de snelheid waarmee ERCOT stroom kan leveren, zijn de twee belangrijkste redenen waarom we deze locatie voor ons AI-datacenter hebben gekozen.’
+
+Op 10 december maakte de Electric Reliability Council of Texas (ERCOT), die het grootste deel van het stroomnet van de staat beheert, de resultaten bekend. Van de 429 onderzochte datacenters meldden er 286 dat ze geen eindafnemer hadden. Samen zijn ze goed voor 61 procent van het aangevraagde vermogen. Voor 39 datacenters zijn er klanten voor een deel van de rekenkracht en voor 104 is alle rekenkracht al afgenomen. Volgens het rapport van ERCOT vragen de meeste datacenters ‘een netaansluiting aan voordat ze een klant hebben’.
+
+## Wat de netbeheerder vroeg
+
+Gouverneur Greg Abbott droeg ERCOT en de Public Utility Commission in een brief van 3 augustus op elk datacenter dat de aansluitprocedure doorloopt te controleren en door te lichten. Ook moesten ze gegevens verzamelen over stroom, water, koeling, overheidssubsidies, lokale gevolgen en eigendom. ERCOT kwam op 10 december met twee documenten. Het *Data Center State and Community Impact Report* vat de antwoorden op de vragenlijst samen. In het *Batch Zero Eligibility Verification and Audit Report* toetst ERCOT afzonderlijk welke projecten voldoen aan de toelatingseisen voor de volgende ronde van netonderzoek.
+
+De vragenlijst ging naar 465 datacenters. Er kwamen 433 reacties binnen, waarvan er 429 in het gegevensbestand van 20 oktober stonden. Alle 245 grotere projecten, met een vermogen van 75 megawatt of meer, reageerden. De 32 projecten die geen antwoord gaven, waren allemaal kleiner.
+
+De getallen tellen flink op. De 429 datacenters vragen samen 177,4 gigawatt van het net. Het hoogste vermogen dat het Texaanse stroomnet ooit leverde, was 91,1 gigawatt op 22 juli 2026. De ontwikkelaars verwachten in 2032 samen een piek van 184,3 gigawatt. Volgens ERCOT zou daarmee de totale vraag op het net verdrievoudigen. De ontwikkelaars willen zo’n 4,0 biljoen dollar investeren, ongeveer 22,5 miljoen dollar per megawatt aan gevraagd netvermogen. Daar zijn servers en chips bij inbegrepen. Ongeveer 63 procent van die uitgaven houdt geen verband met bedrijven of inwoners van Texas. Op de vraag waarom ze voor Texas kozen, noemde 85 procent van de datacenters de snelheid waarmee ze stroom kunnen krijgen.
+
+Bij de grotere projecten is de kans dat er voor alle capaciteit klanten zijn ruim drie keer zo groot als bij middelgrote projecten, 35 tegen 11 procent. Ook wie de eigenaar is, staat lang niet altijd vast. Van de datacenters meldt 54 procent in de afgelopen 24 maanden van eigenaar te zijn gewisseld of dat te verwachten. Samen vertegenwoordigen ze 64 procent van het aangevraagde vermogen.
+
+## Wat ERCOT niet beweert
+
+Het rapport is duidelijk over zijn beperkingen. Alle informatie komt van ontwikkelaars en ‘is door ERCOT niet onafhankelijk geverifieerd’. De totalen zijn een optelsom van de opgaven en liggen waarschijnlijk hoger dan wat er uiteindelijk wordt gebouwd. Een prognose geven ze dus niet. Datacenters die al op het net van ERCOT draaien of buiten het net hun eigen stroom opwekken, bleven buiten de enquête. Een telling voor heel Texas is het daarmee evenmin. Bij 17 procent van de antwoorden stond ‘niet van toepassing of geen antwoord mogelijk’.
+
+Ook zonder klant kan een project slagen. Het rapport trekt naar eigen zeggen geen conclusies over de kans dat een afzonderlijk project wordt voltooid. Een ontwikkelaar kan eerst capaciteit bouwen en die later verkopen. Het rapport definieert een eindafnemer als de gebruiker van de rekenkracht van een datacenter en geeft alleen aantallen. Hoe de 286 datacenters het tekort aan klanten denken op te lossen, valt er dus niet uit af te leiden.
+
+## De vraag die bij de controle ontbrak
+
+Het tweede rapport bepaalt welke projecten verder mogen. ERCOT beoordeelde 362 grote projecten en liet er 344 door, samen goed voor 180.072 megawatt. De 18 afgewezen projecten waren samen goed voor 11.237 megawatt. De beoordelaars stelden in drie rondes vragen, alleen al in de eerste ronde zo’n 5.140. Vaak konden ontwikkelaars onvoldoende aantonen dat ze over het terrein konden beschikken of ontbrak het bewijs dat ze apparatuur met een levertijd van 18 maanden hadden besteld. Ook ontbrak geregeld een verplichte bindende overeenkomst met een eindafnemer of was de waarborgsom te laag of in de verkeerde vorm verstrekt. Volgens ERCOT bleek uit de interne audit dat het proces goed was georganiseerd. Het rapport vermeldt ook dat het beoordelingsteam AI gebruikte om de antwoorden te beoordelen. Een medewerker bekeek elke uitkomst voordat die mee kon wegen in een conclusie. ERCOT ontwikkelde de software voor de vragenlijst met hulp van AI in ongeveer drie weken.
+
+Alle 12 afwijzingen voor basislast vielen in één groep, de projecten die ver genoeg gevorderd waren voor de categorie ‘advancing’. Bij de grootste groep, met 136 toegelaten projecten die via het traject ‘studied’ samen 107.296 megawatt aanvragen, gingen de controlevragen over de beschikking over het terrein, financiële zekerheid en eigendom. In de tabel met vragen aan die ontwikkelaars staat geen vraag over klanten. Zes projecten uit de categorie ‘studied’ vielen af.
+
+Fortune berichtte over beide documenten en beschrijft ook wat medewerkers van de commissie eerder schreven. Afgelopen voorjaar waarschuwden ze voor ‘een enorme kloof tussen wat klanten opgeven en wat de planners van het transportnet realistische aanvragen voor een aansluiting vinden’. Ze stelden voor om van de verst gevorderde projecten een getekende huurovereenkomst of een stroomcontract te verlangen. Volgens Fortune maakten ontwikkelaars bezwaar tegen de eis van een stroomcontract. Medewerkers vatten dat bezwaar in mei samen als ‘een voorbarige en onwerkbare drempel’ en adviseerden de eis te versoepelen. Volgens Fortune stelden de medewerkers de financiële zekerheid voor aansluitingen in de categorie ‘studied’ vast op 50.000 dollar per megawatt. De mediaan van de voorgenomen uitgaven in de enquête lag op 12,0 miljoen dollar per megawatt. Deze uitspraken van de medewerkers zijn ontleend aan de berichtgeving van Fortune over memo’s die voor dit artikel niet zijn ingezien.
+
+## De politiek achter het getal
+
+De cijfers komen midden in een machtswisseling naar buiten. Volgens Fortune versloeg de Democrate Gina Hinojosa op 3 november Abbott mede dankzij haar campagne tegen de uitbreiding van het aantal datacenters. Op 19 januari treedt ze aan. Ze heeft beloofd de goedkeuring van datacenters op te schorten tot het parlement van de staat beschermende maatregelen heeft aangenomen. Abbott, die Texas in november 2025 het ‘epicentrum van de AI-ontwikkeling’ noemde, schortte de goedkeuringen tijdens de controle op. ERCOT legt tijdens de commissievergadering van 17 december een nieuwe planning voor het netonderzoek voor. Volgens de oude planning zouden de projecten in de categorie ‘studied’ uiterlijk komend voorjaar horen hoeveel vermogen ze toegewezen kregen. Daarna hadden ze 60 dagen om overeenkomsten te tekenen en de financiering te regelen, anders verloren ze hun plek. ERCOT schreef in de begeleidende brief dat de ontwikkelaars van 55 projecten tot dan toe toestemming hadden gegeven om gegevens openbaar te maken. De netbeheerder verwacht in januari informatie per project te publiceren.
+
+Volgens Fortune zegt ERCOT het cijfer over de afnemers buiten beschouwing te laten bij de verdeling van de stroom. Fortune vat de eisen voor een plek in de wachtrij als volgt samen. Een ontwikkelaar had dit jaar grond, een kredietbrief en een bestelling voor apparatuur nodig. Een klant was meestal geen vereiste.
+
+Owen Lamont, econoom bij Acadian Asset Management, schreef deze maand over zijn grootvader Robinson Newcomb, die voor de federale overheid de hausse op de huizenmarkt van de jaren twintig onderzocht. In 1934 beschreef Newcomb wat er destijds in Cleveland gebeurde: ‘Kavels kwamen op de markt omdat mensen ze kochten, en mensen kochten ze omdat ze op de markt kwamen en omdat andere mensen ze kochten.’ Fortune wijst erop dat Lamont schreef dat hij ‘niet bang is dat we met al dat bouwen een tweede Grote Depressie tegemoet gaan’. Bij de uitgaven aan AI is volgens hem de vraag of de baten opwegen tegen de kosten.
+
+## Referenties
+
+- ERCOT (2026). *Batch Zero Eligibility Verification and Audit Report*. https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf
+- ERCOT (2026). *Cover Letter for PUC Filing of Batch Zero Eligibility Verification and Audit Report*. https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf
+- ERCOT (2026). *Cover Letter for PUC Filing of Data Center State and Community Impact Report*. https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+- ERCOT (2026). *ERCOT Data Center State and Community Impact Report*. https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf
+- Lichtenberg, N. (2026). *Greg Abbott's data center audit cleared 344 Texas projects. Most proposed sites have no customers*. Fortune. https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/

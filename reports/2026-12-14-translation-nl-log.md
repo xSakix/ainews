@@ -23,3 +23,6 @@ ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-
 
 ## gpt-6-3-astra-and-the-economics-of-trust.nl.md (missing)
 ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-astra-and-the-economics-of-trust.md
+
+## four-agents-had-every-clue-and-still-needed-the-board.nl.md (missing)
+ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-had-every-clue-and-still-needed-the-board.md

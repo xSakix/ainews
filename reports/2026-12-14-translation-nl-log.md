@@ -14,3 +14,6 @@ ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-
 
 ## the-price-that-entered-the-search-box-too-soon.nl.md (missing)
 ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-that-entered-the-search-box-too-soon.md
+
+## ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.nl.md (missing)
+ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.md

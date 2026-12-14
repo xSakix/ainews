@@ -19,3 +19,6 @@ English digest: read the California Assembly analysis and Littler’s account of
 ## Translation notes
 content/posts/ai-daily-digest-for-14-december-2026.sk.md: ok: 10 headings, 138 paragraphs and 61 source URLs match ai-daily-digest-for-14-december-2026.md
 content/posts/the-town-that-tested-its-own-ai-built-game.sk.md: ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-town-that-tested-its-own-ai-built-game.md
+
+## LinkedIn edition
+content/linkedin/2026-12-14.sk.md: Kalifornia bude žiadať údaje o miestach zrušených automatizáciou. Five top stories and eight further sections. Strict newsletter check passed.

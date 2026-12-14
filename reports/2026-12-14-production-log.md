@@ -18,3 +18,4 @@ No new general-purpose flagship. One release slot for the specialised grid model
 English digest: read the California Assembly analysis and Littler’s account of the signed law, GitHub’s reporting correction, DeepMind’s simulator results, Kotrys’s report and Modal’s engineering measurements. Benchmark, readership and cost claims remain attributed. No independent hardware, grid or playthrough tests. Security coverage limited to impact and defensive context.
 ## Translation notes
 content/posts/ai-daily-digest-for-14-december-2026.sk.md: ok: 10 headings, 138 paragraphs and 61 source URLs match ai-daily-digest-for-14-december-2026.md
+content/posts/the-town-that-tested-its-own-ai-built-game.sk.md: ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-town-that-tested-its-own-ai-built-game.md

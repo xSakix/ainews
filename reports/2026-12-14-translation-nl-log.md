@@ -17,3 +17,6 @@ ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-th
 
 ## ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.nl.md (missing)
 ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.md
+
+## ai-daily-digest-for-12-december-2026.nl.md (missing)
+ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-december-2026.md

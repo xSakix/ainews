@@ -20,3 +20,7 @@ Digest: opened Oracle’s SEC exhibit, the CMA order, DeepSeek’s model card, O
 ## Translation notes
 content/posts/ai-daily-digest-for-15-december-2026.sk.md: ok: 10 headings, 165 paragraphs and 72 source URLs match ai-daily-digest-for-15-december-2026.md
 content/posts/the-empty-table-that-ibms-model-caught.sk.md: ok: 5 headings, 13 paragraphs, 3 list items and 3 source URLs match the-empty-table-that-ibms-model-caught.md
+
+## LinkedIn edition
+
+`content/linkedin/2026-12-15.sk.md` — Oracle uzavrel štvrťrok so zákazkami za 638 miliárd dolárov. Six top stories and eight section links. The strict LinkedIn check passed.

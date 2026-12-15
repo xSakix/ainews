@@ -15,3 +15,5 @@ All eight desks filed. Checked source URLs with seen.py and the 14-day title lis
 | PhysiClaw, builder | 1 | 1 | 0 | 1 | 1 | 4 | Practice |
 
 DeepSeek released a major Flash revision, so two release slots. No vacant slots. UK regulatory order is interim. Oracle’s obligations are distinct from cash receipts. Ignore the speculative interpretation of finished-chip restrictions; the US rule concerns specified software and technology.
+
+Digest: opened Oracle’s SEC exhibit, the CMA order, DeepSeek’s model card, OpenAI’s Skydive launch, IBM Research’s methods and results and Grad’s README. Vendor costs and evaluations are attributed. Confirmed the export rule’s scope in the Federal Register text. Community timings and private benchmarks were not independently reproduced.

@@ -19,3 +19,4 @@ DeepSeek released a major Flash revision, so two release slots. No vacant slots.
 Digest: opened Oracle’s SEC exhibit, the CMA order, DeepSeek’s model card, OpenAI’s Skydive launch, IBM Research’s methods and results and Grad’s README. Vendor costs and evaluations are attributed. Confirmed the export rule’s scope in the Federal Register text. Community timings and private benchmarks were not independently reproduced.
 ## Translation notes
 content/posts/ai-daily-digest-for-15-december-2026.sk.md: ok: 10 headings, 165 paragraphs and 72 source URLs match ai-daily-digest-for-15-december-2026.md
+content/posts/the-empty-table-that-ibms-model-caught.sk.md: ok: 5 headings, 13 paragraphs, 3 list items and 3 source URLs match the-empty-table-that-ibms-model-caught.md

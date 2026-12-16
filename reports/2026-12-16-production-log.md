@@ -1,0 +1,17 @@
+Reduced research day. Eight fallback desks: releases 3, papers 4, builders 8, writing 3, community 4, economy 4, industry 4, YouTube 2.
+
+Both ten-minute waits elapsed with research marked started and no briefings on main. Source access failures are recorded in each briefing. Checked source URLs and 14 days of titles. Excluded the Oxford lecture and Czech pen.dev excerpt already covered. Reuters and the Washington Post are the original reporters for the two anonymously sourced infrastructure stories.
+
+| Candidate | Slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| US productivity | economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Copilot prices | economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Lyria | release | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| Fine-tuning cutoff | release | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| QEngine | building | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Fowler | reading | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Vora traces | building | 2 | 1 | 1 | 0 | 1 | 5 | Practice |
+| Gemini CLI | release | 1 | 1 | 1 | 0 | 0 | 3 | Practice |
+| LiteRT | reading | 2 | 1 | 1 | 0 | 1 | 5 | Practice |
+
+Google released Lyria 4, so both release slots were filled. All slots filled. Fowler takes the reading slot on workplace relevance. No tension scored 2.

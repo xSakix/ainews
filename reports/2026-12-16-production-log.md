@@ -23,3 +23,7 @@ Published six top stories. Opened Anthropic's economic report, the GitHub pricin
 ## Translation notes
 ok: 11 headings, 68 paragraphs and 32 source URLs match ai-daily-digest-for-16-december-2026.md
 ok: 4 headings, 8 paragraphs, 3 list items and 3 source URLs match the-48-second-song-that-lyria-can-edit.md
+
+## LinkedIn edition
+
+content/linkedin/2026-12-16.sk.md: Anthropic nameral rýchlejší rast produktivity v odvetviach blízkych AI. Six top stories on measured productivity, review pricing, music editing, fine-tuning, local inference and software integration; eight further section links.

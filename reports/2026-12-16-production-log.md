@@ -15,3 +15,7 @@ Both ten-minute waits elapsed with research marked started and no briefings on m
 | LiteRT | reading | 2 | 1 | 1 | 0 | 1 | 5 | Practice |
 
 Google released Lyria 4, so both release slots were filled. All slots filled. Fowler takes the reading slot on workplace relevance. No tension scored 2.
+
+## Digest
+
+Published six top stories. Opened Anthropic's economic report, the GitHub pricing notice, Google's Lyria announcement, OpenAI's deprecation schedule, the QEngine release and Fowler's retreat notes. Benchmarks remain attributed to their authors; the Nvidia suspension and the Pentagon request rely on the original reporters' unnamed sources.

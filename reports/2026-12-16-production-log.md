@@ -19,3 +19,6 @@ Google released Lyria 4, so both release slots were filled. All slots filled. Fo
 ## Digest
 
 Published six top stories. Opened Anthropic's economic report, the GitHub pricing notice, Google's Lyria announcement, OpenAI's deprecation schedule, the QEngine release and Fowler's retreat notes. Benchmarks remain attributed to their authors; the Nvidia suspension and the Pentagon request rely on the original reporters' unnamed sources.
+
+## Translation notes
+ok: 11 headings, 68 paragraphs and 32 source URLs match ai-daily-digest-for-16-december-2026.md

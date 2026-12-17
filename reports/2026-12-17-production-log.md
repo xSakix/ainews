@@ -83,3 +83,6 @@ Google launched Gemini Titanium and two Live models. Both release slots and all 
 ## Digest
 
 Read Williams's speech, LinkedIn's review, Google's two launch announcements, the formal repository and Epoch's report for the six top stories. Checked the FTC release and Rhode Island attorney general's announcement. Legal filings are allegations. Tests run by model vendors and project authors are attributed. Regional and paywalled sources with partial access are identified where used. No independent reproduction of model benchmarks.
+
+## Translation notes
+ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17-december-2026.md

@@ -14,3 +14,6 @@ ok: 11 headings, 68 paragraphs and 32 source URLs match ai-daily-digest-for-16-d
 
 ## the-48-second-song-that-lyria-can-edit.nl.md (missing)
 ok: 4 headings, 8 paragraphs, 3 list items and 3 source URLs match the-48-second-song-that-lyria-can-edit.md
+
+## ai-daily-digest-for-15-december-2026.nl.md (missing)
+ok: 10 headings, 165 paragraphs and 72 source URLs match ai-daily-digest-for-15-december-2026.md

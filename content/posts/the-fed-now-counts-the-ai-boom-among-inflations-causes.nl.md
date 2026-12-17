@@ -1,0 +1,54 @@
++++
+title = "Fed rekent de AI-hausse nu tot de oorzaken van inflatie"
+slug = "fed-rekent-de-ai-hausse-nu-tot-de-oorzaken-van-inflatie"
+description = "De prijsdruk door de AI-hausse jaagt de inflatie aanhoudend aan, zegt John Williams, president van de New York Fed, terwijl diezelfde hausse de productiviteit verhoogt en de werkloosheid verlaagt. De Fed verhoogde de rente voor de tweede keer in drie maanden en op de obligatiemarkt die de uitbreiding financiert, is het stil geworden."
+tags = ["policy", "business"]
+date = 2026-12-17T03:15:41+01:00
+draft = false
++++
+
+De verklaring die het Federal Open Market Committee op 9 december uitbracht, telt drie korte alinea’s. Het comité verhoogt daarin de federal funds rate met een kwart procentpunt tot een bandbreedte van 4–4,25 procent en noemt de productiviteitsgroei “sterk” en de kapitaalinvesteringen “robuust”. Kunstmatige intelligentie komt er niet in voor.
+
+Zes dagen later bracht de vicevoorzitter van het comité het onderwerp wel ter sprake. John Williams opende op 15 december met een grap voor de aanwezigen. Hij sprak op het GIC College of Central Bankers Symposium in New York en zei dat hij de gegevens even snel had bekeken. “Naar mijn schatting zit er in deze zaal voor verscheidene eeuwen aan ervaring met centraal bankieren.” Vervolgens maakte hij het voorbehoud dat hij op persoonlijke titel sprak en dat zijn opvattingen niet noodzakelijk die van het Federal Open Market Committee weerspiegelden, waarvan hij vicevoorzitter is. De toespraak, getiteld *Undiscovered Country*, was een terugblik aan het eind van het jaar. Het middendeel ging over kunstmatige intelligentie.
+
+Williams is president van de Federal Reserve Bank of New York. In de voorbereide tekst van zijn toespraak zegt hij dat “AI in 2026 het gespreksonderwerp bij uitstek was”. Samen met het handelsbeleid en het conflict in het Midden-Oosten rekent hij AI tot de verrassingen van het jaar. Dan volgt de uitspraak die van belang is voor iedereen die AI koopt of ontwikkelt. “De prijsdruk als gevolg van de AI-hausse is inmiddels duidelijk een aanhoudende aanjager van de inflatie geworden.” De zin die hij daaraan toevoegt, is een voorspelling. “Het zal waarschijnlijk nog geruime tijd duren voordat vraag en aanbod in de toeleveringsketen voor AI weer in evenwicht zijn.”
+
+## Een jaar dat anders liep dan voorspeld
+
+Een jaar eerder, zo bracht Williams in herinnering, waren invoerheffingen en onzekerheid dé woorden van 2025 geweest. De werkloosheid was opgelopen tot bijna 4,5 procent en de inflatie was rond de 2,75 procent blijven steken. Afgelopen december ging het FOMC voor 2026 uit van 2,25 procent groei, een werkloosheid van net geen 4,5 procent, een inflatie van bijna 2,5 procent en één renteverlaging.
+
+Geen van die verwachtingen kwam uit. Williams zegt dat de groei op 2,75–3 procent zal uitkomen, de werkloosheid is gedaald tot 4 procent en de inflatie is gestegen tot 3,75 procent. Wat destijds niet was voorzien, omschrijft hij als “de omvang van de uitbreiding van de AI-infrastructuur, de ontwikkelingen in het handelsbeleid of het conflict in het Midden-Oosten”. In de decemberramingen van de Fed zelf, gepubliceerd op 9 december, ligt de mediane inflatieprognose voor 2026 op 3,7 procent, gemeten aan de hand van de prijsindex voor persoonlijke consumptieve bestedingen. Dat ligt dicht bij de 3,75 procent die Williams noemt.
+
+Zijn uitleg over de bijdrage van AI bestaat uit twee delen. Aan de vraagzijde zijn de bedrijfsinvesteringen in de aanleg van AI-infrastructuur “omhooggeschoten”. De consumentenbestedingen waren “robuust, aangewakkerd door koerswinsten op de beurs, die zelf grotendeels voortkwamen uit optimisme over AI”. Aan de aanbodzijde groeit de productiviteit dit jaar met zo’n 2,75 procent, tegen gemiddeld ongeveer 2,25 procent sinds 2019. Dat tempo vergelijkt hij met “de technologiehausse van halverwege de jaren negentig tot halverwege het eerste decennium van deze eeuw”. Het resultaat noemt hij een economie met twee snelheden. Aan de ene kant jaagt AI de bestedingen aan, aan de andere kant blijven de investeringen in woningen en bouwwerken die losstaan van AI zwak.
+
+## Waaraan Williams de prijsstijgingen toeschrijft
+
+Williams wijst ook andere oorzaken dan AI aan. Volgens hem is de kerninflatie bij goederen vooral gestegen doordat hogere energieprijzen en invoerheffingen doorwerken in de prijzen. Hij verwacht dat die effecten zullen afnemen. De bijdrage van AI omschrijft hij anders. Hij spreekt van “een sterk toenemende vraag naar en een beperkt aanbod van goederen voor de uitbreiding van de AI-infrastructuur”. Welke goederen hij bedoelt, zegt hij niet. Een voorbeeld van krapte komt van cloudopslagbedrijf Backblaze. Uit het verslag over de harde schijven van het bedrijf in het derde kwartaal maakt The Register op dat Backblaze al twee kwartalen geen nieuwe modellen heeft toegevoegd omdat die niet beschikbaar waren. The Register voegt eraan toe dat Western Digital en Seagate hun productie voor 2026 vooraf hebben verkocht en dat de prijzen van harde schijven sinds eind 2025 sterk zijn gestegen.
+
+Via de lonen loopt de prijsdruk niet. Volgens Williams past de loonstijging bij de doelstelling van 2 procent, wijst de krapte-index van de New York Fed op een arbeidsmarkt die in grote lijnen in evenwicht is en zijn in de jongste consumentenenquête de inflatieverwachtingen voor zowel één als drie jaar gedaald. De arbeidsmarkt die hij schetst is sterk, functioneert ordelijk en drijft de prijzen niet op. Hij verwacht dat de werkloosheid de komende twee jaar geleidelijk daalt tot 3,75 procent. De mediane raming van het comité voor eind 2027 bedraagt 4,2 procent. Dat verschil laat zien hoezeer Williams in zijn toespraak zijn eigen visie geeft.
+
+De producentenprijzen wijzen in dezelfde richting. Op basis van gegevens van het Bureau of Labor Statistics meldde CFO Dive dat de producentenprijzen exclusief voeding en energie in november met 0,4 procent en over twaalf maanden met 4,9 procent stegen. De consumentenprijzen stegen met 3,7 procent. De journalist legt een verband tussen het producentencijfer, de invoerheffingen en de uitbreiding van de AI-infrastructuur. Het bureau zelf schrijft de stijging in zijn persbericht niet aan die oorzaken toe. Voor dit artikel konden de pagina’s van het bureau zelf niet worden geopend.
+
+## Twee renteverhogingen en een stille obligatiemarkt
+
+De centrale bank heeft al naar die inschatting gehandeld. Op 16 september verhoogde het comité de beoogde rentebandbreedte met een kwart procentpunt tot 3,75–4 procent. Op 9 december volgde opnieuw een verhoging, tot 4–4,25 procent. Beide keren stemden alle twaalf leden voor en niemand tegen. De mediane prognose voor de federal funds rate ligt eind 2027 op 4,6 procent, wat neerkomt op nog ongeveer twee verhogingen van een kwart procentpunt. Volgens Williams “zal het volgend jaar waarschijnlijk gepast zijn om het beleid nog wat verder te verkrappen”. Hij verwacht een inflatie van zo’n 2,5 procent in 2027 en 2,25 procent in 2028. In 2029 verwacht hij de doelstelling van 2 procent te halen.
+
+De uitbreiding van de AI-infrastructuur wordt deels gefinancierd op de obligatiemarkt en daar laten de renteverhogingen zich voelen. Fortune meldde op 12 december dat de grote cloudaanbieders begin en medio november nog veel obligaties uitgaven, maar dat de stroom nieuwe uitgiften “plotseling is geslonken tot een straaltje”. Het belangrijkste voorbeeld is Amazon. De enige obligatielening van dat bedrijf in de afgelopen maand lijkt een converteerbare lening van 13 miljard dollar te zijn geweest. Beleggers die bescherming zochten tegen wanbetaling door Oracle, prijsden een kans van 29 procent in dat het daar binnen vijf jaar van komt, tegen minder dan 10 procent een jaar eerder. CoreWeave kondigde een aandelenuitgifte van 3 miljard dollar aan. Torsten Slok, hoofdeconoom van Apollo, schreef dat “duurdere financiering door oplopende risico-opslagen op krediet binnenkort tot een vertraging van de kapitaalinvesteringen in AI kan dwingen”. Hans Mikkelsen, kredietstrateeg bij TD, verwacht dat de financieringsmarkt in de tweede helft van 2027 instort. Hij opperde dat de Fed dan zou kunnen besluiten de renteverhogingen te onderbreken of de rente te verlagen.
+
+De wisselwerking komt duidelijk uit de bronnen naar voren. Als de uitbreiding de vraag harder blijft opjagen dan het aanbod kan bijbenen, houdt de centrale bank de rente hoog. Blijft de rente hoog, dan wordt het lastiger de uitbreiding te financieren. Williams en Fortune voorspellen geen van beiden welke kant het eerst zal meegeven. De ramingen van beide blijven voorspellingen.
+
+## Wat de bronnen niet kunnen uitwijzen
+
+Er zijn twee beperkingen. De toespraak geeft het oordeel van één bestuurder aan de hand van een vooraf opgestelde tekst en bevat geen schatting van het aandeel van AI in de inflatie. De uitspraak dat de prijsdruk van AI “aanhoudend” is, is een voorspelling over het evenwicht in een veranderende toeleveringsketen. Hoelang die druk aanhoudt, zegt Williams niet.
+
+Williams besloot met een blik op het komende jaar. “De toekomst is een onontdekt land”, zei hij. Zijn voorspelling berust op de informatie die nu beschikbaar is. Daarna kwam hij terug op de doelstelling. “Het is onze taak om die waar te maken.”
+
+## Referenties
+
+- Board of Governors of the Federal Reserve System. (2026). *Federal Reserve issues FOMC statement*, 16 September. https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+- Board of Governors of the Federal Reserve System. (2026). *Federal Reserve issues FOMC statement*, 9 December. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- Board of Governors of the Federal Reserve System. (2026). *Summary of Economic Projections, December 2026: Table 1*. https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm
+- Ma, J. (2026). *The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion*. Fortune, 12 December. https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/
+- The Register. (2026). *Backblaze says AI hard disk shortage limits its choice of drives*, 15 December. https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
+- Tyson, J. (2026). *Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks*. CFO Dive, 15 December. https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/
+- Williams, J. C. (2026). *Undiscovered Country*. Federal Reserve Bank of New York, remarks at the GIC College of Central Bankers Symposium, 15 December. https://www.newyorkfed.org/newsevents/speeches/2026/wil261215

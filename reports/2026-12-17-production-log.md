@@ -79,3 +79,7 @@ All eight Claude desks filed. Reddit returned a login redirect and its RSS feed 
 | In brief / Nvidia chip-diversion case reaches Congress: Huang testifies again in closed session | 1 | 1 | 0 | 0 | 0 | 2 | Consequence |
 
 Google launched Gemini Titanium and two Live models. Both release slots and all other slots filled. No tension received a 2. Williams leads on the economy-wide implications of the rate decision.
+
+## Digest
+
+Read Williams's speech, LinkedIn's review, Google's two launch announcements, the formal repository and Epoch's report for the six top stories. Checked the FTC release and Rhode Island attorney general's announcement. Legal filings are allegations. Tests run by model vendors and project authors are attributed. Regional and paywalled sources with partial access are identified where used. No independent reproduction of model benchmarks.

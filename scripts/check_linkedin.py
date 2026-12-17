@@ -6,11 +6,14 @@ Usage:
     python3 scripts/check_linkedin.py --strict FILE…  # new editions: also front matter
                                                       # and the comparison with the digest
 
-An edition condenses the Slovak digest named in its `digest` field (see
-prompts/linkedin-edition-prompt.md). The strict check makes sure every top
-story of the digest has its block, in order, linking only that story's
-sources, and that the body uses only the formatting LinkedIn's editor keeps
-when the page is pasted into it.
+An edition goes with the Slovak digest named in its `digest` field (see
+prompts/linkedin-edition-prompt.md). Its file holds the opening and the
+"Ďalej v dnešnom prehľade" list; the page inserts the digest's whole
+"## Hlavné správy" section between them. The strict check makes sure the
+digest has that section, that the file has no story blocks of its own, and
+that the body uses only the formatting LinkedIn's editor keeps when the page
+is pasted into it. Editions written before that, with their own story
+blocks, get the format checks only.
 
 Exits 1 if any check fails.
 """
@@ -31,7 +34,6 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july",
 
 TOP_STORIES = "## Hlavné správy"
 FURTHER = "## Ďalej v dnešnom prehľade"
-SOURCE_LINE = re.compile(r"^(\*\*)?Zdroje?:(\*\*)? ")
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
 # A link to a section of the digest, as the "Ďalej" list writes it: [Výskum](#výskum).
 SECTION_LINK = re.compile(r"\[([^\]]+)\]\(#([^)\s]+)\)")
@@ -59,11 +61,9 @@ UNSUPPORTED = [
 ]
 
 LIMITS = {"title": 70, "description": 160, "heading": 90, "bullet": 160, "hook": 200}
-# images.Text wraps the cover title only at spaces; a longer word runs off the image.
-COVER_WORD = 28
 SHARE_CHARS = (300, 700)
 MAX_HASHTAGS = 3
-BODY_WORDS = (200, 900)
+BODY_WORDS = (60, 400)
 FURTHER_ITEMS = (3, 8)
 # Digest sections the "Ďalej" list never links.
 NOT_FURTHER = ("## Hlavné správy", "## Biznis v skratke")
@@ -152,44 +152,20 @@ def check_structure(body, digest_body):
     parts = sections(body)
     opening = [l for l in parts[0][1] if l.strip()]
     if not opening:
-        errors.append("no opening paragraph before the first story")
+        errors.append("no opening paragraph before the top stories")
     if any(l.startswith("- ") for l in opening):
         errors.append("the opening is one or two sentences, not a list")
 
-    stories = [(h, ls) for h, ls in parts[1:] if not h.startswith(FURTHER)]
+    stories = [h for h, _ in parts[1:] if not h.startswith(FURTHER)]
     further = [(h, ls) for h, ls in parts[1:] if h.startswith(FURTHER)]
-    if further and parts[-1][0] != further[0][0]:
-        errors.append(f"'{FURTHER}' must be the last section")
+    if stories:
+        errors.append(f"the file holds no story blocks (the page copies the digest's '{TOP_STORIES}' itself); remove: {stories[0][:60]}")
     if len(further) > 1:
         errors.append(f"'{FURTHER}' appears more than once")
-
-    for heading, lines in stories:
-        if len(plain(heading[3:])) > LIMITS["heading"]:
-            errors.append(f"heading longer than {LIMITS['heading']} characters: {heading[3:50]}…")
-        if heading.endswith("."):
-            errors.append(f"heading ends with a period: {heading[3:50]}…")
-        nonblank = [l for l in lines if l.strip()]
-        if len(nonblank) < 2 or not SOURCE_LINE.match(nonblank[-1]):
-            errors.append(f"story '{heading[3:40]}…' needs its paragraph, then the Zdroj line last")
-
-    expected = digest_top_stories(digest_body) if digest_body is not None else None
-    if expected is not None:
-        if not expected:
-            errors.append(f"digest has no '{TOP_STORIES}' section with bold-led stories")
-        elif len(stories) != len(expected):
-            errors.append(f"{len(stories)} story blocks, but the digest has {len(expected)} top stories")
-        for i, ((heading, lines), (sources, cited)) in enumerate(zip(stories, expected), start=1):
-            source_lines = [l for l in lines if SOURCE_LINE.match(l)]
-            if len(source_lines) != 1:
-                errors.append(f"story {i} ({heading[3:40]}…) needs exactly one 'Zdroj:'/'Zdroje:' line")
-            linked = [u for l in lines for _, u in LINK.findall(l)]
-            if not linked:
-                errors.append(f"story {i} ({heading[3:40]}…) links no source")
-            if stray := [u for u in linked if u not in sources]:
-                errors.append(f"story {i} ({heading[3:40]}…) links {stray[0]}, which is not among that top story's sources in the digest")
-            given = [u for l in source_lines for _, u in LINK.findall(l)]
-            if cited and source_lines and given != cited[:3]:
-                errors.append(f"story {i} ({heading[3:40]}…): the Zdroj line must link {cited[:3]}, the digest's sources for that story in their order")
+    if [u for l in opening for u in urls(l)]:
+        errors.append("the opening links nothing (the top stories carry their sources)")
+    if digest_body is not None and not digest_top_stories(digest_body):
+        errors.append(f"digest has no '{TOP_STORIES}' section with bold-led stories")
 
     if further:
         items = [l for l in further[0][1] if l.startswith("- ")]
@@ -264,8 +240,6 @@ def check(path, strict):
     title = str(meta.get("title", "")).strip()
     if title.endswith("."):
         errors.append("title ends with a period")
-    if long := [w for w in title.split() if len(w) > COVER_WORD]:
-        errors.append(f"title word {long[0]!r} is longer than {COVER_WORD} characters (the cover image cannot wrap it)")
     for key in ("title", "description", "share"):
         if EMOJI.search(str(meta.get(key, ""))):
             errors.append(f"{key} has an emoji")

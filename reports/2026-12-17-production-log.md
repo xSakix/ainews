@@ -91,3 +91,6 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-tha
 ## LinkedIn edition
 
 content/linkedin/2026-12-17.sk.md: Williams pripisuje výstavbe infraštruktúry pre AI tlak na ceny v USA. Six top stories (Fed, hiring, Titanium, Duplex, formal and Epoch) and eight further section links. The strict edition check passed.
+
+## LinkedIn edition
+content/linkedin/2026-12-17.sk.md: Williams pripisuje výstavbe infraštruktúry pre AI tlak na ceny v USA. Rewrite with revised prompts, 6 top stories and 8 further items. Strict check passed. Digest uses “požiadaviek na začlenenie” for pull requests in YouTube.

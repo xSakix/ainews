@@ -9,7 +9,7 @@ slug = "nula-ktora-vyvracia-tvrdenie-programovacieho-agenta"
 
 Odpoveď v ukážke projektu je nula. Programovací agent dostal funkciu, ktorá zdvojnásobí prirodzené číslo, a tvrdenie, že výsledok je vždy nepárny. Nástroj vráti vstup, ktorý tvrdenie vyvracia. Dvojnásobok nuly je nula. Aj zvyšok po delení dvoma je nula, hoci navrhnutá vlastnosť vyžaduje jednotku.
 
-Vývojár môže spor rozhodnúť bez toho, aby čítal čo i len riadok agentovej úvahy. Vstup, výpočet aj očakávaný výsledok sa zmestia na obrazovku. Druhý príklad z toho istého projektu vyzerá na prvý pohľad podobne. Nástroj znova hlási problém s dôkazom. Tentoraz by však bolo chybou meniť tvrdenie.
+Vývojár môže spor rozhodnúť bez toho, aby čítal čo i len riadok z úvah agenta. Vstup, výpočet aj očakávaný výsledok sa zmestia na obrazovku. Druhý príklad z toho istého projektu vyzerá na prvý pohľad podobne. Nástroj znova hlási problém s dôkazom. Tentoraz by však bolo chybou meniť tvrdenie.
 
 ## Keď tvrdenie obstojí aj po neúspešnom dôkaze
 

@@ -63,18 +63,25 @@
     </div>
   </header>
 
-  {{- /* The cover is drawn in ChatGPT by the "Pixeart robot creator"
-         skill (called with @ + its name), which takes the digest's main
-         section and draws a quirky pixel-art robot from it. */}}
+  {{- /* Keep the cover separate from the rich-text clipboard. */}}
+  {{- $cover := printf "images/digests/%s.jpg" $editionDate }}
+  {{- $ready := fileExists (printf "static/%s" $cover) }}
   {{- with $digestTop }}
   <section class="li-part">
     <h2>1. Obrázok na obálku</h2>
+    {{ if $ready }}
+    <img src="{{ $cover | relURL }}" width="1920" height="1080" style="display:block;width:100%;height:auto" alt="Ilustrácia k vydaniu z {{ $dayText }}">
+    <a class="li-button" href="{{ $cover | relURL }}" download="{{ $editionDate }}.jpg">Stiahnuť obrázok</a>
+    <p class="li-note">JPG · 1920 × 1080 px · V editore LinkedInu nahrajte obrázok ako obálku.</p>
+    <details><summary>Vytvoriť iný obrázok v ChatGPT</summary>
+    {{ end }}
     <p class="li-note">Skopírujte prompt nižšie (skill <em>Pixeart robot creator</em> a celú hlavnú sekciu prehľadu) a vložte ho do ChatGPT. Ak ChatGPT po vložení skill neponúkne, napíšte <em>@</em>, vyberte <em>Pixeart robot creator</em> a vložte text bez prvého riadku. Hotový obrázok stiahnite a v editore LinkedInu ho nahrajte ako obálku.</p>
     <div class="li-field li-body post-content" id="li-cover-prompt">
       <p>@Pixeart robot creator</p>
       {{ $.RenderString . }}
     </div>
     <button type="button" class="li-button" data-copy="li-cover-prompt">Kopírovať prompt pre ChatGPT</button>
+    {{ if $ready }}</details>{{ end }}
   </section>
   {{- end }}
 

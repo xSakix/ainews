@@ -11,11 +11,11 @@ Two AI systems share the work. **Claude** runs every research desk early each mo
 
 ## How this run works
 
-**Three passes, one file at a time.** Pass 1 publishes the English edition: a plan, the digest, then your article. Pass 2 adds the Slovak twins, one by one. Pass 3 condenses the Slovak digest into the day's edition of the Slovak LinkedIn newsletter. Work on one file at a time and publish it the moment it is finished (see "Publishing a file"): commit it and push it to `main` before you start the next one. Never hold finished work back for a later commit.
+**Four passes, one file at a time.** Pass 1 publishes the English edition: a plan, the digest, then your article. Pass 2 adds the Slovak twins, one by one. Pass 3 condenses the Slovak digest into the day's edition of the Slovak LinkedIn newsletter. Pass 4 adds one shared cover after the text is published. Work on one file at a time and publish it the moment it is finished (see "Publishing a file"): commit it and push it to `main` before you start the next one. Never hold finished work back for a later commit.
 
 **Resume, never restart.** A run can stop at any point — a time limit, a usage limit, an error. Running this prompt again must continue where the last run stopped. Start every run with Step 0, which reads what is already on `main` today and skips everything that is done.
 
-**When you are done.** Pass 1 is complete when the digest is on `main` in English and `reports/YYYY-MM-DD-article-gpt.md` has a final status (`published`, `none` or `failed`). Pass 2 is complete when every English post that needs a Slovak twin has one or has a skip logged in the production log. Pass 3 is complete when `content/linkedin/YYYY-MM-DD.sk.md` is on `main`, or the production log says why it could not be written today. Start each pass only after the one before it is complete, and carry on until Pass 3 is done or the run stops. Do not stop to ask for review: nobody is watching this run and nobody will answer. Then end with the final message (see "Final message").
+**When you are done.** Pass 1 is complete when the digest is on `main` in English and `reports/YYYY-MM-DD-article-gpt.md` has a final status (`published`, `none` or `failed`). Pass 2 is complete when every English post that needs a Slovak twin has one or has a skip logged in the production log. Pass 3 is complete when `content/linkedin/YYYY-MM-DD.sk.md` is on `main`, or the production log says why it could not be written today. Start each pass only after the one before it is complete, and carry on until Pass 4 is done or the run stops. Do not stop to ask for review: nobody is watching this run and nobody will answer. Then end with the final message (see "Final message").
 
 **What you may do.** Everything the run needs is authorised: reading the repository, fetching sources, writing files, running the checks, committing, and pushing to `main` after each finished file. Those pushes are the run's only external writes. Ask no questions and wait for no approval. When something is ambiguous, choose the reading that best serves `prompts/editorial-profile.md`, note the choice in the production log, and continue.
 
@@ -35,7 +35,7 @@ Two AI systems share the work. **Claude** runs every research desk early each mo
 
 1. Pull the latest `main` (`git pull --rebase origin main`).
 2. If `reports/YYYY-MM-DD-plan.md` does not exist for today, start Pass 1 at Task A.
-3. If it exists, read it. If the digest's status is `todo`, continue at Task C. Otherwise, if `reports/YYYY-MM-DD-article-gpt.md` is missing or has the status `writing`, continue at Task D. Otherwise go to Pass 2, then Pass 3.
+3. If it exists, read it. If the digest's status is `todo`, continue at Task C. Otherwise, if `reports/YYYY-MM-DD-article-gpt.md` is missing or has the status `writing`, continue at Task D. Otherwise go to Pass 2, then Pass 3 and Pass 4.
 4. Before you continue, if today's production log has a digest entry that starts `unvalidated:`, run `python3 scripts/check_posts.py --strict` on the digest, fix and publish any failure with the message `Validate digest YYYY-MM-DD`, and log the `ok:` line. Pass 2 does not start while the English digest is unvalidated.
 
 ## Pass 1 — English
@@ -105,6 +105,10 @@ When Pass 2 ends, pull `main` once more: if Claude's article arrived after you b
 
 Follow `prompts/linkedin-run.md` for today. It condenses today's Slovak digest into the day's edition of the newsletter "Svet AI tvorený AI" with `prompts/linkedin-edition-prompt.md`, checks it with `scripts/check_linkedin.py`, and publishes `content/linkedin/YYYY-MM-DD.sk.md` with its own commit message. Keep the Slovak digest's terminology exactly as it stands there: the edition never swaps a term for a more generic word and never drops a gloss. If the edition is already on `main`, it stops at once. If today's Slovak digest is not on `main` (Pass 2 skipped it), it logs that and stops; never write an edition from the English digest. The edition page lists the day's articles on its own (the Slovak twin, or the English original while the twin is missing), so it does not wait for any of them.
 
+## Pass 4 — Shared illustration
+
+Follow `prompts/image-run.md` for today even if Pass 3 found an existing edition or skipped it. A stop in the LinkedIn instructions ends only Pass 3. Use the existing digest, never rewrite it. This pass is complete when the validated cover is registered on main or the log records why it was skipped. Publish the cover, its generated Hugo rule and the log together as one exception to single-file publishing. Never delay or roll back text for an image.
+
 ## Assembling the digest
 
 Work in a directory outside the repository (e.g. `/tmp/ainews/`) until the file is ready to publish. Add `date` and `draft` to the writer's front matter:
@@ -134,7 +138,7 @@ draft = false
 
 ## Final message
 
-However the run ends, after Pass 3 or earlier, end it with a short message in the chat, so the publisher can go straight to the day's LinkedIn edition:
+However the run ends, after Pass 4 or earlier, end it with a short message in the chat, so the publisher can go straight to the day's LinkedIn edition:
 
 ```
 LinkedIn edition: https://ai-news-daily.xyz/sk/linkedin/YYYY-MM-DD/
@@ -142,6 +146,7 @@ Title: <the edition's title>
 Pass 1: <done, or where it stopped and why>
 Pass 2: <done, or where it stopped and why>
 Pass 3: <done, or where it stopped and why>
+Pass 4: <cover URL, reused URL or reason unavailable>
 ```
 
 - Write the edition's address as a bare URL on its own line, with today's date, so it can be clicked. The page goes live when Cloudflare finishes building the push, a few minutes after it.

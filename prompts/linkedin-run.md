@@ -70,7 +70,7 @@ with the edition date, the address as a bare URL on its own line so it can be cl
 Not part of the run; it is written here so the whole pipeline is in one place. The edition page, https://ai-news-daily.xyz/sk/linkedin/YYYY-MM-DD/, shows the edition's parts in the order below, each with a copy button, and https://ai-news-daily.xyz/sk/linkedin/ lists all editions.
 
 1. On LinkedIn, in a desktop browser (the mobile app cannot publish articles): Write article, then choose the newsletter "Svet AI tvorený AI" in the editor's top-left menu.
-2. Cover: copy the cover prompt from the edition page into ChatGPT. It is `@Pixeart robot creator`, which calls that skill, followed by the digest's whole main section; the skill draws a quirky pixel-art robot from it (if pasting does not pick the skill, type `@`, choose it, and paste the rest). Download the picture and upload it as the cover.
+2. Cover: click „Stiahnuť obrázok“ on the edition page and upload the JPEG in LinkedIn's editor. Pass 4 of the daily run handles the cover separately. If absent, run prompts/image-run.md for that date or use the manual prompt on the page.
 3. Title: copy and paste.
 4. Text: press "Kopírovať text vydania" and paste it into the editor's body. The headings, links and lists come along, with the day's articles at the top, then the opening, the digest's whole top-stories section, the list of further items, and the closing block with the link to the full digest and the AI label at the end.
 5. Optional: in Manage → Settings, paste the SEO description.

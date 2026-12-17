@@ -94,3 +94,6 @@ content/linkedin/2026-12-17.sk.md: Williams pripisuje výstavbe infraštruktúry
 
 ## LinkedIn edition
 content/linkedin/2026-12-17.sk.md: Williams pripisuje výstavbe infraštruktúry pre AI tlak na ceny v USA. Rewrite with revised prompts, 6 top stories and 8 further items. Strict check passed. Digest uses “požiadaviek na začlenenie” for pull requests in YouTube.
+
+## Daily cover
+Generated static/images/digests/2026-12-17.jpg from the Slovak lead story. RGB JPEG, 1920 × 1080, 459268 bytes. Registered for all digest languages. Image check passed.

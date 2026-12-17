@@ -150,12 +150,6 @@
 .li-body.post-content {
     padding: 16px 20px;
 }
-.li-cover {
-    width: 100%;
-    border: 1px solid var(--border);
-    height: auto;
-    border-radius: var(--radius);
-}
 .li-button {
     display: inline-block;
     margin-top: 8px;

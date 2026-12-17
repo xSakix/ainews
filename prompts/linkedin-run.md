@@ -1,6 +1,6 @@
 # LinkedIn edition run
 
-This file turns the day's Slovak digest into the day's edition of "Svet AI tvorený AI", the Slovak LinkedIn newsletter of AI News Daily (https://www.linkedin.com/newsletters/svet-ai-tvoren%C3%BD-ai-7349186484307951619/). The edition is a short condensation of the digest, written with `prompts/linkedin-edition-prompt.md`, and published on the site as an unlisted page that the publisher copies into LinkedIn's newsletter editor.
+This file turns the day's Slovak digest into the day's edition of "Svet AI tvorený AI", the Slovak LinkedIn newsletter of AI News Daily (https://www.linkedin.com/newsletters/svet-ai-tvoren%C3%BD-ai-7349186484307951619/). The edition carries the digest's top stories word for word (the site copies the whole `## Hlavné správy` section into the page) under a short opening, followed by a list pointing to the rest of the digest; the opening, the list and the front matter are written with `prompts/linkedin-edition-prompt.md`, and published on the site as an unlisted page that the publisher copies into LinkedIn's newsletter editor.
 
 All paths are relative to the repository root. Read the prompts from the local files, not from github.com. "Today" means today's date in the Europe/Bratislava time zone (`TZ=Europe/Bratislava date +%F`).
 
@@ -34,7 +34,7 @@ LinkedIn has no API for newsletter editions, so the last step is the publisher's
 
 1. Read `prompts/linkedin-edition-prompt.md`, then the Slovak digest.
 2. Apply the prompt to the digest. Its output is the complete edition file. Save it outside the repository as `/tmp/ainews-linkedin/YYYY-MM-DD.sk.md` (create the directory if needed), with the edition date in the file name.
-3. From the repository root, run `python3 scripts/check_linkedin.py --strict /tmp/ainews-linkedin/YYYY-MM-DD.sk.md`. It checks the TOML front matter and its lengths, that the digest named in `digest` exists and has the same date, that every top story of the digest has its block in the same order and links only that story's sources, that every URL is in the digest, that the further-items list has one bullet per remaining digest section, each ending with a link to that section of the digest, and that the body uses only the formatting LinkedIn keeps. Fix every failure and run it again. If the script cannot run (no local checkout, no Python), the edition is not checked: do not publish it; log `blocked: validation (<reason>)` in the production log and stop. A count made by hand is not a check.
+3. From the repository root, run `python3 scripts/check_linkedin.py --strict /tmp/ainews-linkedin/YYYY-MM-DD.sk.md`. It checks the TOML front matter and its lengths, that the digest named in `digest` exists, has the same date and has a `## Hlavné správy` section, that the file has no story blocks of its own (the site copies the top stories), that every URL is in the digest, that the further-items list has one bullet per remaining digest section, each ending with a link to that section of the digest, and that the body uses only the formatting LinkedIn keeps. Fix every failure and run it again. If the script cannot run (no local checkout, no Python), the edition is not checked: do not publish it; log `blocked: validation (<reason>)` in the production log and stop. A count made by hand is not a check.
 4. When it passes, copy it to `content/linkedin/YYYY-MM-DD.sk.md`. The file name is the page's address: https://ai-news-daily.xyz/sk/linkedin/YYYY-MM-DD/.
 5. If the file still fails after a second round of fixes, leave it out of the repository. Append the check's failing lines to the log under `## LinkedIn edition`, publish the log alone and stop. As in Step 0.4, a standalone run with "Date: YYYY-MM-DD" can try again later.
 
@@ -44,7 +44,7 @@ LinkedIn has no API for newsletter editions, so the last step is the publisher's
 
    ```
    ## LinkedIn edition
-   content/linkedin/YYYY-MM-DD.sk.md: <title>. <one line: which top stories, how many further items, anything flagged>
+   content/linkedin/YYYY-MM-DD.sk.md: <title>. <one line: how many top stories the digest carries, how many further items, anything flagged>
    ```
 
 2. Publish the edition and the log together, with the message `LinkedIn edition YYYY-MM-DD` (see "Publishing").
@@ -67,12 +67,12 @@ with the edition date, the address as a bare URL on its own line so it can be cl
 
 ## The publisher's step
 
-Not part of the run; it is written here so the whole pipeline is in one place. The edition page, https://ai-news-daily.xyz/sk/linkedin/YYYY-MM-DD/, shows the edition's parts in the order below, each with a copy button (a download link for the cover), and https://ai-news-daily.xyz/sk/linkedin/ lists all editions.
+Not part of the run; it is written here so the whole pipeline is in one place. The edition page, https://ai-news-daily.xyz/sk/linkedin/YYYY-MM-DD/, shows the edition's parts in the order below, each with a copy button, and https://ai-news-daily.xyz/sk/linkedin/ lists all editions.
 
 1. On LinkedIn, in a desktop browser (the mobile app cannot publish articles): Write article, then choose the newsletter "Svet AI tvorený AI" in the editor's top-left menu.
-2. Cover: download the cover image from the edition page and upload it.
+2. Cover: copy the cover prompt from the edition page into ChatGPT, where `@Pixeart robot creator` calls that skill (if pasting does not pick the skill, type `@`, choose it, and paste the rest). Download the picture and upload it as the cover.
 3. Title: copy and paste.
-4. Text: press "Kopírovať text vydania" and paste it into the editor's body. The headings, links and lists come along, with the day's articles at the top and the closing block with the link to the full digest and the AI label at the end.
+4. Text: press "Kopírovať text vydania" and paste it into the editor's body. The headings, links and lists come along, with the day's articles at the top, then the opening, the digest's whole top-stories section, the list of further items, and the closing block with the link to the full digest and the AI label at the end.
 5. Optional: in Manage → Settings, paste the SEO description.
 6. Publish, or schedule with the clock icon next to Publish. LinkedIn asks for the text of the post that announces the edition: paste the share post, and add a line of your own if you like.
 7. Optional: record the published edition's address in the edition file as `linkedin = "https://www.linkedin.com/pulse/…"` (the editions list then marks it as published). A run never changes this field.

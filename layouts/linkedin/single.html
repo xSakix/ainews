@@ -4,6 +4,11 @@
        they are not lost below the digest, and ends with a closing block
        built here that links the full digest and carries the AI-generated
        label (EU AI Act, Art. 50).
+       The main section is the digest's "## Hlavné správy", copied whole:
+       the edition file holds only the opening and the "Ďalej v dnešnom
+       prehľade" list, and the section is inserted between them here.
+       Editions written before that (with their own story blocks under ##
+       headings) are shown as written.
        LinkedIn's editor keeps a pasted link's text but drops its address,
        so every link in the edition's text shows its full URL (see also
        layouts/linkedin/_markup/render-link.html).
@@ -30,20 +35,19 @@
   {{- end }}
 {{- end }}
 
-{{- /* Cover: the brand base image with the date and the edition's title.
-       Only editions from the last 30 days get one: it is needed until the
-       edition is on LinkedIn, and every cover costs build time. */}}
-{{- $cover := false }}
-{{- $recent := ($day.AddDate 0 0 30).After now }}
-{{- with and $recent (resources.Get "images/linkedin-cover-base.png") }}
-  {{- $font := resources.Get "fonts/DejaVuSans-Bold.ttf" }}
-  {{- $size := cond (gt (strings.RuneCount $.Title) 60) 70 84 }}
-  {{- /* The base is 1770 px wide: images.Text wraps 20 px before the right
-         edge, so the 150 px right margin is padded back after the text. */}}
-  {{- $cover = . | images.Filter
-        (images.Text $dayText (dict "font" $font "size" 46 "x" 150 "y" 400 "color" "#2dd4bf"))
-        (images.Text $.Title (dict "font" $font "size" $size "x" 150 "y" 480 "color" "#ffffff" "linespacing" 18))
-        (images.Padding 0 150 0 0 "#1d1e20") }}
+{{- /* The edition's text: the opening, then the digest's top stories
+       copied whole, then the "Ďalej" list. RenderString runs the section
+       through this page's render hooks, so its bare source URLs stay full
+       URLs that survive the paste into LinkedIn. */}}
+{{- $raw := .RawContent }}
+{{- $further := "\n## Ďalej v dnešnom prehľade" }}
+{{- $parts := split (printf "\n%s" $raw) $further }}
+{{- $opening := index $parts 0 }}
+{{- $top := "" }}
+{{- if and $digest (not (findRE `(?m)^## ` $opening)) }}
+  {{- range split $digest.RawContent "\n## " }}
+    {{- if hasPrefix . "Hlavné správy" }}{{ $top = printf "## %s" . }}{{ end }}
+  {{- end }}
 {{- end }}
 
 <article class="post-single linkedin-edition">
@@ -58,13 +62,14 @@
     </div>
   </header>
 
-  {{- with $cover }}
+  {{- /* The cover is drawn in ChatGPT by the "Pixeart robot creator"
+         skill; the page gives the prompt that calls it (@ + skill name). */}}
   <section class="li-part">
     <h2>1. Obrázok na obálku</h2>
-    <img class="li-cover" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Obálka vydania: {{ $.Title }}">
-    <p><a class="li-button" href="{{ .RelPermalink }}" download="svet-ai-{{ $day.Format "2006-01-02" }}.png">Stiahnuť obrázok ({{ .Width }} × {{ .Height }})</a></p>
+    <p class="li-note">V ChatGPT vložte prompt nižšie. Ak ChatGPT po vložení skill neponúkne, napíšte <em>@</em>, vyberte <em>Pixeart robot creator</em> a vložte zvyšok promptu. Hotový obrázok stiahnite a v editore LinkedInu ho nahrajte ako obálku (odporúčaná veľkosť 1920 × 1080).</p>
+    <p class="li-field" id="li-cover-prompt">@Pixeart robot creator Obrázok na obálku slovenského newslettera o AI „Svet AI tvorený AI“, vydanie z {{ $dayText }}. Téma vydania: {{ .Title }}. Formát na šírku 16 : 9 (1920 × 1080), bez textu v obrázku.</p>
+    <button type="button" class="li-button" data-copy="li-cover-prompt">Kopírovať prompt pre ChatGPT</button>
   </section>
-  {{- end }}
 
   <section class="li-part">
     <h2>2. Názov</h2>
@@ -86,7 +91,13 @@
       {{- with $digest }}
       <p><em>Výber z denného prehľadu AI News Daily, {{ $dayText }}: <a href="{{ .Permalink }}">{{ .Permalink }}</a></em></p>
       {{- end }}
+      {{- if $top }}
+      {{ $.RenderString $opening }}
+      {{ $.RenderString $top }}
+      {{ with index $parts 1 }}{{ $.RenderString (printf "%s%s" $further .) }}{{ end }}
+      {{- else }}
       {{ .Content }}
+      {{- end }}
       {{- with $digest }}
       <p><strong>Celý denný prehľad</strong> so všetkými správami dňa a odkazmi na zdroje: {{ .Title }}, <a href="{{ .Permalink }}">{{ .Permalink }}</a></p>
       {{- end }}

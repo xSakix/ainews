@@ -43,12 +43,13 @@
 {{- $further := "\n## Ďalej v dnešnom prehľade" }}
 {{- $parts := split (printf "\n%s" $raw) $further }}
 {{- $opening := index $parts 0 }}
-{{- $top := "" }}
-{{- if and $digest (not (findRE `(?m)^## ` $opening)) }}
-  {{- range split $digest.RawContent "\n## " }}
-    {{- if hasPrefix . "Hlavné správy" }}{{ $top = printf "## %s" . }}{{ end }}
+{{- $digestTop := "" }}
+{{- with $digest }}
+  {{- range split .RawContent "\n## " }}
+    {{- if hasPrefix . "Hlavné správy" }}{{ $digestTop = printf "## %s" . }}{{ end }}
   {{- end }}
 {{- end }}
+{{- $top := cond (findRE `(?m)^## ` $opening) "" $digestTop }}
 
 <article class="post-single linkedin-edition">
   <header class="post-header">
@@ -63,13 +64,19 @@
   </header>
 
   {{- /* The cover is drawn in ChatGPT by the "Pixeart robot creator"
-         skill; the page gives the prompt that calls it (@ + skill name). */}}
+         skill (called with @ + its name), which takes the digest's main
+         section and draws a quirky pixel-art robot from it. */}}
+  {{- with $digestTop }}
   <section class="li-part">
     <h2>1. Obrázok na obálku</h2>
-    <p class="li-note">V ChatGPT vložte prompt nižšie. Ak ChatGPT po vložení skill neponúkne, napíšte <em>@</em>, vyberte <em>Pixeart robot creator</em> a vložte zvyšok promptu. Hotový obrázok stiahnite a v editore LinkedInu ho nahrajte ako obálku (odporúčaná veľkosť 1920 × 1080).</p>
-    <p class="li-field" id="li-cover-prompt">@Pixeart robot creator Obrázok na obálku slovenského newslettera o AI „Svet AI tvorený AI“, vydanie z {{ $dayText }}. Téma vydania: {{ .Title }}. Formát na šírku 16 : 9 (1920 × 1080), bez textu v obrázku.</p>
+    <p class="li-note">Skopírujte prompt nižšie (skill <em>Pixeart robot creator</em> a celú hlavnú sekciu prehľadu) a vložte ho do ChatGPT. Ak ChatGPT po vložení skill neponúkne, napíšte <em>@</em>, vyberte <em>Pixeart robot creator</em> a vložte text bez prvého riadku. Hotový obrázok stiahnite a v editore LinkedInu ho nahrajte ako obálku.</p>
+    <div class="li-field li-body post-content" id="li-cover-prompt">
+      <p>@Pixeart robot creator</p>
+      {{ $.RenderString . }}
+    </div>
     <button type="button" class="li-button" data-copy="li-cover-prompt">Kopírovať prompt pre ChatGPT</button>
   </section>
+  {{- end }}
 
   <section class="li-part">
     <h2>2. Názov</h2>

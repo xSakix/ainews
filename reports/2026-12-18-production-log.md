@@ -75,3 +75,7 @@ All eight desks filed. Reddit returned a login redirect and its RSS feed returne
 | In brief | Micron plans a $25 billion HBM packaging plant in Marcy, New York | 1 | 1 | 1 | 1 | 0 | 4 | Consequence |
 
 All top slots filled. Mistral released a major model family, giving two release slots. No tension scored 2. ATLAS leads on measured breadth and depth across occupations.
+
+## English digest
+
+Lead reporting used the ATLAS preprint, ECB statement, Mistral announcement and cards, Hydra model card, Steam project methodology and benchmark audit.

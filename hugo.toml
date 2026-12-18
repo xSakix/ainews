@@ -21,6 +21,10 @@ enableRobotsTXT = true   # rendered from layouts/robots.txt
 # can jump straight to a section. Narrative articles stay without one.
 # The path glob matches every edition's copy of a digest.
 [[cascade]]
+  target = { path = "/posts/ai-daily-digest-for-18-december-2026" }
+  params = { ShowToc = true, TocOpen = true, images = ["images/digests/2026-12-18.jpg"], cover = { image = "images/digests/2026-12-18.jpg", hiddenInList = true } }
+
+[[cascade]]
   target = { path = "/posts/ai-daily-digest-for-17-december-2026" }
   params = { ShowToc = true, TocOpen = true, images = ["images/digests/2026-12-17.jpg"], cover = { image = "images/digests/2026-12-17.jpg", hiddenInList = true } }
 

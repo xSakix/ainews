@@ -89,3 +89,7 @@ ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-
 ## LinkedIn edition
 
 Published content/linkedin/2026-12-18.sk.md. Strict validation: 1 checked, 0 with problems.
+
+## Daily cover
+
+Original workshop illustration, cropped to 1920 × 1080 RGB. Inspected the JPEG and registered its Hugo rule. OK static/images/digests/2026-12-18.jpg (546167 bytes).

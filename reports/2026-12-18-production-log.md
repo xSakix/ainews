@@ -83,3 +83,5 @@ Lead reporting used the ATLAS preprint, ECB statement, Mistral announcement and 
 ## Translation notes
 
 ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
+
+ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md

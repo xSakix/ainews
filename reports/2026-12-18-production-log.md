@@ -79,3 +79,7 @@ All top slots filled. Mistral released a major model family, giving two release 
 ## English digest
 
 Lead reporting used the ATLAS preprint, ECB statement, Mistral announcement and cards, Hydra model card, Steam project methodology and benchmark audit.
+
+## Translation notes
+
+ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md

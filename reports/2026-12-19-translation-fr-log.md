@@ -8,3 +8,7 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-seven-se
 
 ## payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.fr.md (missing)
 ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.md
+
+## ai-daily-digest-for-18-december-2026.fr.md (missing)
+ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
+The English groups several reports without explicitly identifying the second project or speaker, notably under Molmo 3, MIXI, Magnitude, Unsloth, ComfyUI, the Claude safeguards and the year-end videos. The grouping and repeated details are preserved without inferring attribution. The Vending-Bench headline uses the explicit 10^48 figure from the body to avoid short-scale ambiguity.

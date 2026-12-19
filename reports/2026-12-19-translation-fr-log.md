@@ -25,3 +25,6 @@ ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17
 
 ## the-zero-that-disproves-a-coding-agents-claim.fr.md (missing)
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-that-disproves-a-coding-agents-claim.md
+
+## the-fed-now-counts-the-ai-boom-among-inflations-causes.fr.md (missing)
+ok: 5 headings, 14 paragraphs, 7 list items and 7 source URLs match the-fed-now-counts-the-ai-boom-among-inflations-causes.md

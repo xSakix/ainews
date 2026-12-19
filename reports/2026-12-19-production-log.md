@@ -22,3 +22,7 @@ Tension sources: https://news.ycombinator.com/item?id=50956530, https://github.c
 ## English digest
 
 Lead sources opened: ADP, Micron’s SEC filing, announcements from Google and OpenAI, the chonk.cpp project and Epoch AI’s study.
+
+## Translation notes
+
+ok: 10 headings, 119 paragraphs and 121 source URLs match ai-daily-digest-for-19-december-2026.md

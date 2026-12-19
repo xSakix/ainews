@@ -28,3 +28,7 @@ Lead sources opened: ADP, Micron’s SEC filing, announcements from Google and O
 ok: 10 headings, 119 paragraphs and 121 source URLs match ai-daily-digest-for-19-december-2026.md
 
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-seven-seconds-before-108-tokens-a-second.md
+
+## LinkedIn edition
+
+Published content/linkedin/2026-12-19.sk.md. Strict validation: 1 checked, 0 with problems.

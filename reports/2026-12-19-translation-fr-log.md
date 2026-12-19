@@ -15,3 +15,7 @@ The English groups several reports without explicitly identifying the second pro
 
 ## what-steams-ai-disclosure-box-can-tell-you.fr.md (missing)
 ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md
+
+## ai-touches-most-jobs-but-rarely-most-of-a-job.fr.md (missing)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-most-jobs-but-rarely-most-of-a-job.md
+The English says just under 10% of usage is less than one-seventh of 56.9%. The rounded figures make this comparison unclear. Preserved as written.

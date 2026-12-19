@@ -12,3 +12,6 @@ ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match payroll-data
 ## ai-daily-digest-for-18-december-2026.fr.md (missing)
 ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
 The English groups several reports without explicitly identifying the second project or speaker, notably under Molmo 3, MIXI, Magnitude, Unsloth, ComfyUI, the Claude safeguards and the year-end videos. The grouping and repeated details are preserved without inferring attribution. The Vending-Bench headline uses the explicit 10^48 figure from the body to avoid short-scale ambiguity.
+
+## what-steams-ai-disclosure-box-can-tell-you.fr.md (missing)
+ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md

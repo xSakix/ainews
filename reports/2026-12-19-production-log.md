@@ -32,3 +32,7 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-seven-se
 ## LinkedIn edition
 
 Published content/linkedin/2026-12-19.sk.md. Strict validation: 1 checked, 0 with problems.
+
+## Daily cover
+
+Inspected the employment hall illustration after cropping to 1920 × 1080 RGB. Registered the Hugo rule. OK static/images/digests/2026-12-19.jpg (432198 bytes).

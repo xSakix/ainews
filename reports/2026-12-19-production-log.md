@@ -18,3 +18,7 @@ Google and OpenAI both launched major model versions. All slots filled. ADP meas
 Tension sources: https://www.anthropic.com/research/economic-index-december-2026-report, https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2
 Tension sources: https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm, https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583, https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high, https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-micron-aktie-verliert/100278991.html
 Tension sources: https://news.ycombinator.com/item?id=50956530, https://github.com/V3sr/chonk.cpp
+
+## English digest
+
+Lead sources opened: ADP, Micron’s SEC filing, announcements from Google and OpenAI, the chonk.cpp project and Epoch AI’s study.

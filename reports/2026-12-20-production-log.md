@@ -1,0 +1,17 @@
+# Production log — 20 December 2026
+
+All eight desks filed. Checked URLs with seen.py and reviewed 14 days of titles. Removed the earlier Codex and Claude Code point releases, SmolSwarm and the repeat process-reward benchmark. Kept the new Swiss figures, FAA controller account, Open WebUI patch and documented reactions to the pretraining restriction. Omitted inaccessible headline-only items and the truncated LinkedIn document address.
+
+| Slot and candidate | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Work · New York Fed | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Work · BIS debt study | 2 | 2 | 1 | 1 | 1 | 7 | Consequence |
+| Builder · WingDex | 2 | 1 | 1 | 1 | 2 | 7 | Practice |
+| Release · INTELLECT-4 | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Reading · Epoch game study | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Release · GSLM2 | 1 | 1 | 1 | 2 | 1 | 6 | Capability |
+| Alternate · FAA SMART | 1 | 2 | 1 | 1 | 1 | 6 | Consequence |
+| Alternate · Swiss unemployment | 1 | 2 | 1 | 1 | 1 | 6 | Consequence |
+| Alternate · IBM Granite | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+
+Meta published speech-model weights on December 18, opening the second release slot. All slots filled. No candidate selected on the strength of a two-source dispute.

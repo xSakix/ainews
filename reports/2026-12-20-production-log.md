@@ -15,3 +15,7 @@ All eight desks filed. Checked URLs with seen.py and reviewed 14 days of titles.
 | Alternate · IBM Granite | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
 
 Meta published speech-model weights on December 18, opening the second release slot. All slots filled. No candidate selected on the strength of a two-source dispute.
+
+## English digest
+
+Opened the New York Fed study, BIS Bulletin 143, WingDex project account, INTELLECT-4 release, Epoch evaluation and GSLM2 paper. The Meta weights card was unavailable on independent retrieval. Swiss figures are attributed to the study authors via two Swiss outlets.

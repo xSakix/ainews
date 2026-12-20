@@ -19,3 +19,7 @@ Meta published speech-model weights on December 18, opening the second release s
 ## English digest
 
 Opened the New York Fed study, BIS Bulletin 143, WingDex project account, INTELLECT-4 release, Epoch evaluation and GSLM2 paper. The Meta weights card was unavailable on independent retrieval. Swiss figures are attributed to the study authors via two Swiss outlets.
+
+## Translation notes
+
+ok: 9 headings, 91 paragraphs and 91 source URLs match ai-daily-digest-for-20-december-2026.md

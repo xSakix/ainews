@@ -23,3 +23,5 @@ Opened the New York Fed study, BIS Bulletin 143, WingDex project account, INTELL
 ## Translation notes
 
 ok: 9 headings, 91 paragraphs and 91 source URLs match ai-daily-digest-for-20-december-2026.md
+
+ok: 4 headings, 11 paragraphs, 5 list items and 5 source URLs match why-a-bird-identifier-called-a-dog-an-owl.md

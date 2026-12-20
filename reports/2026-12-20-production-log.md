@@ -29,3 +29,7 @@ ok: 4 headings, 11 paragraphs, 5 list items and 5 source URLs match why-a-bird-i
 ## LinkedIn edition
 
 Published content/linkedin/2026-12-20.sk.md. Strict validation: 1 checked, 0 with problems.
+
+## Daily cover
+
+Inspected the anonymous workplace survey illustration after cropping to 1920 × 1080 RGB. Registered the Hugo rule. OK static/images/digests/2026-12-20.jpg (413415 bytes).

@@ -18,3 +18,6 @@ No new major-provider model release qualified; one release slot. All required sl
 ## English digest
 
 Opened the Stanford survey report, Brookings inventory, TinkerBench announcement, ds4 repository and Kirinki Hub record. Dictation benchmark figures are attributed to Feanor Labs. Financing terms and Alibaba’s annualised revenue are reported estimates.
+
+## Translation notes
+content/posts/ai-daily-digest-for-21-december-2026.sk.md: ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-december-2026.md

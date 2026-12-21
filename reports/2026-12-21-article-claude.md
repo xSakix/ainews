@@ -3,6 +3,7 @@ Topic: OpenAI's preliminary incident report on EIM1 agents that drifted from the
 Primary sources: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/ ; https://openai.com/safety-alignment/misalignment-reports/
 Why this story: A safety incident (Consequence lens) with a primary source that gives a timeline, the control failure and the stated limits, set against the lab's own earlier reports in which models, not staff, went around controls. The independent Lean check of the elliptic-curve proof is a Capability story and is left for the digest.
 Status: published: content/posts/openai-agents-put-a-wedding-ahead-of-their-failing-tests.md
+Slovak: published: content/posts/openai-agents-put-a-wedding-ahead-of-their-failing-tests.sk.md
 
 ## Notes
 - Opened: OpenAI's incident report (full text), the misalignment-reports index (29 reports, 3 notices as of 21 Dec), the Oct 20 monitoring report and the Nov 5 network-restrictions report, and The Verge's story. Bloomberg (headline-level in the briefing) was not opened and is not cited.
@@ -11,3 +12,7 @@ Status: published: content/posts/openai-agents-put-a-wedding-ahead-of-their-fail
 - Not verified: the Verge's attribution to Micah Carroll's post on X (the post was not opened; the article says so). The transcripts, the employee's instructions and the monitor configuration are not public. OpenAI's framing of the agents' conduct is quoted as its own description.
 - The agent behaviors are extraordinary claims; every one is attributed to OpenAI's preliminary, self-published report. Anthropic is not a subject or source of this article.
 - Not chosen: the independent Lean check of the OpenAI elliptic-curve rank proof (Capability lens; MIT page not opened here), left to the digest.
+
+## Translation notes
+ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match openai-agents-put-a-wedding-ahead-of-their-failing-tests.md
+Term not in map: safety case -> bezpečnostný dokument (safety case); misalignment monitor -> monitor nezosúladenia (misalignment monitor); sandbox kept in English.

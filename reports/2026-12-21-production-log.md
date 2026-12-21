@@ -14,3 +14,7 @@ All eight desks filed. Checked source URLs against earlier posts and briefings a
 | Alternate · Myna OCR | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
 
 No new major-provider model release qualified; one release slot. All required slots filled. No two-source dispute received a tension score of two.
+
+## English digest
+
+Opened the Stanford survey report, Brookings inventory, TinkerBench announcement, ds4 repository and Kirinki Hub record. Dictation benchmark figures are attributed to Feanor Labs. Financing terms and Alibaba’s annualised revenue are reported estimates.

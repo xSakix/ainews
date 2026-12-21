@@ -2,7 +2,7 @@
 title = "The Locked Laboratory"
 description = "When artificial intelligence labs restrict pretraining research in the name of safety, they draw a border across open inquiry. Developers are answering with retaliatory licenses, legal brinkmanship, and a quiet migration toward local silicon that no single company can switch off."
 tags = ["policy", "safety", "models", "community"]
-date = 2026-12-21T06:58:00+01:00
+date = 2026-12-21T02:58:00+01:00
 draft = false
 +++
 

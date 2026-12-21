@@ -3,7 +3,7 @@ title = "Zamknuté laboratórium"
 slug = "zamknute-laboratorium"
 description = "Keď laboratóriá umelej inteligencie v mene bezpečnosti obmedzujú výskum predtrénovania modelov, stavajú tým múr uprostred slobodného bádania. Vývojári na to odpovedajú odvetnými licenciami, právnym balansovaním na hrane a tichým presunom na vlastný hardvér, ktorý im žiadna firma nedokáže vypnúť."
 tags = ["policy", "safety", "models", "community"]
-date = 2026-12-21T06:58:00+01:00
+date = 2026-12-21T02:58:00+01:00
 draft = false
 +++
 

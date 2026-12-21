@@ -21,3 +21,4 @@ Opened the Stanford survey report, Brookings inventory, TinkerBench announcement
 
 ## Translation notes
 content/posts/ai-daily-digest-for-21-december-2026.sk.md: ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-december-2026.md
+content/posts/how-tinkerbench-grades-a-model-that-redraws-pictures.sk.md: ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match how-tinkerbench-grades-a-model-that-redraws-pictures.md

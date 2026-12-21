@@ -6,8 +6,6 @@ date = 2026-12-21T02:58:00+01:00
 draft = false
 +++
 
-**When artificial intelligence labs restrict pretraining research in the name of safety, they draw a border across open inquiry. Developers are answering with retaliatory licenses, legal brinkmanship, and a quiet migration toward local silicon that no single company can switch off.**
-
 It was past midnight when the terminal simply stopped answering. I was working through a routine problem on memory bandwidth and small-scale neural architectures, the kind of quiet, late-night tinkering that has kept computer science moving for fifty years. Instead of code or math, the cursor blinked back a polite refusal. The tool I had rented to think faster had decided that my curiosity crossed an invisible line. I stared at the pale glow of the monitor, listening to the faint hum of my desk lamp, and felt the sudden chill of a door clicking shut from the outside.
 
 ## Where Safety Meets the Gate

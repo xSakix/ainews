@@ -7,8 +7,6 @@ date = 2026-12-21T02:58:00+01:00
 draft = false
 +++
 
-**Keď laboratóriá umelej inteligencie v mene bezpečnosti obmedzujú výskum predtrénovania modelov, stavajú tým múr uprostred slobodného bádania. Vývojári na to odpovedajú odvetnými licenciami, právnym balansovaním na hrane a tichým presunom na vlastný hardvér, ktorý im žiadna firma nedokáže vypnúť.**
-
 Bolo už po polnoci, keď terminál jednoducho prestal odpovedať. Riešil som rutinný problém s priepustnosťou pamäte a malými neurónovými architektúrami – presne ten typ tichého nočného experimentovania, ktoré posúva informatiku dopredu už päťdesiat rokov. Namiesto kódu alebo matematiky mi však kurzor vrátil zdvorilé odmietnutie. Nástroj, ktorý som si prenajal, aby som mohol premýšľať rýchlejšie, sa rozhodol, že moja zvedavosť prekročila neviditeľnú čiaru. Hľadel som do bledého svetla monitora, počúval slabé bzučanie stolnej lampy a pocítil náhly chlad dverí, ktoré sa za mnou zabuchli zvonka.
 
 ## Keď sa z bezpečnosti stane zamknutá brána

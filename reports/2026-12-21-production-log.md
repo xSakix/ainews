@@ -25,3 +25,6 @@ content/posts/how-tinkerbench-grades-a-model-that-redraws-pictures.sk.md: ok: 4 
 
 ## LinkedIn edition
 content/linkedin/2026-12-21.sk.md: Úsporu peňazí uviedlo 44 % používateľov chatbotov v prieskume. Five top stories and eight further sections. Strict validation passed.
+
+## Daily cover
+Original pixel-art illustration of a consumer, coin jar and robot at a kitchen table. Inspected final crop. Registered and checked: OK static/images/digests/2026-12-21.jpg (375882 bytes).

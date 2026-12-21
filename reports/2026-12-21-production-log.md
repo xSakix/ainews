@@ -1,0 +1,16 @@
+# Production log — 21 December 2026
+
+All eight desks filed. Checked source URLs against earlier posts and briefings and reviewed 14 days of titles. Removed the earlier vLLM mixed-GPU training result and Claude certificate announcement. Kept the new incident report, regional data-centre inventory and named developer cancellation. The Locked Laboratory and Claude’s incident article are already on main with Slovak twins. Omitted inaccessible claims without sufficient evidence.
+
+| Slot and candidate | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Work · Stanford consumer survey | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Work · Brookings rural inventory | 2 | 2 | 1 | 1 | 1 | 7 | Consequence |
+| Reading · TinkerBench | 2 | 1 | 1 | 1 | 2 | 7 | Practice |
+| Builder · ds4 | 1 | 1 | 1 | 2 | 1 | 6 | Practice |
+| Release · Kirinki | 1 | 1 | 1 | 2 | 1 | 6 | Capability |
+| Alternate · EIM1 incident | 2 | 2 | 1 | 1 | 1 | 7 | Consequence |
+| Alternate · Arabic transcription | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Alternate · Myna OCR | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+
+No new major-provider model release qualified; one release slot. All required slots filled. No two-source dispute received a tension score of two.

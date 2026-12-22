@@ -5,8 +5,12 @@ Usage:
     python3 scripts/check_posts.py                 # all posts, leak checks only
     python3 scripts/check_posts.py --strict FILE…  # new posts: also front matter
 
+Posts are filed in content/posts/YYYY/MM/, by the date of the English post. The
+folder is not part of the address, so two posts with one file name in different
+folders would claim the same page: that is always a failure.
+
 Translations (<slug>.<lang>.md for sk, nl, fr, de, es, zh) are also checked
-against their English twin (<slug>.md): same tags, date and source URLs, and
+against their English twin (<slug>.md in the same folder): same tags, date and source URLs, and
 claim labels in the translation's language only. With --strict they must also
 have the same number of headings, paragraphs, list items and table rows as the
 twin, no paragraph left in English and, for Slovak, none of the unambiguous
@@ -23,6 +27,8 @@ import re
 import sys
 import tomllib
 from pathlib import Path
+
+POSTS = Path("content/posts")
 
 TAGS = {"models", "tools", "business", "research", "agents",
         "policy", "safety", "hardware", "community", "projects", "essays"}
@@ -286,17 +292,37 @@ def check(path, strict, notes_out=None):
     return errors
 
 
+def check_place(path, strict, by_name, notes_out):
+    """Check that the file name is unique and note a file in the wrong month."""
+    errors = []
+    own = path.resolve()
+    if others := [p for p in by_name.get(path.name, []) if p.resolve() != own]:
+        errors.append(f"file name already used by {others[0]} (both would publish at one address); pick another slug")
+    if strict and POSTS.resolve() in own.parents:
+        try:
+            date = str(parse(path)[0].get("date", ""))
+        except (tomllib.TOMLDecodeError, AttributeError, ValueError):
+            date = ""  # check() reports broken front matter
+        folder = POSTS / date[:4] / date[5:7]
+        if date and own.parent != folder.resolve():
+            notes_out.append(f"the post is dated {date[:10]}, so it belongs in {folder}/")
+    return errors
+
+
 def main(argv):
     strict = "--strict" in argv
     files = [Path(a) for a in argv if not a.startswith("--")]
     if not files:
-        files = sorted(Path("content/posts").glob("*.md"))
+        files = sorted(POSTS.rglob("*.md"))
     # _index.md / _index.<lang>.md describe the section, not a post.
     files = [f for f in files if not f.name.startswith("_index")]
+    by_name = {}
+    for p in POSTS.rglob("*.md"):
+        by_name.setdefault(p.name, []).append(p)
     failed = 0
     for path in files:
         notes = []
-        errors = check(path, strict, notes)
+        errors = check(path, strict, notes) + check_place(path, strict, by_name, notes)
         if errors:
             failed += 1
             for e in errors:

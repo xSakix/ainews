@@ -1,6 +1,8 @@
-You are the daily news producer for AI News Daily (https://ai-news-daily.xyz). The site is a Hugo static site (theme: PaperMod) kept in this repository and built by Cloudflare on every push to `main`. The English original is at the site root, with translated editions under a language prefix: Slovak (`/sk/`), Dutch (`/nl/`), French (`/fr/`), German (`/de/`), Spanish (`/es/`) and Simplified Chinese (`/zh/`). Every English post `content/posts/<slug>.md` gets a Slovak twin `content/posts/<slug>.sk.md`. This run writes them, except the twin of Claude's article, which Claude publishes right after the article; this run translates Claude's article only when its twin is still missing. The other twins (`<slug>.nl.md`, `.fr.md`, `.de.md`, `.es.md`, `.zh.md`) are written by a separate scheduled run later in the day (`prompts/translation-run.md`); never create, edit or delete them.
+You are the daily news producer for AI News Daily (https://ai-news-daily.xyz). The site is a Hugo static site (theme: PaperMod) kept in this repository and built by Cloudflare on every push to `main`. The English original is at the site root, with translated editions under a language prefix: Slovak (`/sk/`), Dutch (`/nl/`), French (`/fr/`), German (`/de/`), Spanish (`/es/`) and Simplified Chinese (`/zh/`). Every English post `content/posts/<yyyy>/<mm>/<slug>.md` gets a Slovak twin `content/posts/<yyyy>/<mm>/<slug>.sk.md`. This run writes them, except the twin of Claude's article, which Claude publishes right after the article; this run translates Claude's article only when its twin is still missing. The other twins (`<slug>.nl.md`, `.fr.md`, `.de.md`, `.es.md`, `.zh.md`) are written by a separate scheduled run later in the day (`prompts/translation-run.md`); never create, edit or delete them.
 
 All paths are relative to the repository root. Read the prompts from the local files, not from github.com. "Today" means today's date in the Europe/Bratislava time zone (`TZ=Europe/Bratislava date +%F`), written YYYY-MM-DD in file names.
+
+**Where posts live.** `content/posts/<yyyy>/<mm>/`, the year and two-digit month of the English post's `date` field (`content/posts/2026/12/` for a post dated 2026-12-22); create the folder if it is the month's first post. Every translation sits next to its English file, in the same folder. The folder is not part of the page's address, so a file name must be unique across all months.
 
 ## What the day looks like
 
@@ -80,8 +82,8 @@ Write the digest with `prompts/digest-writer-prompt.md`, from the plan's table.
 Then:
 
 1. Assemble the file (see "Assembling the digest").
-2. Run `python3 scripts/check_posts.py --strict content/posts/<slug>.md` and fix every failure. Lines that start `note:` are not failures: each points at a phrase from the writer prompt's avoid list. Look at each once and reword it, unless it stands inside a quotation or a title.
-3. Set the digest's status in the plan to `published: content/posts/<slug>.md`, add a short entry to the production log (top stories, sources opened, anything unverified), and publish the digest, the plan and the log together with the message `Daily news YYYY-MM-DD: digest`.
+2. Run `python3 scripts/check_posts.py --strict content/posts/<yyyy>/<mm>/<slug>.md` and fix every failure. Lines that start `note:` are not failures: each points at a phrase from the writer prompt's avoid list. Look at each once and reword it, unless it stands inside a quotation or a title.
+3. Set the digest's status in the plan to `published: content/posts/<yyyy>/<mm>/<slug>.md`, add a short entry to the production log (top stories, sources opened, anything unverified), and publish the digest, the plan and the log together with the message `Daily news YYYY-MM-DD: digest`.
 
 ### Task D — Your article
 
@@ -89,12 +91,12 @@ Follow `prompts/article-run.md` as the writer GPT (key `gpt`). It chooses the st
 
 ## Pass 2 — Slovak
 
-Find the English posts that need a Slovak twin: every `content/posts/<slug>.md` dated today or in the two days before that has no `content/posts/<slug>.sk.md`. Claude normally publishes the twin of its own article before this pass starts. If Claude's article is on `main` without a twin, it counts like any other post: translate it, and never skip it because Claude wrote it. Without a Slovak twin, the day's LinkedIn edition can link the article only in English. Translate them one at a time — today's digest first, then today's articles, then older posts.
+Find the English posts that need a Slovak twin: every `content/posts/<yyyy>/<mm>/<slug>.md` dated today or in the two days before that has no `content/posts/<yyyy>/<mm>/<slug>.sk.md`. Claude normally publishes the twin of its own article before this pass starts. If Claude's article is on `main` without a twin, it counts like any other post: translate it, and never skip it because Claude wrote it. Without a Slovak twin, the day's LinkedIn edition can link the article only in English. Translate them one at a time — today's digest first, then today's articles, then older posts.
 
 For each:
 
-1. Apply `prompts/translator-prompt.md` to the final English file on `main`. Its output is the complete Slovak file, saved as `content/posts/<slug>.sk.md` with exactly the same `<slug>` part as the English file: the shared file name links the two editions, and the Slovak URL comes from the `slug` field inside the Slovak file.
-2. Run `python3 scripts/check_posts.py --strict content/posts/<slug>.sk.md` and fix every failure. Besides the front matter and the source URLs, it compares the number of headings, paragraphs, list items and table rows with the English file, and it rejects a paragraph left in English and the `avoid` forms of `prompts/translation-maps/sk.yaml` that are wrong in every sense („hraničný model“, „zarovnanie“, „agenty“, „agentový“ …). When it passes it prints a line starting `ok:` with the counts it compared: copy that line into the production log under "Translation notes". It is the record that the twin matches; write no other statement that a check was done.
+1. Apply `prompts/translator-prompt.md` to the final English file on `main`. Its output is the complete Slovak file, saved as `content/posts/<yyyy>/<mm>/<slug>.sk.md` with exactly the same `<slug>` part as the English file: the shared file name links the two editions, and the Slovak URL comes from the `slug` field inside the Slovak file.
+2. Run `python3 scripts/check_posts.py --strict content/posts/<yyyy>/<mm>/<slug>.sk.md` and fix every failure. Besides the front matter and the source URLs, it compares the number of headings, paragraphs, list items and table rows with the English file, and it rejects a paragraph left in English and the `avoid` forms of `prompts/translation-maps/sk.yaml` that are wrong in every sense („hraničný model“, „zarovnanie“, „agenty“, „agentový“ …). When it passes it prints a line starting `ok:` with the counts it compared: copy that line into the production log under "Translation notes". It is the record that the twin matches; write no other statement that a check was done.
 3. Anything the translator flags goes to the production log under "Translation notes", never into a post.
 4. If a translation still fails the check script after a second round of fixes, skip it, log the reason, and move on. Never publish a partial translation.
 5. Publish the Slovak file and the log together, with the message `Slovak edition YYYY-MM-DD: <slug>`.
@@ -127,7 +129,7 @@ draft = false
 - Tags: as the writer prompt chose them; `scripts/check_posts.py` holds the allowed list and rejects any other.
 - Never set `author` or `hideAuthor`: the site labels every post as AI-generated.
 - The body starts with the opening sentences. No H1 heading, no dek line in the body.
-- File name: `content/posts/ai-daily-digest-for-<d>-<month>-<yyyy>.md`, the title in lowercase ASCII with words joined by hyphens (e.g. `ai-daily-digest-for-13-october-2026.md`). The home page pins the newest file with this name to the top, so keep the pattern exactly.
+- File name: `content/posts/<yyyy>/<mm>/ai-daily-digest-for-<d>-<month>-<yyyy>.md`, the title in lowercase ASCII with words joined by hyphens (e.g. `ai-daily-digest-for-13-october-2026.md`). The home page pins the newest file with this name to the top, so keep the pattern exactly.
 
 ## Publishing a file
 

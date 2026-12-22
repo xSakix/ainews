@@ -8,8 +8,10 @@
        address with that anchor. */ -}}
 {{- $dest := .Destination }}
 {{- if hasPrefix $dest "#" }}
-  {{- with site.GetPage (printf "/posts/%s" .Page.Params.digest) }}
-    {{- $dest = printf "%s%s" .Permalink $dest }}
+  {{- with .Page.Params.digest }}
+    {{- with site.GetPage . }}
+      {{- $dest = printf "%s%s" .Permalink $dest }}
+    {{- end }}
   {{- end }}
 {{- end -}}
 <a href="{{ $dest | safeURL }}" title="{{ .Text | plainify }}" rel="noopener">{{ $dest }}</a>

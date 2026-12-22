@@ -13,8 +13,9 @@ args = parser.parse_args()
 day = args.date
 months = "january february march april may june july august september october november december".split()
 slug = f"ai-daily-digest-for-{day.day}-{months[day.month - 1]}-{day.year}"
+# Posts are filed in content/posts/YYYY/MM/.
 src = pathlib.Path("content/posts")
-if not any((src / (slug + ext)).is_file() for ext in (".sk.md", ".md")):
+if not any(any(src.rglob(slug + ext)) for ext in (".sk.md", ".md")):
     raise SystemExit("No matching digest")
 url = f"images/digests/{day}.jpg"
 photo = pathlib.Path("static") / url
@@ -27,7 +28,7 @@ with Image.open(photo) as im:
 
 config = pathlib.Path("hugo.toml")
 raw = config.read_text(encoding="utf-8")
-target = "/posts/" + slug
+target = "/posts/**/" + slug
 params = {"images": [url], "cover": {"image": url, "hiddenInList": True},
           "ShowToc": True, "TocOpen": True}
 matches = [item for item in tomllib.loads(raw)["cascade"] if item["target"].get("path") == target]

@@ -14,7 +14,9 @@
        layouts/linkedin/_markup/render-link.html).
        The page is Slovak only, so its strings are written in Slovak here. */ -}}
 {{- define "main" }}
-{{- $digest := site.GetPage (printf "/posts/%s" .Params.digest) }}
+{{- /* Looked up by file name alone: posts are filed in posts/YYYY/MM/. */ -}}
+{{- $digest := false }}
+{{- with .Params.digest }}{{ $digest = site.GetPage . }}{{ end }}
 {{- $day := .Date }}
 {{- with $digest }}{{ $day = .Date }}{{ end }}
 {{- $dayText := $day | time.Format ":date_long" }}

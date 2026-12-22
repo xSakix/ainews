@@ -264,9 +264,10 @@ def check(path, strict):
         day, month, year = int(d[1]), d[2], int(d[3])
         if month not in MONTHS or (year, MONTHS.index(month) + 1, day) != (int(m[1]), int(m[2]), int(m[3])):
             errors.append(f"digest {name} is not the digest of {path.name[:10]}")
-        twin = POSTS / f"{name}.sk.md"
-        if not twin.exists():
-            errors.append(f"Slovak digest {twin} not found")
+        # Posts are filed in content/posts/YYYY/MM/; file names are unique.
+        twin = next(POSTS.rglob(f"{name}.sk.md"), None)
+        if twin is None:
+            errors.append(f"Slovak digest {name}.sk.md not found under {POSTS}")
         else:
             try:
                 digest_meta, digest_body = split_front_matter(twin.read_text(encoding="utf-8"))

@@ -52,7 +52,7 @@ Sources: https://github.com/lschaffer/hypura, https://news.ycombinator.com/item?
 
 Engineers profiling gpt-oss-120b on AMD MI355X saw a 7.81 ms gap between participants in a collective operation. Moving the data should have taken about 0.16 to 0.26 ms. The early arrivals had spent much of their time waiting.
 
-Changing the affected GPU kernels brought the gap in that iteration down to 0.017 ms. Removing a competing host workload separately eliminated pauses of 130 to 160 ms. Subsequent tuning of expert matrix operations improved serving throughput by up to 63% on generation-heavy tests and 48% on input-heavy ones. Those maxima come from one eight-GPU node and one model.
+Changing the affected GPU kernels brought the gap in that iteration down to 0.017 ms. Removing a competing host workload separately eliminated pauses of 130 to 160 ms. Subsequent tuning of expert matrix operations improved serving throughput by a geometric mean of 63% on generation-heavy tests and 48% on input-heavy ones. Those comparisons come from one eight-GPU node and one model.
 
 Source: https://vllm.ai/blog/2026-12-15-when-the-trace-blamed-all-reduce
 

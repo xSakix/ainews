@@ -16,3 +16,6 @@ All eight desks filed. Reddit could not be reached. Compared source URLs with se
 
 Tension 2: proposed capital cancelled after opposition (https://heatmap.news/daily/260-billion-data-center-opposition) versus measured capacity delayed by local moratoria (https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums). Different populations, dates and units.
 Two release slots: Anthropic publicly shipped major models and OpenAI opened limited partner access. All slots filled.
+
+## English digest
+Strict post validation passed. Read the Anthropic workflow study and release, Voyager, Heatmap, SemiAnalysis, Hypura and the vLLM engineering report. Used the current vLLM canonical URL. Kept deployment estimates separate from actual spending, and the two opposition measures separate by date, unit and scope. No independent reproduction of company benchmarks.

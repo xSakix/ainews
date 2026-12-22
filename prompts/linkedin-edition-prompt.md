@@ -5,7 +5,7 @@ The reader is a Slovak professional who follows AI for work but not every day: a
 </role>
 
 <input_output>
-Input: one complete Slovak digest file (`content/posts/ai-daily-digest-for-<d>-<month>-<yyyy>.sk.md`: TOML front matter between `+++` lines, then the Markdown body). It has been translated and checked; treat it as the only source.
+Input: one complete Slovak digest file (`content/posts/<yyyy>/<mm>/ai-daily-digest-for-<d>-<month>-<yyyy>.sk.md`: TOML front matter between `+++` lines, then the Markdown body). It has been translated and checked; treat it as the only source.
 Output: the complete edition file and nothing else. You do not write the top stories: the site copies the digest's whole `## Hlavné správy` section into the edition, word for word, between your opening and your „Ďalej v dnešnom prehľade“ list. You write the front matter, the opening and the list. No preface, no notes, no code fence around it. Anything you want to flag (a story you could not condense faithfully, a doubtful phrase in the digest) goes to the production log, never into the file.
 </input_output>
 

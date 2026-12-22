@@ -5,8 +5,8 @@ Usage:
     python3 scripts/seen.py URL_OR_TERM…     # where each one already appears
     python3 scripts/seen.py --titles [DAYS]  # titles of recent English posts
 
-For each URL or term, lists the English posts (content/posts/<slug>.md, not the
-translations) and the earlier briefings (reports/*-briefing-*.md and
+For each URL or term, lists the English posts (content/posts/YYYY/MM/<slug>.md, not
+the translations) and the earlier briefings (reports/*-briefing-*.md and
 reports/*-ai-briefing*.md) that contain it, oldest first. Today's files are left
 out: they are the day's own work. A URL matches whatever its scheme, "www.",
 trailing slash or arXiv form (abs, pdf, html, with or without a version), so
@@ -38,7 +38,7 @@ def today():
 
 
 def english_posts():
-    for path in sorted((ROOT / "content/posts").glob("*.md")):
+    for path in sorted((ROOT / "content/posts").rglob("*.md")):
         if not TRANSLATION.search(path.name) and not path.name.startswith("_index"):
             yield path
 

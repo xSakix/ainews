@@ -5,7 +5,8 @@ Usage:
     python3 scripts/translation_queue.py nl              # Dutch, defaults
     python3 scripts/translation_queue.py fr --days 3 --backlog 10
 
-Prints one line per post: "<reason> content/posts/<slug>.md", where reason is
+Prints one line per post: "<reason> content/posts/YYYY/MM/<slug>.md", where
+reason is
   missing  dated within the last --days days (today included) and no twin yet
   stale    has a twin, but the English file was committed after the twin
   backlog  older than the window and no twin yet (newest first, at most
@@ -30,7 +31,7 @@ TWIN = re.compile(r"\.[a-z]{2}(-[a-z]+)?\.md$")
 
 
 def english_posts():
-    for path in sorted(POSTS.glob("*.md")):
+    for path in sorted(POSTS.rglob("*.md")):
         name = path.name
         # <slug>.md only: skip <slug>.<lang>.md twins and _index pages.
         if name.startswith("_index") or TWIN.search(name):
@@ -51,8 +52,12 @@ def english_posts():
 
 
 def committed_at(path):
-    """Unix time of the last commit touching path, or 0 if uncommitted."""
-    out = subprocess.run(["git", "log", "-1", "--format=%ct", "--", str(path)],
+    """Unix time of the last commit that wrote path, or 0 if uncommitted.
+
+    Moving a file to another folder does not count: a move would give a post and
+    its twin the same time and hide a stale twin.
+    """
+    out = subprocess.run(["git", "log", "-1", "--follow", "--diff-filter=r", "--format=%ct", "--", str(path)],
                          capture_output=True, text=True).stdout.strip()
     return int(out) if out else 0
 

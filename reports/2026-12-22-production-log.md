@@ -24,3 +24,6 @@ The engineering report’s results table identifies 63% and 48% as geometric-mea
 ## Translation notes
 content/posts/ai-daily-digest-for-22-december-2026.sk.md: ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22-december-2026.md
 content/posts/why-seven-gpus-waited-for-the-eighth.sk.md: ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gpus-waited-for-the-eighth.md
+
+## LinkedIn edition
+content/linkedin/2026-12-22.sk.md: Anthropic už pri polovici výskumnej práce dohliada na agentov. Six top stories and eight further sections. Strict check passed.

@@ -20,3 +20,6 @@ Two release slots: Anthropic publicly shipped major models and OpenAI opened lim
 ## English digest
 Strict post validation passed. Read the Anthropic workflow study and release, Voyager, Heatmap, SemiAnalysis, Hypura and the vLLM engineering report. Used the current vLLM canonical URL. Kept deployment estimates separate from actual spending, and the two opposition measures separate by date, unit and scope. No independent reproduction of company benchmarks.
 The engineering report’s results table identifies 63% and 48% as geometric-mean gains across matched configurations. Corrected the briefing’s description of them as maxima.
+
+## Translation notes
+content/posts/ai-daily-digest-for-22-december-2026.sk.md: ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22-december-2026.md

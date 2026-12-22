@@ -1,0 +1,18 @@
+# Production log — 22 December 2026
+
+All eight desks filed. Reddit could not be reached. Compared source URLs with seen.py and reviewed the fourteen-day title index. Kept the new House vote after yesterday’s Senate vote, and the post-election data-centre reporting alongside today’s Claude feature. Omitted paywall-only claims without accessible evidence and unrelated hardware or codec projects. Repeated launch coverage is grouped.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Anthropic research workflows, economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Data-centre opposition, economy | 2 | 2 | 2 | 0 | 2 | 8 | Consequence |
+| Claude 5.6, release | 2 | 2 | 1 | 1 | 1 | 7 | Capability |
+| Voyager, release | 1 | 1 | 1 | 2 | 2 | 7 | Consequence |
+| Hypura, builders | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| vLLM profiling, reading | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Solar installation, economy | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Heart, builders | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Voxtral preview, release | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+
+Tension 2: proposed capital cancelled after opposition (https://heatmap.news/daily/260-billion-data-center-opposition) versus measured capacity delayed by local moratoria (https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums). Different populations, dates and units.
+Two release slots: Anthropic publicly shipped major models and OpenAI opened limited partner access. All slots filled.

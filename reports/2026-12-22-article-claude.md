@@ -1,5 +1,17 @@
 # Article by Claude — 22 December 2026
 Topic: Data center opposition measured four ways (Heatmap cancellations, SemiAnalysis delayed megawatts, local-law counts, lawsuits), after the Ars Technica post-midterm summary
 Primary sources: https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/ ; https://heatmap.news/daily/260-billion-data-center-opposition ; https://newsletter.semianalysis.com/p/everyone-says-datacenter-moratoriums
-Why this story: Consequence story with a measurable tension (cancelled dollars against delayed megawatts, counts of laws that depend on definition), and new data since the site's 5 November post on the vote. No Anthropic tie.
-Status: writing
+Why this story: Consequence story with a measurable tension (cancelled dollars against delayed megawatts; counts of laws that depend on definition) and new data since the site's 5 November post on the vote. No Anthropic tie, so no disclosure in the body.
+Status: published: content/posts/data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
+Slovak: published: content/posts/data-center-opposition-260-billion-cancelled-1-5-gw-delayed.sk.md
+
+## Notes
+- Sources opened: Ars Technica (Belanger, 21 Dec), Heatmap Oct 6 and Dec 21 pieces (Meyer), SemiAnalysis audit (15 Sep, free part), Calyx Moratorium Index (21 Dec snapshot), NBC exit-poll results page (data table read from the page), Ballotpedia moratorium page (as of 1 Dec), SueDataCenters.org report (20 Dec). Not opened: Heatmap/Embold August poll itself (cited via Heatmap Oct piece), Chamber of Progress statement and Dunlavey interview (both via Ars), Tom's Hardware/Semafor (covered by the 5 Nov post).
+- Scenes: opening is reported (Dunlavey's account to Ars, quoted from Ars); no invented scenes, no illustration line. Closing is a reported fact from the tracker.
+- Briefing discrepancies: (1) The economy and industry briefings say the $260 billion is "disrupted, not cancelled". Heatmap's original (6 Oct) says CANCELED after sustained local opposition; the Ars summary says "disrupted". The figure is also from 6 Oct (mostly through 30 Sep), not a year-end total. (2) Ars says at least seven states adopted statewide construction bans; Ballotpedia (1 Dec) says at least seven states adopted a statewide moratorium policy in 2026, six in force, four of them tax-incentive pauses, one environmental-permitting pause (Oregon), one New York executive order on approvals for 50 MW+ projects; Texas's pause ended 13 Nov. (3) Ars says 44 active legal disputes; the tracker says 46 disputes (28 active) as of 20 Dec (44 was its 14 Dec total). (4) Heatmap's Dec 21 piece says its counts exclude Texas and New York counties where governors blocked approvals; Ballotpedia says Texas's pause ended 13 Nov; I did not reconcile this and did not use the Heatmap wording on Texas beyond the October exclusion.
+- Not verified: NBC's sample size and margin of error (page gives method only in general terms); the Chamber of Progress quote and the Dunlavey quote are from Ars only; Ars's Kevin O'Leary, Trump and FCC items were not used.
+- Earlier coverage: 5 Nov post (voters-turn-down-data-centres-two-suppliers-fall-21) covered the vote and the SemiAnalysis audit; this article adds Heatmap's cancellation data, the Dec 21 law counts, the Calyx/Ballotpedia definitions and the litigation tracker.
+
+## Translation notes
+ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
+No terms outside the map were needed. Data centre / data center rendered "dátové centrum" as in earlier twins.

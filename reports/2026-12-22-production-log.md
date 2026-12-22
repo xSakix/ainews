@@ -27,3 +27,6 @@ content/posts/why-seven-gpus-waited-for-the-eighth.sk.md: ok: 4 headings, 11 par
 
 ## LinkedIn edition
 content/linkedin/2026-12-22.sk.md: Anthropic už pri polovici výskumnej práce dohliada na agentov. Six top stories and eight further sections. Strict check passed.
+
+## Daily cover
+Original pixel-art illustration of a researcher checking an optical instrument with a robot assistant. Inspected final crop. Registered and validated: OK static/images/digests/2026-12-22.jpg (410610 bytes).

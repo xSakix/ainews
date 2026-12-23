@@ -16,3 +16,6 @@ One model-release slot: the major providers on the editorial list announced prod
 
 ## English digest
 Read the Indeed survey, AGCM release, Dory model card, weight-xray implementation documentation and Epoch analysis for the five lead stories. Kept thresholds, survey populations and vendor attribution. Strict validation passed.
+
+## Translation notes
+content/posts/2026/12/ai-daily-digest-for-23-december-2026.sk.md: ok: 11 headings, 123 paragraphs and 137 source URLs match ai-daily-digest-for-23-december-2026.md

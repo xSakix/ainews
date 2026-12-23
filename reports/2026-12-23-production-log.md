@@ -19,3 +19,4 @@ Read the Indeed survey, AGCM release, Dory model card, weight-xray implementatio
 
 ## Translation notes
 content/posts/2026/12/ai-daily-digest-for-23-december-2026.sk.md: ok: 11 headings, 123 paragraphs and 137 source URLs match ai-daily-digest-for-23-december-2026.md
+content/posts/2026/12/what-a-dead-neuron-can-save.sk.md: ok: 4 headings, 10 paragraphs, 3 list items and 3 source URLs match what-a-dead-neuron-can-save.md

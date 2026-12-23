@@ -13,3 +13,6 @@ All eight desks filed. Checked source URLs recursively using seen.py and the 14-
 | Muse Network | 1 | 1 | 0 | 1 | 1 | 4 | Practice |
 
 One model-release slot: the major providers on the editorial list announced products and teams, with no qualifying new major model version. All five slots filled. No tension scored 2.
+
+## English digest
+Read the Indeed survey, AGCM release, Dory model card, weight-xray implementation documentation and Epoch analysis for the five lead stories. Kept thresholds, survey populations and vendor attribution. Strict validation passed.

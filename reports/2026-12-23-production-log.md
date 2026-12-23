@@ -23,3 +23,6 @@ content/posts/2026/12/what-a-dead-neuron-can-save.sk.md: ok: 4 headings, 10 para
 
 ## LinkedIn edition
 content/linkedin/2026-12-23.sk.md: V ôsmich krajinách vzrástlo používanie AI v práci zo 44 % na 53 %. Five top stories and eight further sections. Strict check passed.
+
+## Daily cover
+Original workshop illustration. Inspected final crop, registered Hugo cover and validated: OK static/images/digests/2026-12-23.jpg (440140 bytes).

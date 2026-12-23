@@ -1,0 +1,15 @@
+# Production log — 23 December 2026
+All eight desks filed. Checked source URLs recursively using seen.py and the 14-day title index. Standing changelogs appear only for a dated update. The METR assessment belongs to Claude's article and appears in the digest. Excluded unsupported allegations, headline-only incidents and repeated commentary.
+
+| Slot and candidate | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Economy: Indeed workplace survey | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Economy: Italian Gemini probe | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| Release: NVIDIA Dory | 2 | 1 | 1 | 2 | 1 | 7 | Capability |
+| Builders: weight-xray | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Reading: Epoch small-model lag | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Distributed teams | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Mistral science team | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| Muse Network | 1 | 1 | 0 | 1 | 1 | 4 | Practice |
+
+One model-release slot: the major providers on the editorial list announced products and teams, with no qualifying new major model version. All five slots filled. No tension scored 2.

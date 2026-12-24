@@ -72,3 +72,6 @@ ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-
 
 ## ai-touches-most-jobs-but-rarely-most-of-a-job.es.md (backlog)
 ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-most-jobs-but-rarely-most-of-a-job.md
+
+## ai-daily-digest-for-17-december-2026.es.md (backlog)
+ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17-december-2026.md

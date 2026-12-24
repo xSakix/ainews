@@ -1,0 +1,54 @@
++++
+title = "Die Fed zählt den KI-Boom nun zu den Ursachen der Inflation"
+slug = "die-fed-zaehlt-den-ki-boom-nun-zu-den-ursachen-der-inflation"
+description = "Der Präsident der New Yorker Fed, John Williams, erklärt, der Preisdruck durch den KI-Boom habe sich zu einem anhaltenden Inflationstreiber entwickelt – obwohl derselbe Boom die Produktivität hebt und die Arbeitslosigkeit senkt. Die Fed hat die Zinsen zum zweiten Mal binnen drei Monaten angehoben, und der Anleihemarkt, der den Ausbau finanziert, ist ruhig geworden."
+tags = ["policy", "business"]
+date = 2026-12-17T03:15:41+01:00
+draft = false
++++
+
+Die Erklärung, die das Federal Open Market Committee am 9. Dezember veröffentlicht hat, umfasst drei kurze Absätze. Sie hebt den US-Leitzins um einen Viertelprozentpunkt auf eine Spanne von 4 bis 4,25 Prozent an und bezeichnet das Produktivitätswachstum als „stark“ sowie die Anlageinvestitionen als „robust“. Künstliche Intelligenz wird darin nicht erwähnt.
+
+Sechs Tage später tat es der stellvertretende Vorsitzende des Ausschusses. John Williams eröffnete seine Rede am 15. Dezember mit einem Scherz für das Publikum. Er sprach auf dem GIC College of Central Bankers Symposium in New York und sagte, er habe eine rasche Auswertung der Daten vorgenommen: „Ich schätze, dass in diesem Raum mehrere Jahrhunderte an Zentralbankerfahrung versammelt sind.“ Anschließend schickte er den Hinweis voraus, die geäußerten Ansichten seien allein seine eigenen und spiegelten nicht zwangsläufig jene des Federal Open Market Committee wider, dessen stellvertretender Vorsitzender er ist. Die Rede mit dem Titel *Undiscovered Country* („Unentdecktes Land“) war ein Jahresrückblick, und ihr Mittelteil drehte sich um künstliche Intelligenz.
+
+Williams ist Präsident der Federal Reserve Bank of New York. In dem vorbereiteten Redetext erklärt er, „das Gesprächsthema Nummer eins im Jahr 2026 war KI“, und zählt sie neben der Handelspolitik und dem Konflikt im Nahen Osten zu den Überraschungen des Jahres. Dann folgt die Aussage, die für alle wichtig ist, die KI kaufen oder entwickeln: „Der Preisdruck infolge des KI-Booms hat sich inzwischen eindeutig zu einem anhaltenden Inflationstreiber entwickelt.“ Der Satz, den er danebenstellt, ist eine Prognose: „Es dürfte noch geraume Zeit dauern, bis Nachfrage und Angebot in der KI-Lieferkette wieder ins Gleichgewicht kommen.“
+
+## Ein Jahr, das nicht der Prognose folgte
+
+Ein Jahr zuvor, erinnert sich Williams, seien Zölle und Unsicherheit die Schlagwörter des Jahres 2025 gewesen. Die Arbeitslosigkeit sei auf fast 4,5 Prozent gestiegen, und die Inflation habe ihren Rückgang bei rund 2,75 Prozent gestoppt. Die Projektionen des FOMC vom vergangenen Dezember sahen für 2026 ein Wachstum von 2,25 Prozent, eine Arbeitslosigkeit knapp unter 4,5 Prozent, eine Inflation nahe 2,5 Prozent und eine Zinssenkung vor.
+
+Nichts davon trat ein. Williams erklärt, das Wachstum werde zwischen 2,75 und 3 Prozent liegen, die Arbeitslosigkeit sei auf 4 Prozent gesunken und die Inflation auf 3,75 Prozent gestiegen. Was übersehen worden sei, beschreibt er als „das Ausmaß des KI-Ausbaus, die Entwicklung der Handelspolitik oder den Konflikt im Nahen Osten“. Die eigenen Dezember-Projektionen der Fed, die am 9. Dezember veröffentlicht wurden, veranschlagen den Median der Inflation für 2026 – gemessen am Preisindex der persönlichen Konsumausgaben – auf 3,7 Prozent, was nahe an den von ihm genannten 3,75 Prozent liegt.
+
+Seine Darstellung des KI-Beitrags hat zwei Hälften. Auf der Nachfrageseite seien die Unternehmensinvestitionen in den Ausbau „in die Höhe geschnellt“, und die Konsumausgaben seien „robust gewesen, angeheizt von Kursgewinnen am Aktienmarkt, die ihrerseits weitgehend von KI-bezogenem Optimismus getrieben waren“. Auf der Angebotsseite liege das Produktivitätswachstum in diesem Jahr bei rund 2,75 Prozent, verglichen mit einem Durchschnitt von etwa 2,25 Prozent seit 2019 – ein Tempo, das er mit „dem Tech-Boom von Mitte der 1990er- bis Mitte der 2000er-Jahre“ vergleicht. Das Ergebnis bezeichnet er als zweigeteilte Wirtschaft: Auf der einen Seite treibt KI die Ausgaben an, während auf der anderen Seite die Wohnungsbauinvestitionen und Bauten ohne KI-Bezug schwach bleiben.
+
+## Was er verantwortlich macht – und was nicht
+
+Williams macht nicht allein KI verantwortlich. Er erklärt, die Kerninflation bei Gütern sei vor allem deshalb gestiegen, weil höhere Energiepreise und Zölle an die Preise weitergegeben würden, und er erwarte, dass diese Effekte abklingen. Den Beitrag von KI beschreibt er anders: „sprunghaft steigende Nachfrage und begrenztes Angebot bei Gütern im Zusammenhang mit dem KI-Ausbau“. Welche Güter das sind, nennt er nicht. Ein Beispiel für das knappe Angebot liefert der Cloud-Speicheranbieter Backblaze: Dessen Festplattenbericht für das dritte Quartal zeigt laut der Auswertung von The Register, dass aus Gründen der Verfügbarkeit seit zwei Quartalen keine neuen Laufwerksmodelle hinzugefügt wurden. The Register fügt hinzu, Western Digital und Seagate hätten ihre Produktion für 2026 im Voraus verkauft, und die Festplattenpreise seien seit Ende 2025 stark gestiegen.
+
+Die Löhne sind nicht der Übertragungskanal. Williams erklärt, das Lohnwachstum stehe im Einklang mit dem Ziel von 2 Prozent, der Arbeitsmarkt-Anspannungsindex der New Yorker Fed zeige einen weitgehend ausgeglichenen Markt, und die Inflationserwartungen für ein und drei Jahre seien in der jüngsten Verbraucherumfrage gesunken. Der Arbeitsmarkt, den er beschreibt, ist stark und geordnet – er ist nicht der Faktor, der die Preise nach oben treibt. Er erwartet, dass die Arbeitslosigkeit in den kommenden zwei Jahren allmählich auf 3,75 Prozent sinkt, während die Median-Projektion des Ausschusses für Ende 2027 bei 4,2 Prozent liegt – eine Lücke, die zeigt, wie stark die Rede seine eigene Einschätzung widerspiegelt.
+
+Die Erzeugerpreisdaten weisen in dieselbe Richtung. Unter Berufung auf das Bureau of Labor Statistics berichtete CFO Dive, die Kernerzeugerpreise ohne Lebensmittel und Energie seien im November um 0,4 Prozent und auf Sicht von zwölf Monaten um 4,9 Prozent gestiegen, während die Verbraucherpreise um 3,7 Prozent zugelegt hätten. Der Artikel führt den Erzeugerpreiswert auf Zölle und den KI-Ausbau zurück; die Mitteilung der Behörde nimmt diese Zuordnung nicht vor, und die eigenen Seiten der Behörde ließen sich für diesen Artikel nicht öffnen.
+
+## Zwei Zinserhöhungen und ein ruhiger Anleihemarkt
+
+Die Zentralbank hat auf diese Einschätzung bereits reagiert. Am 16. September hob der Ausschuss seine Zielspanne um einen Viertelprozentpunkt auf 3,75 bis 4 Prozent an, und am 9. Dezember tat er dies erneut auf 4 bis 4,25 Prozent – jeweils mit 12 zu 0 Stimmen. Die Projektionen zeigen für Ende 2027 einen Median des US-Leitzinses von 4,6 Prozent, was etwa zwei weiteren Erhöhungen um je einen Viertelprozentpunkt entspricht, und Williams erklärt, „eine gewisse weitere Straffung des geldpolitischen Kurses dürfte im kommenden Jahr angemessen sein“. Er erwartet eine Inflation von rund 2,5 Prozent im Jahr 2027, 2,25 Prozent im Jahr 2028 und das Ziel von 2 Prozent im Jahr 2029.
+
+Ein Teil des Ausbaus wird über den Anleihemarkt finanziert, und genau dort schlagen die Zinserhöhungen durch. Fortune berichtete am 12. Dezember, die Anleiheemissionen der Hyperscaler (große Cloud-Anbieter), die bis Anfang und Mitte November umfangreich gewesen seien, seien „plötzlich auf ein Rinnsal zusammengeschrumpft“. Das wichtigste Beispiel ist Amazon, dessen einzige Anleihetransaktion im vergangenen Monat offenbar eine Wandelanleihe über 13 Milliarden Dollar war. Investoren, die sich gegen einen Zahlungsausfall von Oracle absichern wollten, preisten eine Wahrscheinlichkeit von 29 Prozent für einen Ausfall innerhalb von fünf Jahren ein – nach unter 10 Prozent ein Jahr zuvor –, und CoreWeave kündigte eine Aktienemission im Umfang von 3 Milliarden Dollar an. Der Chefökonom von Apollo, Torsten Slok, schrieb, „teurere Finanzierungen durch größere Risikoaufschläge könnten bald eine Verlangsamung der KI-Investitionsausgaben erzwingen“. Ein Kreditstratege von TD, Hans Mikkelsen, erwartet für die zweite Hälfte des Jahres 2027 einen Finanzierungseinbruch und deutete an, ein solcher Einbruch könnte die Fed zu einer Pause oder einer Zinssenkung bewegen.
+
+Die Rückkopplung ist in den Quellen deutlich zu erkennen. Hält der Ausbau die Nachfrage weiterhin vor dem Angebot, lässt die Zentralbank die Zinsen hoch. Bleiben die Zinsen hoch, wird die Finanzierung des Ausbaus schwieriger. Weder Williams noch Fortune sagt voraus, welche Seite zuerst nachgibt, und die Prognosen in beiden Quellen sind eben Prognosen.
+
+## Was die Quellen nicht klären können
+
+Zwei Einschränkungen gelten. Die Rede ist das Urteil eines einzelnen Notenbankers, vorgetragen nach einem vorbereiteten Text, und sie beziffert keinen Anteil der Inflation, der auf KI entfällt. Die Aussage, der KI-Preisdruck sei „anhaltend“, ist eine Prognose über das Gleichgewicht in einer sich wandelnden Lieferkette – und er sagt nicht, wie lange dieser Druck anhalten dürfte.
+
+Williams schloss mit einem Blick auf das kommende Jahr. „Die Zukunft ist ein unentdecktes Land“, sagte er, und seine Prognose stütze sich auf die vorliegenden Informationen. Dann kehrte er zum Ziel zurück: „Es ist unsere Aufgabe, dafür zu sorgen, dass es so kommt.“
+
+## Quellen
+
+- Board of Governors of the Federal Reserve System. (2026). *Federal Reserve issues FOMC statement*, 16 September. https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm
+- Board of Governors of the Federal Reserve System. (2026). *Federal Reserve issues FOMC statement*, 9 December. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+- Board of Governors of the Federal Reserve System. (2026). *Summary of Economic Projections, December 2026: Table 1*. https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm
+- Ma, J. (2026). *The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion*. Fortune, 12 December. https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/
+- The Register. (2026). *Backblaze says AI hard disk shortage limits its choice of drives*, 15 December. https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684
+- Tyson, J. (2026). *Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks*. CFO Dive, 15 December. https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/
+- Williams, J. C. (2026). *Undiscovered Country*. Federal Reserve Bank of New York, remarks at the GIC College of Central Bankers Symposium, 15 December. https://www.newyorkfed.org/newsevents/speeches/2026/wil261215

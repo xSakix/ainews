@@ -70,3 +70,6 @@ ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18
 
 ## what-steams-ai-disclosure-box-can-tell-you.nl.md (backlog)
 ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md
+
+## ai-touches-most-jobs-but-rarely-most-of-a-job.nl.md (backlog)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-most-jobs-but-rarely-most-of-a-job.md

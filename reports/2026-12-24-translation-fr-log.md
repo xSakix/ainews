@@ -30,3 +30,6 @@ ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-
 ## ai-daily-digest-for-21-december-2026.fr.md (backlog)
 ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-december-2026.md
 
+## how-tinkerbench-grades-a-model-that-redraws-pictures.fr.md (backlog)
+ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match how-tinkerbench-grades-a-model-that-redraws-pictures.md
+

@@ -40,3 +40,6 @@ ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match openai-agent
 ## the-locked-laboratory.nl.md (backlog)
 ok: 4 headings, 22 paragraphs and 22 source URLs match the-locked-laboratory.md
 
+## ai-daily-digest-for-20-december-2026.nl.md (backlog)
+ok: 9 headings, 91 paragraphs and 91 source URLs match ai-daily-digest-for-20-december-2026.md
+

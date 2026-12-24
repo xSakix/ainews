@@ -78,3 +78,9 @@ ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17
 
 ## the-zero-that-disproves-a-coding-agents-claim.es.md (backlog)
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-that-disproves-a-coding-agents-claim.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 148

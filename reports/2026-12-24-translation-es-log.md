@@ -75,3 +75,6 @@ ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-m
 
 ## ai-daily-digest-for-17-december-2026.es.md (backlog)
 ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17-december-2026.md
+
+## the-zero-that-disproves-a-coding-agents-claim.es.md (backlog)
+ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-that-disproves-a-coding-agents-claim.md

@@ -50,3 +50,7 @@ ok: 9 headings, 91 paragraphs and 91 source URLs match ai-daily-digest-for-20-de
 
 ## why-a-bird-identifier-called-a-dog-an-owl.zh.md (backlog)
 ok: 4 headings, 11 paragraphs, 5 list items and 5 source URLs match why-a-bird-identifier-called-a-dog-an-owl.md
+
+## anthropic-will-block-pretraining-research-on-its-next-opus.zh.md (backlog)
+ok: 5 headings, 15 paragraphs, 7 list items and 7 source URLs match anthropic-will-block-pretraining-research-on-its-next-opus.md
+Doubtful English heading "## Why the company gives" (translated as "## 公司给出的理由"); source spells name "Mark Krestchmann" (kept verbatim).

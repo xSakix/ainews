@@ -63,3 +63,7 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-seven-se
 
 ## payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.zh.md (backlog)
 ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.md
+
+## ai-daily-digest-for-18-december-2026.zh.md (backlog)
+ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
+English source contains several stitched/fragmented sentences across multi-source digest entries (often starting lowercase and omitting the subject name): Releases (Ai2/Molmo 3 appends unnamed Ollama pre-release; llama.cpp repeats b13435 with lowercase "the 17 Dec build"; Anthropic Conjectures repeats grant figures), What people are building (Magnitude appends unnamed llmfit; Unsloth appends unnamed Open WebUI; ComfyUI ends with a verbless fragment on two Hugging Face Spaces), Worth reading (Hugging Face evaluation map appends "the nonprofit's report"), YouTube (German title "Ich glaube, ich brauche neue Benchmarks …." and appended c't podcast fragment), and In brief (Lutnick appends three lowercase sentences from separate stories; Micron appends lowercase sentence on glass substrates). All translated faithfully without adding unstated entities.

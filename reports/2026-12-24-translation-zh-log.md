@@ -54,3 +54,6 @@ ok: 4 headings, 11 paragraphs, 5 list items and 5 source URLs match why-a-bird-i
 ## anthropic-will-block-pretraining-research-on-its-next-opus.zh.md (backlog)
 ok: 5 headings, 15 paragraphs, 7 list items and 7 source URLs match anthropic-will-block-pretraining-research-on-its-next-opus.md
 Doubtful English heading "## Why the company gives" (translated as "## 公司给出的理由"); source spells name "Mark Krestchmann" (kept verbatim).
+
+## ai-daily-digest-for-19-december-2026.zh.md (backlog)
+ok: 10 headings, 119 paragraphs and 121 source URLs match ai-daily-digest-for-19-december-2026.md

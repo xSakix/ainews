@@ -15,3 +15,6 @@ ok: 11 headings, 123 paragraphs and 137 source URLs match ai-daily-digest-for-23
 ## what-a-dead-neuron-can-save.zh.md (missing)
 ok: 4 headings, 10 paragraphs, 3 list items and 3 source URLs match what-a-dead-neuron-can-save.md
 
+## anthropics-reviewers-flagged-none-of-861-test-attacks.zh.md (missing)
+ok: 6 headings, 20 paragraphs, 7 list items and 7 source URLs match anthropics-reviewers-flagged-none-of-861-test-attacks.md
+

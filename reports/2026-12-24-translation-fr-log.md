@@ -33,3 +33,6 @@ ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-d
 ## how-tinkerbench-grades-a-model-that-redraws-pictures.fr.md (backlog)
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match how-tinkerbench-grades-a-model-that-redraws-pictures.md
 
+## openai-agents-put-a-wedding-ahead-of-their-failing-tests.fr.md (backlog)
+ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match openai-agents-put-a-wedding-ahead-of-their-failing-tests.md
+

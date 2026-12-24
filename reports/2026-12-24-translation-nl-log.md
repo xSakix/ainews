@@ -28,3 +28,6 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gp
 ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
 "executive order" in paragraph 11 refers to a New York state governor's order rather than a US president's, so rendered as "decreet (executive order)" instead of "presidentieel decreet (executive order)".
 
+## ai-daily-digest-for-21-december-2026.nl.md (backlog)
+ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-december-2026.md
+

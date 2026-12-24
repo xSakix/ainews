@@ -42,3 +42,8 @@ ok: 4 headings, 22 paragraphs and 22 source URLs match the-locked-laboratory.md
 ## ai-daily-digest-for-20-december-2026.zh.md (backlog)
 ok: 9 headings, 91 paragraphs and 91 source URLs match ai-daily-digest-for-20-december-2026.md
 
+## Run summary
+- Translated: 14 (missing: 9, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 171

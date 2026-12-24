@@ -14,3 +14,6 @@ All eight desks filed. Checked source URLs recursively and reviewed the 14-day t
 | Beam base access | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
 
 Z.ai published flagship weights, qualifying the day for two release slots. All slots filled. No tension scored 2.
+
+## English digest
+Opened the judiciary guidance, conference reporting, GLM and CoWTracker2 model cards, Cloudflare production report and Cognition comparison. Preserved distinct denominators, geographical scope and deployment limitations. Strict post validation passed.

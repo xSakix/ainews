@@ -62,3 +62,7 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-seven-se
 
 ## payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.es.md (backlog)
 ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match payroll-data-show-young-workers-in-ai-exposed-jobs-down-4-2.md
+
+## ai-daily-digest-for-18-december-2026.es.md (backlog)
+ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
+Source text contains several concatenated multi-story paragraphs with omitted subjects (e.g., Ollama v0.40.24-rc2 in Ai2 Molmo 3, llmfit in Magnitude, Open WebUI in Unsloth, HF Spaces in ComfyUI, Canarics GCP suspension in Claude safeguards, c't podcast in Morpheus Tutorials, Broadcom glass substrates in Micron) and a duplicated summary in the Anthropic Claude Conjectures item; all were translated faithfully without adding or dropping facts. Short-scale 'quindecillion' (10^48) rendered as Spanish long-scale 'octillón'.

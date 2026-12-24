@@ -57,3 +57,6 @@ Source heading "Why the company gives" is slightly ungrammatical (rendered as "W
 
 ## ai-daily-digest-for-17-december-2026.de.md (backlog)
 ok: 11 headings, 135 paragraphs and 120 source URLs match ai-daily-digest-for-17-december-2026.md
+
+## the-zero-that-disproves-a-coding-agents-claim.de.md (backlog)
+ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-that-disproves-a-coding-agents-claim.md

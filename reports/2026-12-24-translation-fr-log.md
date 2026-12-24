@@ -21,3 +21,6 @@ ok: 6 headings, 20 paragraphs, 7 list items and 7 source URLs match anthropics-r
 ## ai-daily-digest-for-22-december-2026.fr.md (missing)
 ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22-december-2026.md
 
+## why-seven-gpus-waited-for-the-eighth.fr.md (missing)
+ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gpus-waited-for-the-eighth.md
+

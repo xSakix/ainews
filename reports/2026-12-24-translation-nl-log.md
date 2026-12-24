@@ -24,3 +24,7 @@ ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22
 ## why-seven-gpus-waited-for-the-eighth.nl.md (missing)
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gpus-waited-for-the-eighth.md
 
+## data-center-opposition-260-billion-cancelled-1-5-gw-delayed.nl.md (missing)
+ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
+"executive order" in paragraph 11 refers to a New York state governor's order rather than a US president's, so rendered as "decreet (executive order)" instead of "presidentieel decreet (executive order)".
+

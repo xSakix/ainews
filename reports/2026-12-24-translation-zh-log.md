@@ -9,3 +9,6 @@ ok: 3 headings, 10 paragraphs, 4 list items and 4 source URLs match did-the-poin
 ## employment-tribunals-cap-word-counts-as-ai-lengthens-filings.zh.md (missing)
 ok: 6 headings, 19 paragraphs, 7 list items and 7 source URLs match employment-tribunals-cap-word-counts-as-ai-lengthens-filings.md
 
+## ai-daily-digest-for-23-december-2026.zh.md (missing)
+ok: 11 headings, 123 paragraphs and 137 source URLs match ai-daily-digest-for-23-december-2026.md
+

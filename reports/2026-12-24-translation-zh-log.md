@@ -12,3 +12,6 @@ ok: 6 headings, 19 paragraphs, 7 list items and 7 source URLs match employment-t
 ## ai-daily-digest-for-23-december-2026.zh.md (missing)
 ok: 11 headings, 123 paragraphs and 137 source URLs match ai-daily-digest-for-23-december-2026.md
 
+## what-a-dead-neuron-can-save.zh.md (missing)
+ok: 4 headings, 10 paragraphs, 3 list items and 3 source URLs match what-a-dead-neuron-can-save.md
+

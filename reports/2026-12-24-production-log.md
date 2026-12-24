@@ -21,3 +21,6 @@ Opened the judiciary guidance, conference reporting, GLM and CoWTracker2 model c
 ## Translation notes
 content/posts/2026/12/ai-daily-digest-for-24-december-2026.sk.md: ok: 11 headings, 111 paragraphs and 115 source URLs match ai-daily-digest-for-24-december-2026.md
 content/posts/2026/12/did-the-point-move-or-did-the-camera.sk.md: ok: 3 headings, 10 paragraphs, 4 list items and 4 source URLs match did-the-point-move-or-did-the-camera.md
+
+## LinkedIn edition
+content/linkedin/2026-12-24.sk.md: Pracovné tribunály v Anglicku a Walese žiadajú kratšie podania. Six top stories and eight further sections. Strict check passed.

@@ -78,3 +78,9 @@ ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-town-tha
 
 ## california-will-make-employers-label-ai-layoffs.fr.md (backlog)
 ok: 6 headings, 14 paragraphs, 12 list items and 12 source URLs match california-will-make-employers-label-ai-layoffs.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 80

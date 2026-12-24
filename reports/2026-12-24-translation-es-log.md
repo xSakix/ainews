@@ -69,3 +69,6 @@ Source text contains several concatenated multi-story paragraphs with omitted su
 
 ## what-steams-ai-disclosure-box-can-tell-you.es.md (backlog)
 ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md
+
+## ai-touches-most-jobs-but-rarely-most-of-a-job.es.md (backlog)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-most-jobs-but-rarely-most-of-a-job.md

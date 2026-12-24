@@ -1,0 +1,16 @@
+# Production log — 24 December 2026
+All eight desks filed. Checked source URLs recursively and reviewed the 14-day title index. Retained the new OpenAI incident findings and the new market move. Dropped the previously covered Ergo benchmark and nursing report. Kept the tribunal guidance in the digest alongside Claude’s feature. Excluded headline-only corporate claims lacking usable detail.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Employment tribunals, economy | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Honeycomb, economy | 1 | 2 | 1 | 1 | 2 | 7 | Practice |
+| GLM-5.4, releases | 2 | 2 | 1 | 1 | 1 | 7 | Capability |
+| CoWTracker2, releases | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Cloudflare, builders | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Cognition, reading | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Rubin shipments | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Inferrax | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Beam base access | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+
+Z.ai published flagship weights, qualifying the day for two release slots. All slots filled. No tension scored 2.

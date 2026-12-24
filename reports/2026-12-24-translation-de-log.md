@@ -69,3 +69,6 @@ ok: 11 headings, 68 paragraphs and 32 source URLs match ai-daily-digest-for-16-d
 
 ## the-48-second-song-that-lyria-can-edit.de.md (backlog)
 ok: 4 headings, 8 paragraphs, 3 list items and 3 source URLs match the-48-second-song-that-lyria-can-edit.md
+
+## ai-daily-digest-for-15-december-2026.de.md (backlog)
+ok: 10 headings, 165 paragraphs and 72 source URLs match ai-daily-digest-for-15-december-2026.md

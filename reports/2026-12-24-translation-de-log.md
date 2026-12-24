@@ -63,3 +63,6 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-zero-tha
 
 ## the-fed-now-counts-the-ai-boom-among-inflations-causes.de.md (backlog)
 ok: 5 headings, 14 paragraphs, 7 list items and 7 source URLs match the-fed-now-counts-the-ai-boom-among-inflations-causes.md
+
+## ai-daily-digest-for-16-december-2026.de.md (backlog)
+ok: 11 headings, 68 paragraphs and 32 source URLs match ai-daily-digest-for-16-december-2026.md

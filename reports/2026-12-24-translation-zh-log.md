@@ -70,3 +70,6 @@ English source contains several stitched/fragmented sentences across multi-sourc
 
 ## what-steams-ai-disclosure-box-can-tell-you.zh.md (backlog)
 ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md
+
+## ai-touches-most-jobs-but-rarely-most-of-a-job.zh.md (backlog)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-most-jobs-but-rarely-most-of-a-job.md

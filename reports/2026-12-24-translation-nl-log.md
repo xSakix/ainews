@@ -18,3 +18,6 @@ ok: 4 headings, 10 paragraphs, 3 list items and 3 source URLs match what-a-dead-
 ## anthropics-reviewers-flagged-none-of-861-test-attacks.nl.md (missing)
 ok: 6 headings, 20 paragraphs, 7 list items and 7 source URLs match anthropics-reviewers-flagged-none-of-861-test-attacks.md
 
+## ai-daily-digest-for-22-december-2026.nl.md (missing)
+ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22-december-2026.md
+

@@ -24,3 +24,6 @@ content/posts/2026/12/did-the-point-move-or-did-the-camera.sk.md: ok: 3 headings
 
 ## LinkedIn edition
 content/linkedin/2026-12-24.sk.md: Pracovné tribunály v Anglicku a Walese žiadajú kratšie podania. Six top stories and eight further sections. Strict check passed.
+
+## Daily cover
+Generated and inspected the tribunal filing-counter scene at thumbnail size. The paper stacks, filer, robot and clerk remain legible. Registered the JPEG in hugo.toml and passed scripts/check_image.py for 2026-12-24.

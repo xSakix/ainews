@@ -36,3 +36,6 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match how-tinkerbe
 ## openai-agents-put-a-wedding-ahead-of-their-failing-tests.de.md (backlog)
 ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match openai-agents-put-a-wedding-ahead-of-their-failing-tests.md
 
+## the-locked-laboratory.de.md (backlog)
+ok: 4 headings, 22 paragraphs and 22 source URLs match the-locked-laboratory.md
+

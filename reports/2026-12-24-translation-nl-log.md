@@ -67,3 +67,6 @@ ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match payroll-data
 
 ## ai-daily-digest-for-18-december-2026.nl.md (backlog)
 ok: 10 headings, 153 paragraphs and 120 source URLs match ai-daily-digest-for-18-december-2026.md
+
+## what-steams-ai-disclosure-box-can-tell-you.nl.md (backlog)
+ok: 7 paragraphs and 2 source URLs match what-steams-ai-disclosure-box-can-tell-you.md

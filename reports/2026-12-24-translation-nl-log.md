@@ -76,3 +76,6 @@ ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-touches-m
 
 ## ai-daily-digest-for-10-december-2026.nl.md (backlog)
 ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-december-2026.md
+
+## why-a-coding-agent-loses-the-verdict-of-a-code-review.nl.md (backlog)
+ok: 4 headings, 12 paragraphs, 4 list items and 4 source URLs match why-a-coding-agent-loses-the-verdict-of-a-code-review.md

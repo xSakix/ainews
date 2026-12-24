@@ -24,3 +24,6 @@ ok: 11 headings, 107 paragraphs and 110 source URLs match ai-daily-digest-for-22
 ## why-seven-gpus-waited-for-the-eighth.zh.md (missing)
 ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gpus-waited-for-the-eighth.md
 
+## data-center-opposition-260-billion-cancelled-1-5-gw-delayed.zh.md (missing)
+ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
+

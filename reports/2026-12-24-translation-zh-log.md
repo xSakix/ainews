@@ -27,3 +27,6 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match why-seven-gp
 ## data-center-opposition-260-billion-cancelled-1-5-gw-delayed.zh.md (missing)
 ok: 6 headings, 13 paragraphs, 8 list items and 8 source URLs match data-center-opposition-260-billion-cancelled-1-5-gw-delayed.md
 
+## ai-daily-digest-for-21-december-2026.zh.md (backlog)
+ok: 11 headings, 91 paragraphs and 85 source URLs match ai-daily-digest-for-21-december-2026.md
+

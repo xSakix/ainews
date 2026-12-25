@@ -24,3 +24,6 @@ content/posts/2026/12/the-edit-that-readers-rejected.sk.md: ok: 3 headings, 11 p
 
 ## LinkedIn edition
 content/linkedin/2026-12-25.sk.md — Životopisy upravené pomocou AI prezradia menej o začiatočníkoch. Five top stories and eight further sections. Strict edition check passed.
+
+## Daily cover
+Generated an illustrative interview scene, inspected the final thumbnail and registered static/images/digests/2026-12-25.jpg. The applicant, working model and robot remain visible at phone size. check_image.py passed on the 373402-byte JPEG.

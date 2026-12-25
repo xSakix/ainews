@@ -14,3 +14,6 @@ All eight desks filed. Ran recursive publication and URL checks. Kept today's hi
 | Next · Pleias tokeniser | 2 | 1 | 1 | 0 | 1 | 5 | Capability |
 
 No named major provider qualified for an additional release slot. All five slots filled. No tension scored 2.
+
+## English digest
+Opened the two labour studies, Tencent model card, Windfall repository and Epoch survey. Geerling's blog was unavailable through the web reader. The hardware measurements are his own. Retained study and paywall limitations. Strict post check passed.

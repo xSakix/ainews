@@ -38,7 +38,7 @@
 {{- end }}
 
 {{- /* The edition's text: the opening, then the digest's top stories
-       copied whole, then the "Ďalej" list. RenderString runs the section
+       copied whole (sources as lists), then the "Ďalej" list. RenderString runs the section
        through this page's render hooks, so its bare source URLs stay full
        URLs that survive the paste into LinkedIn. */}}
 {{- $raw := .RawContent }}
@@ -52,6 +52,17 @@
   {{- end }}
 {{- end }}
 {{- $top := cond (findRE `(?m)^## ` $opening) "" $digestTop }}
+{{- /* Each story's sources ("Zdroj: url" or "Zdroje: url, url", on their own
+       line or closing a paragraph) become a bulleted list below the label,
+       as in the articles' references. Only the edition's text changes; the
+       digest and the cover prompt keep the line as written. */}}
+{{- range findRESubmatch `(?m)[ \t]*\b(Zdroje?):[ \t]*(https?://\S+(?:,[ \t]+https?://\S+)*)[ \t]*$` $top }}
+  {{- $list := printf "\n\n%s:\n" (index . 1) }}
+  {{- range split (replaceRE `,[ \t]+` "\n" (index . 2)) "\n" }}
+    {{- $list = printf "%s\n- %s" $list . }}
+  {{- end }}
+  {{- $top = replace $top (index . 0) (printf "%s\n" $list) 1 }}
+{{- end }}
 
 <article class="post-single linkedin-edition">
   <header class="post-header">

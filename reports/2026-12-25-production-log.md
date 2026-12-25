@@ -1,0 +1,16 @@
+# Production log — 25 December 2026
+
+All eight desks filed. Ran recursive publication and URL checks. Kept today's hiring story in the digest alongside Claude's feature. Community polling failures and paywalls limit several secondary items.
+
+| Slot and candidate | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Work · hiring signals | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Work · missing first rung | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Release · Tencent | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Builder · Windfall | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Reading · voter survey | 2 | 1 | 1 | 1 | 1 | 6 | Consequence |
+| Next · German job postings | 1 | 1 | 1 | 0 | 2 | 5 | Consequence |
+| Next · Sage | 2 | 1 | 0 | 1 | 1 | 5 | Capability |
+| Next · Pleias tokeniser | 2 | 1 | 1 | 0 | 1 | 5 | Capability |
+
+No named major provider qualified for an additional release slot. All five slots filled. No tension scored 2.

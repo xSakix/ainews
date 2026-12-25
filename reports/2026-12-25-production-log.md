@@ -20,3 +20,4 @@ Opened the two labour studies, Tencent model card, Windfall repository and Epoch
 
 ## Translation notes
 content/posts/2026/12/ai-daily-digest-for-25-december-2026.sk.md: ok: 11 headings, 89 paragraphs and 106 source URLs match ai-daily-digest-for-25-december-2026.md
+content/posts/2026/12/the-edit-that-readers-rejected.sk.md: ok: 3 headings, 11 paragraphs, 1 list items and 1 source URLs match the-edit-that-readers-rejected.md

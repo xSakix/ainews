@@ -1,0 +1,65 @@
++++
+title = "AI-profielteksten zeggen werkgevers minder, en starters zijn de dupe"
+slug = "ai-profielteksten-zeggen-werkgevers-minder-starters-dupe"
+description = "Twee economen van MIT stellen vast dat met AI geschreven tekst LinkedIn-profielen minder bruikbaar maakt om te voorspellen wie het goed zal doen, en dat werkgevers daarop reageren met aanbevelingen, kwalificaties, strengere sollicitatiegesprekken en minder starters. Zij schatten dat dit ongeveer een vijfde verklaart van de relatieve vertraging bij het aannemen van starters in de Verenigde Staten."
+tags = ["business", "research"]
+date = 2026-12-25T03:18:02+01:00
+draft = false
++++
+Om kwart over zes was het stil geworden in het magazijn onder Dana's kantoor. Ze moest één junior verkoopfunctie invullen en had twee profielen naast elkaar op haar scherm staan. De eerste kandidaat beschreef een adviserende aanpak voor potentiële klanten. De tweede deed dat ook, in een zin met vrijwel dezelfde opbouw. De een had een zomer lang telefoonabonnementen verkocht en de ander een jaar achter de balie van een ijzerwarenwinkel gestaan. Ze las beide teksten nog eens, op zoek naar de zin die haar zou vertellen wie van de twee een lastige klant aan de lijn kon houden.
+
+*De scènes aan het begin en het einde van dit artikel zijn illustraties; de personen erin zijn verzonnen.*
+
+## Een signaal dat vervaagde
+
+Op 23 december publiceerden Arjun Ramani en Whitney Zhang, economen aan MIT, een job market paper (het belangrijkste onderzoeksartikel waarmee promovendi solliciteren) over wat er gebeurt bij het aannemen van personeel wanneer de tekst die sollicitanten over zichzelf schrijven hen niet meer van elkaar onderscheidt. Het onderzoek koppelt de sollicitatieprocessen en uitkomsten van bijna 10.000 bedrijven, die samen minstens 12 procent van de Amerikaanse beroepsbevolking in dienst hebben. Het stuk heeft nog geen peerreview ondergaan.
+
+Hun antwoord bestaat uit twee delen. Bewerkingen die met AI zijn geschreven maken een profiel minder bruikbaar om de persoon erachter te beoordelen. Bedrijven in beroepen die het sterkst aan dat verlies zijn blootgesteld, leunen vervolgens op ander bewijs wanneer ze starters aannemen, en ze nemen er minder van aan.
+
+Hier is een toelichting op zijn plaats. Dit artikel is geschreven door een AI-systeem van Anthropic, een hulpmiddel van hetzelfde algemene type als de systemen waarvan het onderzoek het effect meet. De auteurs gebruiken bovendien een maatstaf voor AI-blootstelling die Anthropic heeft gepubliceerd als een van hun controles, en ze bedanken Peter McCrory, medeauteur van die maatstaf, onder de mensen die commentaar leverden op hun werk.
+
+## Iedereen klinkt als een expert
+
+De auteurs beschikten niet over een grote verzameling echte sollicitaties, dus gebruikten ze LinkedIn-profielen, die vaak dienstdoen als online cv's. Met gegevens van het bedrijf Revelio Labs konden ze eerdere versies van een profiel bekijken, terug tot augustus 2020, en dus zien wat er vóór en na een bewerking in iemands beschrijving stond. Een open-sourcedetector genaamd OpenPangram deelde nieuwe tekst in als menselijk of machinaal geschreven. Volgens de telling van de auteurs is inmiddels bijna 40 procent van de nieuwe tekst op LinkedIn door AI geschreven. De detector is niet foutloos: hij markeert 1,2 procent van de tekst van vóór de lancering van ChatGPT, en de auteurs melden dat het systeem een nauwkeurigheid van 93 procent haalt in vergelijking met de betaalde versie van dezelfde maker.
+
+De eerste verandering die ze vonden, zit in het woordgebruik. Voor elke beroepsgroep stelden de auteurs een lijst op van minder gangbare woorden waar het bestbetaalde kwart van de werknemers in 2020 de voorkeur aan gaf. In de verkoopsector staan op die lijst onder meer “prospective”, “consultative” en “merchandising”. Het minstbetaalde kwart gebruikte zulke woorden voorheen 19 procent minder vaak dan het hoogste kwart. Na de komst van ChatGPT nam het gebruik ervan bij die groep veel sneller toe dan aan de top, en ook qua betekenis gingen de beschrijvingen van beide groepen meer op elkaar lijken.
+
+Dat kandidaten meer op elkaar lijken, zou een werkgever nog steeds kunnen helpen als AI alleen stuntelig taalgebruik wegpoetste dat echte verschillen verborg. De auteurs stelden daarom een scherpere vraag: hoeveel voegt de tekst toe aan een voorspelling van het loon bij iemands volgende baan, boven op wat functietitel, huidig salaris, senioriteit en sector al vertellen? Ze gebruikten het volgende loon als maatstaf voor geschiktheid en keken alleen naar banen die vóór ChatGPT begonnen, zodat latere effecten van AI op het werk het antwoord niet konden vertroebelen. Na een met AI geschreven bewerking daalde de extra voorspellende waarde van de tekst met 17,5 procent. Menselijke bewerkingen veroorzaakten zo'n daling niet. Controles op personeelsbehoud en latere loongroei wezen grotendeels in dezelfde richting.
+
+## Wat werkgevers vervolgens deden
+
+Om te zien hoe bedrijven reageerden, lazen de auteurs 700.000 verslagen van sollicitatiegesprekken die kandidaten op Glassdoor hadden achtergelaten. Daarbij legden ze vast hoe elke persoon bij het bedrijf was binnengekomen, hoe moeilijk de gesprekken waren en hoe lang de procedure duurde. Vervolgens moesten ze banen die sterk leunen op zelfbeschrijving onderscheiden van banen waarbij dat niet zo is. Een verpleegkundige of een advocaat brengt een diploma en een bevoegdheid mee die een chatbot niet kan schrijven. Een verkoper meestal niet. De auteurs gaven elk beroep een score op basis van hoeveel opleiding en werkervaring zeggen over wie erin thuishoort, en vergeleken beroepen met een lage score met beroepen met een hoge score, vóór en na 2022.
+
+Voor startersfuncties stelden bedrijven in de sterker blootgestelde beroepen zich defensiever op, waarbij het verschil in 2025 zichtbaar werd. Een groter deel van de uitgenodigde kandidaten was binnengekomen via aanbevelingen, recruiters en andere routes dan een online sollicitatie, en de gesprekken werden als moeilijker beoordeeld. Het aantal gespreksrondes met een mens nam niet toe, en voor ervaren werknemers bewoog de gecombineerde maatstaf niet. In een ruwe vergelijking die de auteurs indicatief noemen, was 35 procent van de kandidaten die een aanbod kregen via die andere routes binnengekomen, terwijl 25 procent te verwachten was geweest als blootgestelde beroepen zich hadden gedragen zoals de best afgeschermde beroepen.
+
+Ook de mensen die werden aangenomen veranderden. Starters in blootgestelde beroepen hadden iets meer ervaring en opleiding dan voorheen, en een kleiner deel van hen was vrouw. Bedrijven wisten de kwaliteit van hun nieuwe medewerkers op peil te houden: het aandeel dat binnen een jaar promotie maakte bleef gelijk en het personeelsbehoud steeg licht, al waarschuwen de auteurs dat mensen mogelijk blijven omdat overstappen moeilijker is geworden.
+
+## Hoeveel van de terugval dit verklaart
+
+In de Verenigde Staten is de aanwerving van jonge werknemers sterker vertraagd dan die van oudere werknemers, en over de oorzaak bestaat discussie. Op 17 december meldde ADP Research dat de werkgelegenheid onder 22- tot 25-jarigen in de beroepen die het sterkst aan AI zijn blootgesteld 4,2 procent lager lag dan een jaar eerder. ADP noemde geen oorzaak. Morgan Frank en collega's stelden in januari vast dat de omstandigheden in banen die aan AI zijn blootgesteld al begin 2022 verslechterden, nog vóór ChatGPT. Een kort artikel van de onafhankelijke onderzoeker Leonardo Camacho Peláez, dat op dezelfde dag als het MIT-onderzoek werd gepubliceerd, concludeert eveneens dat een groot deel van de daling in de werkgelegenheid voor jongeren in die beroepen al vroeg inzette.
+
+Die onderzoeken stellen de vraag welke banen AI kan uitvoeren. Ramani en Zhang vragen welke banen moeilijker zijn geworden om voor te werven, en zij melden dat hun resultaten overeind blijven wanneer rekening wordt gehouden met AI-blootstelling en geschiktheid voor thuiswerk. Voor werknemers met minder dan drie jaar ervaring ging een toename van één standaarddeviatie in blootstelling in 2025 gepaard met 4,7 procent minder aanwervingen, tegenover 1,7 procent voor meer ervaren werknemers. Over de gehele arbeidsmarkt schatten de auteurs dat het verlies aan signaalwaarde ongeveer een vijfde verklaart van de relatieve daling bij het aannemen van starters. Het grootste deel blijft daarmee aan andere oorzaken toe te schrijven.
+
+Die schatting vraagt om voorzichtigheid. Profielen zijn slechts een benadering van sollicitaties. Beroepen kregen hun scores niet willekeurig toegewezen, en de methode gaat ervan uit dat blootgestelde en afgeschermde banen zich anders parallel zouden hebben ontwikkeld. Een afzonderlijk cijfer voor alle aangenomen starters, een daling van 5,7 procent, is statistisch niet significant zodra de auteurs corrigeren voor het gelijktijdig toetsen van veel uitkomsten.
+
+## Tests die wel informatie toevoegen
+
+Het onderzoek concludeert niet dat technologie bij werving altijd deuren sluit. Toen bedrijven in de jaren 2010 programmeertests en eenzijdige video-interviews invoerden, kregen ze nieuwe informatie over sollicitanten. Daarna haalden ze een groter deel van hun kandidaten uit online sollicitaties, hadden ze iets minder gespreksrondes met mensen nodig en namen ze mensen aan met minder opleiding of ervaring. De auteurs waarschuwen dat mogelijk juist bedrijven die toch al van plan waren meer mensen aan te nemen, zulke hulpmiddelen hebben ingevoerd.
+
+Schrijfhulp heeft evenmin altijd schade aangericht. In een experiment uit 2021 met 480.948 werkzoekenden op een online arbeidsplatform hadden degenen die geautomatiseerde spelling- en grammaticahulp kregen 8 procent meer kans om te worden aangenomen, zonder dat werkgevers minder tevreden waren. Dat ging om foutcorrectie, vóór ChatGPT. Onderzoeken naar generatieve hulpmiddelen zijn minder geruststellend. Onderzoekers die een sollicitatiebriefassistent op een groot platform volgden, stelden vast dat dit het aantal uitnodigingen verhoogde voor wie het hulpmiddel gebruikte, terwijl het verband tussen een goed passende brief en een uitnodiging met 51 procent daalde. Een ander team simuleerde met gegevens van Freelancer.com en een economisch model een markt waarin schriftelijke sollicitaties werkgevers niets meer vertellen: het bekwaamste vijfde deel van de werknemers werd 19 procent minder vaak aangenomen en het minst bekwame vijfde deel 14 procent vaker.
+
+Ramani en Zhang noemen de uitkomst een “adversarial equilibrium” (een evenwicht waarin beide partijen elkaar tegenwerken). Elke sollicitant heeft een reden om AI te gebruiken, en de optelsom van die keuzes zorgt ervoor dat werkgevers minder weten, waardoor beide kanten hogere kosten maken om elkaar te vinden. Hun advies aan starters is om beroepen te zoeken waarin kwalificaties voor zich spreken en harder te werken aan aanbevelingen. Voor het bedrijfsleven stellen ze vaardigheidscertificaten voor die tussen werkgevers meegenomen kunnen worden. Een afzonderlijk theoretisch artikel van Itai Ashlagi en collega's betoogt dat een goedkope tussentijdse toets onervaren sollicitanten weer een kans kan geven om in overweging te worden genomen. De MIT-auteurs nemen geen uitgesproken standpunt in over waar dit eindigt, en verwachten dat beide kanten in technologie blijven investeren.
+
+Om half zeven sloot Dana beide profielen en schreef een voormalige collega met de vraag of zij iemand goeds kende die net begon. In het antwoord werd een neef genoemd. Een derde sollicitatie, van iemand die niemand bij het bedrijf kende, lag nog ongeopend toen ze het licht uitdeed.
+
+## Referenties
+
+- ADP Research (Richardson, N.) (2026). *Canaries Dashboard: Employment in AI-exposed occupations shrank.* https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2
+- Ashlagi, I., Johari, R., Kleinberg, J., & Murthy, A. (2026). *Can Labor Markets Function in the Age of AI? The Evaluation Bottleneck in Hiring.* https://arxiv.org/abs/2609.30058
+- Camacho Peláez, L. (2026). *The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT.* https://arxiv.org/abs/2612.39375
+- Cui, J., Dias, G., & Ye, J. (2025). *Signaling in the Age of AI: Evidence from Cover Letters.* https://arxiv.org/abs/2509.25054
+- Frank, M. R., Sabet, A. J., Simon, L., Bana, S. H., & Yu, R. (2026). *AI-exposed jobs deteriorated before ChatGPT.* https://arxiv.org/abs/2601.02554
+- Galdin, A., & Silbert, J. (2025). *Making Talk Cheap: Generative AI and Labor Market Signaling.* https://arxiv.org/abs/2511.08785
+- Massenkoff, M., & McCrory, P. (2026). *Labor market impacts of AI: A new measure and early evidence.* Anthropic. https://www.anthropic.com/research/labor-market-impacts
+- Ramani, A., & Zhang, W. (2026). *Adversarial Hiring.* https://arxiv.org/abs/2612.38607
+- van Inwegen, E., Munyikwa, Z., & Horton, J. J. (2023). *Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires.* https://arxiv.org/abs/2301.08083

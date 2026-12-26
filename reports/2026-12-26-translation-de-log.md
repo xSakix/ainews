@@ -3,3 +3,6 @@
 ## ai-daily-digest-for-26-december-2026.de.md (missing)
 ok: 9 headings, 73 paragraphs and 108 source URLs match ai-daily-digest-for-26-december-2026.md
 
+## how-a-neural-network-spots-a-damaged-weight.de.md (missing)
+ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match how-a-neural-network-spots-a-damaged-weight.md
+

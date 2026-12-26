@@ -12,3 +12,6 @@ ok: 5 headings, 17 paragraphs, 7 list items and 7 source URLs match korea-s-yout
 ## ai-daily-digest-for-13-december-2026.fr.md (backlog)
 ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-december-2026.md
 
+## the-price-that-entered-the-search-box-too-soon.fr.md (backlog)
+ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-that-entered-the-search-box-too-soon.md
+

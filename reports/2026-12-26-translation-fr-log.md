@@ -18,3 +18,6 @@ ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-th
 ## ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.fr.md (backlog)
 ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.md
 
+## gpt-6-3-astra-and-the-economics-of-trust.fr.md (backlog)
+ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-astra-and-the-economics-of-trust.md
+

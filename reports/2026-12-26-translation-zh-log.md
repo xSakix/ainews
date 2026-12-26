@@ -24,3 +24,8 @@ ok: 10 headings, 165 paragraphs and 72 source URLs match ai-daily-digest-for-15-
 ## the-empty-table-that-ibms-model-caught.zh.md (backlog)
 ok: 5 headings, 13 paragraphs, 3 list items and 3 source URLs match the-empty-table-that-ibms-model-caught.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 156

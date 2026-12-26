@@ -12,3 +12,6 @@ ok: 5 headings, 17 paragraphs, 7 list items and 7 source URLs match korea-s-yout
 ## ai-daily-digest-for-14-december-2026.de.md (backlog)
 ok: 10 headings, 138 paragraphs and 61 source URLs match ai-daily-digest-for-14-december-2026.md
 
+## the-town-that-tested-its-own-ai-built-game.de.md (backlog)
+ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-town-that-tested-its-own-ai-built-game.md
+

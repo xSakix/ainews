@@ -9,3 +9,6 @@ ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match how-a-neural
 ## korea-s-youth-share-fell-as-older-graduates-arrived.de.md (missing)
 ok: 5 headings, 17 paragraphs, 7 list items and 7 source URLs match korea-s-youth-share-fell-as-older-graduates-arrived.md
 
+## ai-daily-digest-for-14-december-2026.de.md (backlog)
+ok: 10 headings, 138 paragraphs and 61 source URLs match ai-daily-digest-for-14-december-2026.md
+

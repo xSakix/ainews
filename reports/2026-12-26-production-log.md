@@ -17,3 +17,6 @@ No major provider on the profile's list released a qualifying model. One release
 
 ## English digest
 Opened the Korean labour survey preprint, the workplace workflow study, Ling’s model card, Leo’s repository and Berkeley’s account of radiation hardening. Figures for Leo and the hardening method are the authors’ measurements. Kept uncertainty about youth headcount and the distinction between self-reported engagement and externally rated work. Strict post check passed.
+
+## Translation notes
+content/posts/2026/12/ai-daily-digest-for-26-december-2026.sk.md: ok: 9 headings, 73 paragraphs and 108 source URLs match ai-daily-digest-for-26-december-2026.md

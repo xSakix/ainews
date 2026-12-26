@@ -21,3 +21,6 @@ ok: 6 headings, 14 paragraphs, 12 list items and 12 source URLs match california
 ## ai-daily-digest-for-13-december-2026.de.md (backlog)
 ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-december-2026.md
 
+## the-price-that-entered-the-search-box-too-soon.de.md (backlog)
+ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-that-entered-the-search-box-too-soon.md
+

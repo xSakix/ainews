@@ -22,3 +22,6 @@ ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-kn
 ## tokens-grew-52-fold-on-openrouter-spending-grew-8-4-fold.nl.md (backlog)
 ok: 6 headings, 17 paragraphs, 4 list items and 4 source URLs match tokens-grew-52-fold-on-openrouter-spending-grew-8-4-fold.md
 
+## ai-daily-digest-for-8-december-2026.nl.md (backlog)
+ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-december-2026.md
+

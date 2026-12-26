@@ -20,6 +20,7 @@ The routine stores only the short "Stored prompt" at the top of `prompts/routine
 | Community | `prompts/research-desks/community.md` | `reports/YYYY-MM-DD-briefing-community-<suffix>.md` |
 | YouTube | `prompts/research-desks/youtube.md` | `reports/YYYY-MM-DD-briefing-youtube-<suffix>.md` |
 | Economy and work | `prompts/research-desks/economy.md` | `reports/YYYY-MM-DD-briefing-economy-<suffix>.md` |
+| AI and cybersecurity | `prompts/research-desks/cybersecurity.md` | `reports/YYYY-MM-DD-briefing-cybersecurity-<suffix>.md` |
 | Safety, policy and industry | `prompts/research-desks/industry.md` | `reports/YYYY-MM-DD-briefing-industry-<suffix>.md` |
 
 "Today" is today's date in the Europe/Bratislava time zone (`TZ=Europe/Bratislava date +%F`).

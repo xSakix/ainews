@@ -7,7 +7,7 @@ Output file: `reports/YYYY-MM-DD-briefing-builders-<suffix>.md`, where `<suffix>
 
 Things individuals, researchers and small teams have built and shown: open-source projects, Show HN launches, notable GitHub repositories, Hugging Face Spaces, local-model setups, agents, developer tools, experiments and demos. The item must show the thing itself — code, a working demo, or a detailed write-up of how it was built.
 
-Out of scope: launches by funded companies that are mainly marketing (waitlists, landing pages, "contact sales"), which belong to the releases or industry desk, and lab releases, which belong to the releases desk.
+Out of scope: launches by funded companies that are mainly marketing (waitlists, landing pages, "contact sales"), which belong to the releases or industry desk, lab releases, which belong to the releases desk, and security tools for or with AI, which belong to the cybersecurity desk.
 
 ## Window
 

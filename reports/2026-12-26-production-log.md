@@ -14,3 +14,6 @@ All eight desks filed. Checked URLs with seen.py and reviewed the fourteen-day t
 | SenseNova, release | 2 | 1 | 0 | 1 | 1 | 5 | Capability |
 
 No major provider on the profile's list released a qualifying model. One release slot, all slots filled. No tension received two points.
+
+## English digest
+Opened the Korean labour survey preprint, the workplace workflow study, Ling’s model card, Leo’s repository and Berkeley’s account of radiation hardening. Figures for Leo and the hardening method are the authors’ measurements. Kept uncertainty about youth headcount and the distinction between self-reported engagement and externally rated work. Strict post check passed.

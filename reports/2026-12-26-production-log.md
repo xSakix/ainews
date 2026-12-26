@@ -1,0 +1,16 @@
+# Production log — 26 December 2026
+
+All eight desks filed. Checked URLs with seen.py and reviewed the fourteen-day title list. Dropped the previously covered Pleias tokenizer. Kept the new licensing prices from the Meta filing and China's response to the US chip bill. Grouped the Leo, shell-only agent and inference cooperative discussions with their primary sources. Excluded an item on disabling model safeguards. Reddit access limits and paywalls constrain some desk accounts.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Korea youth employment, work | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| AI throughout a task, work | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Ling weights, release | 2 | 1 | 1 | 1 | 2 | 7 | Capability |
+| Leo, builder | 2 | 1 | 1 | 1 | 1 | 6 | Practice |
+| Radiation hardening, reading | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Inference Cooperative, work | 1 | 1 | 1 | 0 | 2 | 5 | Consequence |
+| SSDamn, builder | 2 | 1 | 1 | 0 | 1 | 5 | Practice |
+| SenseNova, release | 2 | 1 | 0 | 1 | 1 | 5 | Capability |
+
+No major provider on the profile's list released a qualifying model. One release slot, all slots filled. No tension received two points.

@@ -51,7 +51,7 @@ BODY — Markdown, in this order:
 
 2. Nothing for the top stories. The site inserts the digest's `## Hlavné správy` section here, whole and unchanged: its heading, every story's bold lead sentence, paragraphs and `Zdroj:` line. Never write a story block or any other `##` heading before the list.
 
-3. `## Ďalej v dnešnom prehľade`: a bulleted list (`- `) that represents the rest of the digest, one bullet per digest section, in the digest's section order: every section that has items besides the top stories (`## Nové modely a vydania`, `## Výskum`, `## Ekonomika a práca`, `## Techniky promptovania`, `## Čo ľudia tvoria`, `## Stojí za prečítanie`, `## Hacker News`, `## Reddit`, `## YouTube`, `## Stručne`), never `## Biznis v skratke`; when more than eight sections qualify, merge `## Hacker News` and `## Reddit` into one bullet, then drop `## Stručne`. Each bullet is written as:
+3. `## Ďalej v dnešnom prehľade`: a bulleted list (`- `) that represents the rest of the digest, one bullet per digest section, in the digest's section order: every section that has items besides the top stories (`## Nové modely a vydania`, `## Výskum`, `## Ekonomika a práca`, `## AI a kybernetická bezpečnosť`, `## Techniky promptovania`, `## Čo ľudia tvoria`, `## Stojí za prečítanie`, `## Hacker News`, `## Reddit`, `## YouTube`, `## Stručne`), never `## Biznis v skratke`; when more than nine sections qualify, merge `## Hacker News` and `## Reddit` into one bullet, then drop `## Stručne`. Each bullet is written as:
 
    `- **<section name>:** <one or two items of the section, in one sentence> [<section name>](#<anchor>)`
 

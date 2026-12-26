@@ -24,3 +24,8 @@ ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-as
 ## ai-daily-digest-for-9-december-2026.fr.md (backlog)
 ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 75

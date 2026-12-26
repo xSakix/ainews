@@ -24,3 +24,8 @@ ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-
 ## the-price-that-entered-the-search-box-too-soon.de.md (backlog)
 ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-that-entered-the-search-box-too-soon.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 123

@@ -24,3 +24,6 @@ content/posts/2026/12/how-a-neural-network-spots-a-damaged-weight.sk.md: ok: 4 h
 
 ## LinkedIn edition
 content/linkedin/2026-12-26.sk.md — Starší absolventi zmenili podiel mladých pracovníkov v Kórei. Five top stories and eight further sections. Strict edition check passed.
+
+## Daily cover
+Generated an editorial workshop illustration and inspected the final crop at phone size. Registered static/images/digests/2026-12-26.jpg in Hugo. check_image.py passed on the 489414-byte JPEG.

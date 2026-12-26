@@ -19,3 +19,6 @@ ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-
 ## the-model-knew-who-to-trust-and-followed-the-confident-voice.nl.md (backlog)
 ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-knew-who-to-trust-and-followed-the-confident-voice.md
 
+## tokens-grew-52-fold-on-openrouter-spending-grew-8-4-fold.nl.md (backlog)
+ok: 6 headings, 17 paragraphs, 4 list items and 4 source URLs match tokens-grew-52-fold-on-openrouter-spending-grew-8-4-fold.md
+

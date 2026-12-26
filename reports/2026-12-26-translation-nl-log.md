@@ -25,3 +25,8 @@ ok: 6 headings, 17 paragraphs, 4 list items and 4 source URLs match tokens-grew-
 ## ai-daily-digest-for-8-december-2026.nl.md (backlog)
 ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-december-2026.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 39

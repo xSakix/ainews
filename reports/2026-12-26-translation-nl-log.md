@@ -16,3 +16,6 @@ Source text states 'SpaceX did not respond to The Register's request for comment
 ## ai-daily-digest-for-9-december-2026.nl.md (backlog)
 ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md
 
+## the-model-knew-who-to-trust-and-followed-the-confident-voice.nl.md (backlog)
+ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-knew-who-to-trust-and-followed-the-confident-voice.md
+

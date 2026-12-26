@@ -9,3 +9,7 @@ ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match how-a-neural
 ## korea-s-youth-share-fell-as-older-graduates-arrived.nl.md (missing)
 ok: 5 headings, 17 paragraphs, 7 list items and 7 source URLs match korea-s-youth-share-fell-as-older-graduates-arrived.md
 
+## a-satellite-measured-the-gas-plant-behind-colossus-2.nl.md (backlog)
+ok: 4 headings, 13 paragraphs, 9 list items and 9 source URLs match a-satellite-measured-the-gas-plant-behind-colossus-2.md
+Source text states 'SpaceX did not respond to The Register's request for comment' in an article otherwise about xAI and MZX Tech; translated faithfully as SpaceX.
+

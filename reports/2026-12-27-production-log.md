@@ -15,3 +15,6 @@ All eight desks filed. Checked source URLs recursively and compared the fourteen
 
 Ergo’s DeepSWE result and Surge’s private suite measure different coding tasks. Sources below. No qualifying major-provider model release. One release slot and all five slots filled.
 Comparison: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks, https://news.ycombinator.com/item?id=51063915
+
+## English digest
+Opened Zue’s account, the commit-mining preprint, the LLM-jp release, the Chatporteur repository and Surge’s comparison. The revenue figures and local hardware measurements are first-party. The nine developers are a selected sample, and the two coding benchmark rankings measure different tasks. Strict post check passed.

@@ -41,3 +41,6 @@ ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-town-tha
 
 ## california-will-make-employers-label-ai-layoffs.es.md (backlog)
 ok: 6 headings, 14 paragraphs, 12 list items and 12 source URLs match california-will-make-employers-label-ai-layoffs.md
+
+## ai-daily-digest-for-13-december-2026.es.md (backlog)
+ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-december-2026.md

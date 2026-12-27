@@ -25,3 +25,6 @@ content/posts/2026/12/the-business-verdict-that-changed-with-the-question.sk.md:
 
 ## LinkedIn edition
 content/linkedin/2026-12-27.sk.md — Cory Zue hlási pri štartovacom balíku pokles tržieb o 80 % od maxima. Five top stories and eight further sections. Strict edition check passed.
+
+## Daily cover
+Generated an editorial illustration of a software maker moving from boxed starter kits to client work. Inspected the final crop at thumbnail size and registered static/images/digests/2026-12-27.jpg in Hugo. check_image.py passed on the 295935-byte JPEG.

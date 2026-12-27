@@ -18,3 +18,6 @@ Comparison: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks, https://news.
 
 ## English digest
 Opened Zue’s account, the commit-mining preprint, the LLM-jp release, the Chatporteur repository and Surge’s comparison. The revenue figures and local hardware measurements are first-party. The nine developers are a selected sample, and the two coding benchmark rankings measure different tasks. Strict post check passed.
+
+## Translation notes
+content/posts/2026/12/ai-daily-digest-for-27-december-2026.sk.md: ok: 10 headings, 55 paragraphs and 85 source URLs match ai-daily-digest-for-27-december-2026.md

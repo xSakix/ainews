@@ -32,3 +32,6 @@ ok: 5 headings, 13 paragraphs, 3 list items and 3 source URLs match the-empty-ta
 
 ## oracle-booked-638-billion-and-burned-24-4-billion.zh.md (backlog)
 ok: 5 headings, 15 paragraphs, 6 list items and 6 source URLs match oracle-booked-638-billion-and-burned-24-4-billion.md
+
+## ai-daily-digest-for-13-december-2026.zh.md (backlog)
+ok: 10 headings, 155 paragraphs and 64 source URLs match ai-daily-digest-for-13-december-2026.md

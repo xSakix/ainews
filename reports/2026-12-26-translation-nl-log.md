@@ -51,3 +51,6 @@ ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-de
 
 ## the-hidden-cost-of-a-coding-agent-harness.nl.md (backlog)
 ok: 6 headings, 27 paragraphs and 22 source URLs match the-hidden-cost-of-a-coding-agent-harness.md
+
+## hpe-spent-its-quarterly-ai-budget-in-one-month.nl.md (backlog)
+ok: 5 headings, 11 paragraphs, 5 list items and 5 source URLs match hpe-spent-its-quarterly-ai-budget-in-one-month.md

@@ -50,3 +50,6 @@ ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-d
 
 ## the-model-remembered-russia-for-the-wrong-person.de.md (backlog)
 ok: 6 headings, 23 paragraphs, 4 list items and 4 source URLs match the-model-remembered-russia-for-the-wrong-person.md
+
+## at-intuit-the-agents-were-easy-and-the-org-chart-was-hard.de.md (backlog)
+ok: 5 headings, 15 paragraphs, 3 list items and 3 source URLs match at-intuit-the-agents-were-easy-and-the-org-chart-was-hard.md

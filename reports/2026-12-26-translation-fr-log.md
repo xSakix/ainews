@@ -59,3 +59,9 @@ ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-de
 
 ## ai-daily-digest-for-4-december-2026.fr.md (backlog)
 ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 65

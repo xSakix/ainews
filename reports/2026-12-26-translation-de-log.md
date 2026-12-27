@@ -29,3 +29,6 @@ ok: 5 headings, 14 paragraphs, 3 list items and 3 source URLs match the-price-th
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 123
+
+## ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.de.md (backlog)
+ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4-trillion-in-ai-commitments-off-big-techs-books.md

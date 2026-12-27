@@ -22,3 +22,6 @@ Opened Zue’s account, the commit-mining preprint, the LLM-jp release, the Chat
 ## Translation notes
 content/posts/2026/12/ai-daily-digest-for-27-december-2026.sk.md: ok: 10 headings, 55 paragraphs and 85 source URLs match ai-daily-digest-for-27-december-2026.md
 content/posts/2026/12/the-business-verdict-that-changed-with-the-question.sk.md: ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-business-verdict-that-changed-with-the-question.md
+
+## LinkedIn edition
+content/linkedin/2026-12-27.sk.md — Cory Zue hlási pri štartovacom balíku pokles tržieb o 80 % od maxima. Five top stories and eight further sections. Strict edition check passed.

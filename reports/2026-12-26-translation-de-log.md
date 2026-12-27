@@ -59,3 +59,9 @@ ok: 10 headings, 133 paragraphs and 96 source URLs match ai-daily-digest-for-7-d
 
 ## the-same-causal-problem-became-a-story.de.md (backlog)
 ok: 5 headings, 22 paragraphs, 5 list items and 5 source URLs match the-same-causal-problem-became-a-story.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 113

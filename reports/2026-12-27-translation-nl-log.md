@@ -9,3 +9,8 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-business
 ## cory-zue-s-starter-code-lost-80-of-its-revenue-from-the-peak.nl.md (missing)
 ok: 6 headings, 16 paragraphs, 7 list items and 7 source URLs match cory-zue-s-starter-code-lost-80-of-its-revenue-from-the-peak.md
 
+## Run summary
+- Translated: 3 (missing: 3, stale: 0, backlog: 0)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 29

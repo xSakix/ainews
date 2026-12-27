@@ -156,6 +156,7 @@ Fixed headings and phrases:
 | `## Releases` | `## Nové modely a vydania` |
 | `## Research` | `## Výskum` |
 | `## Economy and work` | `## Ekonomika a práca` |
+| `## AI and cybersecurity` | `## AI a kybernetická bezpečnosť` |
 | `## Prompting techniques` | `## Techniky promptovania` |
 | `## What people are building` | `## Čo ľudia tvoria` |
 | `## Worth reading` | `## Stojí za prečítanie` |

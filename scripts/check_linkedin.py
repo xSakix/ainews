@@ -64,7 +64,7 @@ LIMITS = {"title": 70, "description": 160, "heading": 90, "bullet": 160, "hook":
 SHARE_CHARS = (300, 700)
 MAX_HASHTAGS = 3
 BODY_WORDS = (60, 400)
-FURTHER_ITEMS = (3, 8)
+FURTHER_ITEMS = (3, 9)
 # Digest sections the "Ďalej" list never links.
 NOT_FURTHER = ("## Hlavné správy", "## Biznis v skratke")
 

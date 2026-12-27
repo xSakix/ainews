@@ -32,7 +32,8 @@ Every topic is seen through one main lens. The lenses keep the day's selection b
 
 - Developer tools, agent frameworks, inference engines and infrastructure software. *(Practice)*
 - Hardware, when the story carries technical detail (specifications, benchmarks, availability), not only orders and revenue. *(Capability)*
-- Safety and security incidents, vulnerabilities and red-team results, especially with technical detail. *(Consequence)*
+- AI and cybersecurity: attacks on AI systems and agents, attackers who use AI, AI that finds and fixes vulnerabilities, and measurements of what models can do in security, especially with technical detail. It has its own research desk and its own digest section, "AI and cybersecurity". *(Consequence)*
+- Safety incidents and red-team results without a security side. *(Consequence)*
 - Policy and regulation that changes what can be built, released or used (open-weight rules, the EU AI Act, export controls, court rulings on training data). *(Consequence)*
 
 ### Tier 3 — business, kept to a minimum
@@ -52,11 +53,11 @@ A revenue or valuation number stays a claim of whoever states it, and a market m
 
 Each day has **one digest** and **two articles**. The digest is the main product: everything that passed triage and has a primary source goes into it, and it can be long. Nothing is held back for a later day. Merge duplicates and group related topics into one thread; keep each item specific.
 
-What makes an item worth the reader's time is that it lets them decide without opening the source: what happened, the one number with what it measures, and the catch (a limitation, a dispute, who makes the claim). Brevity is paid for with adjectives and secondary detail, never with the number or the catch; an item that sounds more certain than its source is hype by omission. On a busy day the most valuable items get full treatment and the rest are short (`prompts/digest-writer-prompt.md` says how), and the digest simply grows longer: it has no length limit.
+What makes an item worth the reader's time is that it lets them decide without opening the source: what happened, the one number with what it measures, and the catch (a limitation, a dispute, who makes the claim). Brevity is paid for with adjectives and secondary detail, never with the number or the catch; an item that sounds more certain than its source is hype by omission. A top story about a paper or a study is the exception to the one number: it explains the work (the question, what the researchers did, what they learned, how far it goes), so that the reader understands it without the paper, and it uses a number only when that number makes sense on its own (`prompts/digest-writer-prompt.md`, <explaining_papers>). On a busy day the most valuable items get full treatment and the rest are short (`prompts/digest-writer-prompt.md` says how), and the digest simply grows longer: it has no length limit.
 
 ### Choosing the top stories
 
-The digest opens with four to six top stories, filled by **slots**: the top stories are a cross-section of the day for the newsletter reader, not the day's highest-scoring papers. Research papers (arXiv and lab research posts) are not top stories; they stay in the "Research" section, where the publisher reads them.
+The digest opens with four to six top stories, filled by **slots**: the top stories are a cross-section of the day for the newsletter reader, not the day's highest-scoring papers. Research papers (arXiv and lab research posts) are not top stories; they stay in the "Research" section, where the publisher reads them. A study that fills an economy and work slot, or a lab's write-up that fills the worth reading slot, can still be one; it is then explained, not summarised.
 
 **1. Gate.** A candidate needs a primary source with specifics (substance at least 1, below). Tier 3 never qualifies.
 
@@ -83,7 +84,7 @@ The digest opens with four to six top stories, filled by **slots**: the top stor
 | What people are building | "What people are building" | one |
 | Worth reading | "Worth reading" | one |
 
-A slot without a qualifying candidate stays empty; its place goes to the next economy and work candidate, then to the best remaining candidate from "Releases", "In brief" (safety, policy) or "Prompting techniques", never to a research paper or a tier 3 item. Keep at least four top stories; on a thin day three are acceptable, and the production log says why.
+A slot without a qualifying candidate stays empty; its place goes to the next economy and work candidate, then to the best remaining candidate from "Releases", "AI and cybersecurity", "In brief" (safety, policy) or "Prompting techniques", never to a research paper or a tier 3 item. Keep at least four top stories; on a thin day three are acceptable, and the production log says why.
 
 **4. Lead and order.** The first top story is the highest-scoring economy and work story, unless a release or another story scores at least two points more: the lead becomes the title of the Slovak LinkedIn edition. The others follow by score.
 

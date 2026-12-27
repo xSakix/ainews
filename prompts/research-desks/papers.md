@@ -9,6 +9,8 @@ New research worth a deep dive: papers on arXiv and elsewhere, lab research post
 
 Look hardest for the cognitive side of AI: how models reason, plan, remember, learn and represent knowledge; metacognition, self-knowledge and calibration; theory of mind and cognitive biases in models; comparisons with human cognition and neuroscience; interpretability of what happens inside a model while it thinks. Also flag papers that introduce a new prompting or context technique the reader could try.
 
+Papers on AI and computer security (attacks on models and agents, AI that finds vulnerabilities, arXiv cs.CR) belong to the cybersecurity desk (`prompts/research-desks/cybersecurity.md`); leave them out here.
+
 Any institution qualifies: universities, big labs, small labs, independent researchers, in any country.
 
 ## Window
@@ -21,7 +23,7 @@ Why 7 days and not 24 hours: arXiv announces papers in batches at 20:00 US Easte
 
 Check these directly; do not rely on web search to find new papers (see "Go to the sources" in `prompts/research-prompt.md`).
 
-- arXiv listings: `https://arxiv.org/list/<category>/new` for today's batch and `https://arxiv.org/list/<category>/pastweek?show=2000` for the week, for cs.CL, cs.LG, cs.AI, cs.CV, cs.MA, cs.CR, cs.RO and stat.ML, plus q-bio.NC (neurons and cognition) and cs.NE for cognitive-side work.
+- arXiv listings: `https://arxiv.org/list/<category>/new` for today's batch and `https://arxiv.org/list/<category>/pastweek?show=2000` for the week, for cs.CL, cs.LG, cs.AI, cs.CV, cs.MA, cs.RO and stat.ML, plus q-bio.NC (neurons and cognition) and cs.NE for cognitive-side work.
 - arXiv API, sorted by submission date: `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=200` (change the category as needed).
 - Hugging Face Daily Papers: `https://huggingface.co/papers`, or `https://huggingface.co/api/daily_papers?date=YYYY-MM-DD` for each day in the window. Community upvotes are a signal of interest, not of quality.
 - alphaXiv (`https://www.alphaxiv.org/`) for papers with active discussion.

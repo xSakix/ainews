@@ -120,6 +120,7 @@ Fixed headings and phrases:
 | `## Releases` | `## Nieuwe modellen en releases` |
 | `## Research` | `## Onderzoek` |
 | `## Economy and work` | `## Economie en werk` |
+| `## AI and cybersecurity` | `## AI en cyberbeveiliging` |
 | `## Prompting techniques` | `## Prompttechnieken` |
 | `## What people are building` | `## Wat mensen bouwen` |
 | `## Worth reading` | `## Het lezen waard` |

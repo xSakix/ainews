@@ -121,6 +121,7 @@ Fixed headings and phrases:
 | `## Releases` | `## Neue Modelle und Veröffentlichungen` |
 | `## Research` | `## Forschung` |
 | `## Economy and work` | `## Arbeit und Wirtschaft` |
+| `## AI and cybersecurity` | `## KI und Cybersicherheit` |
 | `## Prompting techniques` | `## Prompting-Techniken` |
 | `## What people are building` | `## Was Leute bauen` |
 | `## Worth reading` | `## Lesenswert` |

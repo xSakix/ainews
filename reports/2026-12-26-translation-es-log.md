@@ -53,3 +53,6 @@ ok: 4 headings, 13 paragraphs, 4 list items and 4 source URLs match ecb-counts-4
 
 ## gpt-6-3-astra-and-the-economics-of-trust.es.md (backlog)
 ok: 6 headings, 26 paragraphs, 14 table rows and 27 source URLs match gpt-6-3-astra-and-the-economics-of-trust.md
+
+## four-agents-had-every-clue-and-still-needed-the-board.es.md (backlog)
+ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-had-every-clue-and-still-needed-the-board.md

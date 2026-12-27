@@ -29,3 +29,6 @@ ok: 5 headings, 13 paragraphs, 3 list items and 3 source URLs match the-empty-ta
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 156
+
+## oracle-booked-638-billion-and-burned-24-4-billion.zh.md (backlog)
+ok: 5 headings, 15 paragraphs, 6 list items and 6 source URLs match oracle-booked-638-billion-and-burned-24-4-billion.md

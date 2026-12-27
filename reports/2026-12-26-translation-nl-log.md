@@ -60,3 +60,9 @@ ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-d
 
 ## one-approval-became-two-payments-after-an-agent-crash.nl.md (backlog)
 ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 29

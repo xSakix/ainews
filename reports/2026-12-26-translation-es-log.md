@@ -59,3 +59,9 @@ ok: 4 headings, 13 paragraphs, 3 list items and 3 source URLs match four-agents-
 
 ## 286-of-429-texas-data-centers-seeking-power-had-no-customer.es.md (backlog)
 ok: 5 headings, 14 paragraphs, 5 list items and 5 source URLs match 286-of-429-texas-data-centers-seeking-power-had-no-customer.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 133

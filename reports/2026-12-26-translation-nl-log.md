@@ -48,3 +48,6 @@ ok: 5 headings, 16 paragraphs, 6 list items and 5 source URLs match paying-for-a
 
 ## ai-daily-digest-for-6-december-2026.nl.md (backlog)
 ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-december-2026.md
+
+## the-hidden-cost-of-a-coding-agent-harness.nl.md (backlog)
+ok: 6 headings, 27 paragraphs and 22 source URLs match the-hidden-cost-of-a-coding-agent-harness.md

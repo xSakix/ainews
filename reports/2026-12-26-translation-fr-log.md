@@ -56,3 +56,6 @@ ok: 5 headings, 16 paragraphs, 6 list items and 5 source URLs match paying-for-a
 
 ## ai-daily-digest-for-6-december-2026.fr.md (backlog)
 ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-december-2026.md
+
+## ai-daily-digest-for-4-december-2026.fr.md (backlog)
+ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md

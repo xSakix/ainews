@@ -1,0 +1,17 @@
+# Production log — 27 December 2026
+
+All eight desks filed. Checked source URLs recursively and compared the fourteen-day title list. Kept Claude’s feature topic in the digest. Consolidated the Pegasus, Ergo, small reasoning model and interpretability stories across desks. The condescension ranking and model behaviour dispute had earlier coverage. Retained the new report of a specific operational consequence where available. Omitted material on backdooring a coding model and developing automated exploit checks.
+
+| Candidate and slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Pegasus revenue, work | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Nine high-volume developers, work | 2 | 1 | 1 | 1 | 2 | 7 | Practice |
+| LLM-jp, release | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Chatporteur, builder | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Ergo comparison, reading | 1 | 1 | 2 | 1 | 1 | 6 | Practice |
+| Glean planning, work | 1 | 1 | 1 | 0 | 2 | 5 | Consequence |
+| OpenMOSS, release | 2 | 1 | 0 | 1 | 1 | 5 | Capability |
+| WholeChip, builder | 2 | 1 | 0 | 0 | 1 | 4 | Practice |
+
+Ergo’s DeepSWE result and Surge’s private suite measure different coding tasks. Sources below. No qualifying major-provider model release. One release slot and all five slots filled.
+Comparison: https://surgehq.ai/blog/amazon-ergo-coding-benchmarks, https://news.ycombinator.com/item?id=51063915

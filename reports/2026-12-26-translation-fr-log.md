@@ -29,3 +29,6 @@ ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 75
+
+## the-model-knew-who-to-trust-and-followed-the-confident-voice.fr.md (backlog)
+ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-knew-who-to-trust-and-followed-the-confident-voice.md

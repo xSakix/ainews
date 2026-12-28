@@ -24,3 +24,8 @@ ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval
 ## ai-daily-digest-for-3-december-2026.de.md (backlog)
 ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 108

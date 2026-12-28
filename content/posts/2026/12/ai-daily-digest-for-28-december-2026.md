@@ -42,7 +42,7 @@ Source: https://github.com/oy-ai/konyok
 
 Cai used his own tool logs to follow 18 model releases. He usually tried a model within three days. By week four, only five accounted for at least a fifth of his work. The second week was more informative than the first, when curiosity alone was enough to earn a trial. Cai identified that pattern after looking at a small sample.
 
-His logs also separate the amount a model wrote from the amount of work that made it into a project. In five weeks after he switched model families, output tokens more than doubled. Merged pull requests barely moved, from 569 to 567. His coding app changed too, and the work in the two periods may have differed.  
+His logs also separate the amount a model wrote from the amount of work that made it into a project. In five weeks after he switched model families, output tokens more than doubled. Merged pull requests barely moved, from 567 to 569. His coding app changed too, and the work in the two periods may have differed.  
 Source: https://jeremycai.com/writing/new-model-decay
 
 ## Research

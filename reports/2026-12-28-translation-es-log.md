@@ -15,3 +15,6 @@ ok: 10 headings, 146 paragraphs and 94 source URLs match ai-daily-digest-for-11-
 ## the-test-diffci-skipped.es.md (backlog)
 ok: 4 headings, 15 paragraphs, 4 list items and 4 source URLs match the-test-diffci-skipped.md
 
+## adobe-expects-its-core-creative-business-to-stop-growing.es.md (backlog)
+ok: 5 headings, 14 paragraphs, 9 list items and 9 source URLs match adobe-expects-its-core-creative-business-to-stop-growing.md
+

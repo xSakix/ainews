@@ -12,3 +12,6 @@ ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-cou
 ## ai-daily-digest-for-3-december-2026.nl.md (backlog)
 ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md
 
+## the-locks-that-held-and-the-machine-that-tested-them.nl.md (backlog)
+ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-the-machine-that-tested-them.md
+

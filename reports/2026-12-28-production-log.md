@@ -14,3 +14,7 @@ Nine desk briefings available. Source URLs compared across the archive.
 | Reserve · Amazon capital spending | 0 | 1 | 1 | 0 | 1 | 3 | Consequence |
 
 No major provider released a flagship model in the desk window. One release slot. All slots filled.
+
+## English digest
+
+Opened the Federal Reserve paper and its full PDF, the Uni-Merge model card, the konyok repository, the Vesence interview and Jeremy Cai’s usage analysis. The hardware measurements, model evaluations and office account are first-party. Hiring exposure is observational.

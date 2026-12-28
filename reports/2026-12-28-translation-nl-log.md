@@ -9,3 +9,6 @@ ok: 3 headings, 13 paragraphs, 3 list items and 3 source URLs match which-model-
 ## where-ai-could-sharpen-decisions-firms-hired-more-analysts.nl.md (missing)
 ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-could-sharpen-decisions-firms-hired-more-analysts.md
 
+## ai-daily-digest-for-3-december-2026.nl.md (backlog)
+ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md
+

@@ -9,3 +9,6 @@ ok: 3 headings, 13 paragraphs, 3 list items and 3 source URLs match which-model-
 ## where-ai-could-sharpen-decisions-firms-hired-more-analysts.fr.md (missing)
 ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-could-sharpen-decisions-firms-hired-more-analysts.md
 
+## one-approval-became-two-payments-after-an-agent-crash.fr.md (backlog)
+ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md
+

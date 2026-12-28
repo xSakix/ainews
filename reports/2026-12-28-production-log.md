@@ -1,0 +1,16 @@
+# Production log — 28 December 2026
+
+Nine desk briefings available. Source URLs compared across the archive.
+
+| Slot and candidate | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Economy · Hiring mix | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Release · Uni-Merge | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Economy · Voice agents at work | 1 | 1 | 1 | 1 | 2 | 6 | Practice |
+| Builder · konyok | 1 | 1 | 1 | 2 | 1 | 6 | Capability |
+| Reading · Jeremy Cai’s usage logs | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Reserve · Perplexity session latency | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Reserve · Megaspeed charges | 1 | 1 | 0 | 1 | 1 | 4 | Consequence |
+| Reserve · Amazon capital spending | 0 | 1 | 1 | 0 | 1 | 3 | Consequence |
+
+No major provider released a flagship model in the desk window. One release slot. All slots filled.

@@ -12,3 +12,6 @@ ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-cou
 ## one-approval-became-two-payments-after-an-agent-crash.fr.md (backlog)
 ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md
 
+## ai-daily-digest-for-3-december-2026.fr.md (backlog)
+ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md
+

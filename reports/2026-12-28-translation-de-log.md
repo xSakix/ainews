@@ -18,3 +18,6 @@ ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-de
 ## ai-daily-digest-for-4-december-2026.de.md (backlog)
 ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md
 
+## one-approval-became-two-payments-after-an-agent-crash.de.md (backlog)
+ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md
+

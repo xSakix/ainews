@@ -22,3 +22,4 @@ Cai’s source gives 567 merged requests before the switch and 569 after. Correc
 
 ## Translation notes
 ok: 10 headings, 176 paragraphs and 110 source URLs match ai-daily-digest-for-28-december-2026.md
+ok: 3 headings, 13 paragraphs, 3 list items and 3 source URLs match which-model-gets-the-second-week.md

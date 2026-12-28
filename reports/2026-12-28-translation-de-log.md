@@ -12,3 +12,6 @@ ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-cou
 ## paying-for-ai-helped-young-small-firms-not-old-ones.de.md (backlog)
 ok: 5 headings, 16 paragraphs, 6 list items and 5 source URLs match paying-for-ai-helped-young-small-firms-not-old-ones.md
 
+## ai-daily-digest-for-6-december-2026.de.md (backlog)
+ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-december-2026.md
+

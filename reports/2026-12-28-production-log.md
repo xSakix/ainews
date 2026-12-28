@@ -27,3 +27,8 @@ ok: 3 headings, 13 paragraphs, 3 list items and 3 source URLs match which-model-
 ## LinkedIn edition
 
 content/linkedin/2026-12-28.sk.md: Kde AI mohla zlepšiť rozhodovanie, rástol podiel analytikov pri nábore. Five top stories and 80 further items.
+
+## Daily cover
+
+Original pixel-art illustration of an analyst comparing prototypes. Inspected the final crop. Registered in hugo.toml.
+OK static/images/digests/2026-12-28.jpg (420984 bytes)

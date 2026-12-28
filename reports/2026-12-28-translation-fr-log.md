@@ -24,3 +24,8 @@ ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checke
 ## postings-for-ai-exposed-jobs-rarely-mention-training.fr.md (backlog)
 ok: 5 headings, 15 paragraphs, 4 list items and 4 source URLs match postings-for-ai-exposed-jobs-rarely-mention-training.md
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 60

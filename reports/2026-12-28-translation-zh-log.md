@@ -25,3 +25,8 @@ ok: 4 headings, 12 paragraphs, 4 list items and 4 source URLs match why-a-coding
 ok: 4 headings, 13 paragraphs, 9 list items and 9 source URLs match a-satellite-measured-the-gas-plant-behind-colossus-2.md
 Source mentions "SpaceX did not respond to The Register's request for comment" while the rest of the article refers to xAI and MZX Tech; translated faithfully as SpaceX.
 
+## Run summary
+- Translated: 8 (missing: 3, stale: 0, backlog: 5)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 142

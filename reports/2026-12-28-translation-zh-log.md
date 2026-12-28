@@ -12,3 +12,6 @@ ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-cou
 ## ai-daily-digest-for-12-december-2026.zh.md (backlog)
 ok: 11 headings, 136 paragraphs and 98 source URLs match ai-daily-digest-for-12-december-2026.md
 
+## adobe-expects-its-core-creative-business-to-stop-growing.zh.md (backlog)
+ok: 5 headings, 14 paragraphs, 9 list items and 9 source URLs match adobe-expects-its-core-creative-business-to-stop-growing.md
+

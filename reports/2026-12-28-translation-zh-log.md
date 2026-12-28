@@ -18,3 +18,6 @@ ok: 5 headings, 14 paragraphs, 9 list items and 9 source URLs match adobe-expect
 ## ai-daily-digest-for-10-december-2026.zh.md (backlog)
 ok: 9 headings, 194 paragraphs and 78 source URLs match ai-daily-digest-for-10-december-2026.md
 
+## why-a-coding-agent-loses-the-verdict-of-a-code-review.zh.md (backlog)
+ok: 4 headings, 12 paragraphs, 4 list items and 4 source URLs match why-a-coding-agent-loses-the-verdict-of-a-code-review.md
+

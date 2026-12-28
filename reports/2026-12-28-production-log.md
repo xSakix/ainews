@@ -19,3 +19,6 @@ No major provider released a flagship model in the desk window. One release slot
 
 Opened the Federal Reserve paper and its full PDF, the Uni-Merge model card, the konyok repository, the Vesence interview and Jeremy Cai’s usage analysis. The hardware measurements, model evaluations and office account are first-party. Hiring exposure is observational.
 Cai’s source gives 567 merged requests before the switch and 569 after. Corrected the order in the digest.
+
+## Translation notes
+ok: 10 headings, 176 paragraphs and 110 source URLs match ai-daily-digest-for-28-december-2026.md

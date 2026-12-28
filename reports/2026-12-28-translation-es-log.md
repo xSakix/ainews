@@ -6,3 +6,6 @@ ok: 10 headings, 176 paragraphs and 110 source URLs match ai-daily-digest-for-28
 ## which-model-gets-the-second-week.es.md (missing)
 ok: 3 headings, 13 paragraphs, 3 list items and 3 source URLs match which-model-gets-the-second-week.md
 
+## where-ai-could-sharpen-decisions-firms-hired-more-analysts.es.md (missing)
+ok: 5 headings, 19 paragraphs, 7 list items and 7 source URLs match where-ai-could-sharpen-decisions-firms-hired-more-analysts.md
+

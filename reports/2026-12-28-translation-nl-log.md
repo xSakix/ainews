@@ -21,3 +21,6 @@ ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checke
 ## postings-for-ai-exposed-jobs-rarely-mention-training.nl.md (backlog)
 ok: 5 headings, 15 paragraphs, 4 list items and 4 source URLs match postings-for-ai-exposed-jobs-rarely-mention-training.md
 
+## ai-daily-digest-for-2-december-2026.nl.md (backlog)
+ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-december-2026.md
+

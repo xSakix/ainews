@@ -21,3 +21,6 @@ ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-t
 ## a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.fr.md (backlog)
 ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.md
 
+## postings-for-ai-exposed-jobs-rarely-mention-training.fr.md (backlog)
+ok: 5 headings, 15 paragraphs, 4 list items and 4 source URLs match postings-for-ai-exposed-jobs-rarely-mention-training.md
+

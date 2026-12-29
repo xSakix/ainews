@@ -24,3 +24,6 @@ ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-
 
 ## ai-daily-digest-for-1-december-2026.nl.md (backlog)
 ok: 12 headings, 180 paragraphs and 119 source URLs match ai-daily-digest-for-1-december-2026.md
+
+## a-language-model-puts-most-of-its-memory-in-tables.nl.md (backlog)
+ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match a-language-model-puts-most-of-its-memory-in-tables.md

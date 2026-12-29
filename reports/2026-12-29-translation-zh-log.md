@@ -26,3 +26,6 @@ ok: 6 headings, 17 paragraphs, 4 list items and 4 source URLs match tokens-grew-
 
 ## ai-daily-digest-for-8-december-2026.zh.md (backlog)
 ok: 11 headings, 159 paragraphs and 83 source URLs match ai-daily-digest-for-8-december-2026.md
+
+## the-model-remembered-russia-for-the-wrong-person.zh.md (backlog)
+ok: 6 headings, 23 paragraphs, 4 list items and 4 source URLs match the-model-remembered-russia-for-the-wrong-person.md

@@ -17,3 +17,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 
 ## ai-daily-digest-for-9-december-2026.zh.md (backlog)
 ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md
+
+## the-model-knew-who-to-trust-and-followed-the-confident-voice.zh.md (backlog)
+ok: 6 headings, 20 paragraphs, 4 list items and 4 source URLs match the-model-knew-who-to-trust-and-followed-the-confident-voice.md

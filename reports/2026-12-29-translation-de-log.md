@@ -33,3 +33,6 @@ Possible source arithmetic error preserved faithfully per fidelity rule: the Eng
 
 ## drivers-sue-gas-chains-over-shared-ai-pricing-software.de.md (backlog)
 ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-gas-chains-over-shared-ai-pricing-software.md
+
+## ai-daily-digest-for-1-december-2026.de.md (backlog)
+ok: 12 headings, 180 paragraphs and 119 source URLs match ai-daily-digest-for-1-december-2026.md

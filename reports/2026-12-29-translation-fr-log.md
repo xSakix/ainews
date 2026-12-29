@@ -9,3 +9,8 @@ ok: 3 headings, 11 paragraphs, 3 list items and 3 source URLs match what-161-tok
 ## anthropic-ran-a-hidden-device-check-in-claude-desktop.fr.md (missing)
 ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-ran-a-hidden-device-check-in-claude-desktop.md
 
+## Run summary
+- Translated: 3 (missing: 3, stale: 0, backlog: 0)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 60

@@ -46,3 +46,9 @@ ok: 5 headings, 21 paragraphs, 3 list items and 3 source URLs match the-model-kn
 
 ## sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.nl.md (backlog)
 ok: 6 headings, 15 paragraphs, 6 list items and 6 source URLs match sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 14

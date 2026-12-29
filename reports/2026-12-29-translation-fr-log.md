@@ -36,3 +36,6 @@ ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match anthropic-de
 
 ## ai-daily-digest-for-30-november-2026.fr.md (backlog)
 ok: 12 headings, 121 paragraphs and 91 source URLs match ai-daily-digest-for-30-november-2026.md
+
+## ai-daily-digest-for-29-november-2026.fr.md (backlog)
+ok: 10 headings, 115 paragraphs and 84 source URLs match ai-daily-digest-for-29-november-2026.md

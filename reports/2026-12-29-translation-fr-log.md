@@ -42,3 +42,6 @@ ok: 10 headings, 115 paragraphs and 84 source URLs match ai-daily-digest-for-29-
 
 ## ai-daily-digest-for-28-november-2026.fr.md (backlog)
 ok: 11 headings, 137 paragraphs, 1 list items and 109 source URLs match ai-daily-digest-for-28-november-2026.md
+
+## the-model-knew-minecraft-but-chose-the-real-world.fr.md (backlog)
+ok: 5 headings, 21 paragraphs, 3 list items and 3 source URLs match the-model-knew-minecraft-but-chose-the-real-world.md

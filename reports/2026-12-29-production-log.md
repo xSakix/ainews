@@ -24,3 +24,7 @@ Opened both Chinese statistics releases, the Globes interview, the DT-OCR model 
 ## Translation notes
 ok: 11 headings, 157 paragraphs and 113 source URLs match ai-daily-digest-for-29-december-2026.md
 ok: 3 headings, 11 paragraphs, 3 list items and 3 source URLs match what-161-tokens-per-second-means-on-a-12-gb-card.md
+
+## LinkedIn edition
+
+content/linkedin/2026-12-29.sk.md: Elektronika priniesla väčšinu rastu priemyselných ziskov v Číne. Five top stories and 56 further items. Nine section links.

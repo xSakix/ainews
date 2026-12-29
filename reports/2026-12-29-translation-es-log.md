@@ -18,3 +18,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 ## a-satellite-measured-the-gas-plant-behind-colossus-2.es.md (backlog)
 ok: 4 headings, 13 paragraphs, 9 list items and 9 source URLs match a-satellite-measured-the-gas-plant-behind-colossus-2.md
 Source text states "SpaceX did not respond to The Register's request for comment." in an article about xAI/MZX Tech; translated faithfully as SpaceX.
+
+## ai-daily-digest-for-9-december-2026.es.md (backlog)
+ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md

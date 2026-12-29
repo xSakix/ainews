@@ -17,3 +17,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 
 ## the-locks-that-held-and-the-machine-that-tested-them.de.md (backlog)
 ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-the-machine-that-tested-them.md
+
+## a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.de.md (backlog)
+ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.md

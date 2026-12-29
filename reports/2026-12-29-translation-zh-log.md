@@ -14,3 +14,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 142
+
+## ai-daily-digest-for-9-december-2026.zh.md (backlog)
+ok: 12 headings, 192 paragraphs and 102 source URLs match ai-daily-digest-for-9-december-2026.md

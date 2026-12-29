@@ -16,3 +16,7 @@ Nine desks delivered. Checked the archive with seen.py and the fortnight of arti
 China’s statistics bureau attributes growth to electronics while the sector table shows falling profits in carmaking and building materials: https://www.stats.gov.cn/sj/sjjd/202612/t20261227_1966159.html and https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html.
 
 No major provider released a flagship model in the window. One release slot; all slots filled. NBER blocked direct access to the working papers during top-story verification. The scientific-work story stays in the economy section with the desk’s attribution.
+
+## English digest
+
+Opened both Chinese statistics releases, the Globes interview, the DT-OCR model card, the strata-relic repository and O’Bryant’s workflow account. Kept estimates separate from reported outcomes. Model and hardware benchmarks are first-party.

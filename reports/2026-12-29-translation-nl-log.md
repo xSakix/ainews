@@ -27,3 +27,6 @@ ok: 12 headings, 180 paragraphs and 119 source URLs match ai-daily-digest-for-1-
 
 ## a-language-model-puts-most-of-its-memory-in-tables.nl.md (backlog)
 ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match a-language-model-puts-most-of-its-memory-in-tables.md
+
+## anthropic-delays-its-next-model-and-asks-for-a-speed-limit.nl.md (backlog)
+ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match anthropic-delays-its-next-model-and-asks-for-a-speed-limit.md

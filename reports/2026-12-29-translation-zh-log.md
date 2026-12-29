@@ -38,3 +38,6 @@ ok: 10 headings, 133 paragraphs and 96 source URLs match ai-daily-digest-for-7-d
 
 ## the-same-causal-problem-became-a-story.zh.md (backlog)
 ok: 5 headings, 22 paragraphs, 5 list items and 5 source URLs match the-same-causal-problem-became-a-story.md
+
+## paying-for-ai-helped-young-small-firms-not-old-ones.zh.md (backlog)
+ok: 5 headings, 16 paragraphs, 6 list items and 5 source URLs match paying-for-ai-helped-young-small-firms-not-old-ones.md

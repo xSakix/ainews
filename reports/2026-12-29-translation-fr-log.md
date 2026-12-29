@@ -21,3 +21,6 @@ ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-d
 ## ai2-trained-a-research-agent-without-the-live-web.fr.md (backlog)
 ok: 6 headings, 22 paragraphs, 4 list items and 4 source URLs match ai2-trained-a-research-agent-without-the-live-web.md
 Source arithmetic discrepancy preserved faithfully: the English article states an average score of 49.3 for DR Tulu 2 and then states 'Ai2 reports 49.3 for the 397-billion-parameter Qwen3.5-397B-A17B in the same table, a difference of 0.9 points' (49.3 vs 49.3 is 0.0, not 0.9).
+
+## drivers-sue-gas-chains-over-shared-ai-pricing-software.fr.md (backlog)
+ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-gas-chains-over-shared-ai-pricing-software.md

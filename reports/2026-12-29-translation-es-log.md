@@ -6,3 +6,6 @@ ok: 11 headings, 157 paragraphs and 113 source URLs match ai-daily-digest-for-29
 ## what-161-tokens-per-second-means-on-a-12-gb-card.es.md (missing)
 ok: 3 headings, 11 paragraphs, 3 list items and 3 source URLs match what-161-tokens-per-second-means-on-a-12-gb-card.md
 
+## anthropic-ran-a-hidden-device-check-in-claude-desktop.es.md (missing)
+ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-ran-a-hidden-device-check-in-claude-desktop.md
+

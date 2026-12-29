@@ -45,3 +45,9 @@ ok: 11 headings, 137 paragraphs, 1 list items and 109 source URLs match ai-daily
 
 ## the-model-knew-minecraft-but-chose-the-real-world.fr.md (backlog)
 ok: 5 headings, 21 paragraphs, 3 list items and 3 source URLs match the-model-knew-minecraft-but-chose-the-real-world.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 50

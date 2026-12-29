@@ -14,3 +14,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 108
+
+## the-locks-that-held-and-the-machine-that-tested-them.de.md (backlog)
+ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-the-machine-that-tested-them.md

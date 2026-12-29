@@ -28,3 +28,8 @@ ok: 3 headings, 11 paragraphs, 3 list items and 3 source URLs match what-161-tok
 ## LinkedIn edition
 
 content/linkedin/2026-12-29.sk.md: Elektronika priniesla väčšinu rastu priemyselných ziskov v Číne. Five top stories and 56 further items. Nine section links.
+
+## Daily cover
+
+Original pixel-art illustration of an optical-fibre workshop and a quiet car assembly bay. Inspected the landscape crop and registered it for the digest.
+OK static/images/digests/2026-12-29.jpg (484851 bytes)

@@ -39,3 +39,6 @@ ok: 12 headings, 121 paragraphs and 91 source URLs match ai-daily-digest-for-30-
 
 ## ai-daily-digest-for-29-november-2026.fr.md (backlog)
 ok: 10 headings, 115 paragraphs and 84 source URLs match ai-daily-digest-for-29-november-2026.md
+
+## ai-daily-digest-for-28-november-2026.fr.md (backlog)
+ok: 11 headings, 137 paragraphs, 1 list items and 109 source URLs match ai-daily-digest-for-28-november-2026.md

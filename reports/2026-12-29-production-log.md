@@ -20,3 +20,6 @@ No major provider released a flagship model in the window. One release slot; all
 ## English digest
 
 Opened both Chinese statistics releases, the Globes interview, the DT-OCR model card, the strata-relic repository and O’Bryant’s workflow account. Kept estimates separate from reported outcomes. Model and hardware benchmarks are first-party.
+
+## Translation notes
+ok: 11 headings, 157 paragraphs and 113 source URLs match ai-daily-digest-for-29-december-2026.md

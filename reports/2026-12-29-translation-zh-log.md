@@ -32,3 +32,6 @@ ok: 6 headings, 23 paragraphs, 4 list items and 4 source URLs match the-model-re
 
 ## at-intuit-the-agents-were-easy-and-the-org-chart-was-hard.zh.md (backlog)
 ok: 5 headings, 15 paragraphs, 3 list items and 3 source URLs match at-intuit-the-agents-were-easy-and-the-org-chart-was-hard.md
+
+## ai-daily-digest-for-7-december-2026.zh.md (backlog)
+ok: 10 headings, 133 paragraphs and 96 source URLs match ai-daily-digest-for-7-december-2026.md

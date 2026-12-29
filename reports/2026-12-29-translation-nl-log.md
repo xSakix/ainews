@@ -18,3 +18,6 @@ ok: 5 headings, 18 paragraphs, 13 list items and 13 source URLs match anthropic-
 ## ai2-trained-a-research-agent-without-the-live-web.nl.md (backlog)
 ok: 6 headings, 22 paragraphs, 4 list items and 4 source URLs match ai2-trained-a-research-agent-without-the-live-web.md
 Source discrepancy translated faithfully: paragraph 17 states DR Tulu 2 averages 49.3 across ten benchmarks, while paragraph 18 states Ai2 reports 49.3 for Qwen3.5-397B-A17B in the same table, "a difference of 0.9 points".
+
+## drivers-sue-gas-chains-over-shared-ai-pricing-software.nl.md (backlog)
+ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-gas-chains-over-shared-ai-pricing-software.md

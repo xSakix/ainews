@@ -45,3 +45,9 @@ ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match anthropic-de
 
 ## ai-daily-digest-for-30-november-2026.de.md (backlog)
 ok: 12 headings, 121 paragraphs and 91 source URLs match ai-daily-digest-for-30-november-2026.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 98

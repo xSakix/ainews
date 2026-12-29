@@ -43,3 +43,6 @@ ok: 11 headings, 137 paragraphs, 1 list items and 109 source URLs match ai-daily
 
 ## the-model-knew-minecraft-but-chose-the-real-world.nl.md (backlog)
 ok: 5 headings, 21 paragraphs, 3 list items and 3 source URLs match the-model-knew-minecraft-but-chose-the-real-world.md
+
+## sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.nl.md (backlog)
+ok: 6 headings, 15 paragraphs, 6 list items and 6 source URLs match sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.md

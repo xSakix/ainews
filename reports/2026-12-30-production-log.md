@@ -1,0 +1,18 @@
+# Production log — 30 December 2026
+
+All nine desk files arrived. YouTube stopped on HTTP 429 at its third channel. Only two feeds covered the newest uploads. No video qualified. Compared source URLs across all months and checked the past fortnight’s titles. Omitted the previously published Claude Desktop test. Operational offensive-security material was excluded.
+
+| Slot and story | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Economy · Worker interviews | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| Economy · Reed graduate listings | 1 | 2 | 1 | 1 | 2 | 7 | Consequence |
+| Release · MiniCPM-o | 2 | 1 | 1 | 1 | 1 | 6 | Capability |
+| Builder · Marlin | 2 | 1 | 2 | 1 | 1 | 7 | Capability |
+| Reading · Session scheduling | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Reserve · Contact centre copilots | 1 | 1 | 1 | 1 | 2 | 6 | Consequence |
+| Reserve · LLaDA speech | 1 | 1 | 1 | 1 | 1 | 5 | Capability |
+| Reserve · AMD training operator | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+
+Marlin: the community headline implies an advantage over Gemma 12B, while the repository reports a lower six-test average. https://news.ycombinator.com/item?id=51105330 and https://github.com/simeronAI/marlin
+
+No named major provider released a flagship model. One release slot, all slots filled.

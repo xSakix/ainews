@@ -20,3 +20,6 @@ No named major provider released a flagship model. One release slot, all slots f
 ## English digest
 
 Read the worker-interview preprint in full-text HTML, the Guardian interview, OpenBMB’s model card, the Marlin repository and vLLM’s scheduling report. Worker accounts are self-reported, Reed covers one site, and performance comparisons are developer measurements.
+
+## Translation notes
+ok: 10 headings, 108 paragraphs and 109 source URLs match ai-daily-digest-for-30-december-2026.md

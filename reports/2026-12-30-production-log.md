@@ -28,3 +28,7 @@ ok: 3 headings, 10 paragraphs, 3 list items and 3 source URLs match why-a-coding
 ## LinkedIn edition
 
 Pri koľkých kľúčových úlohách využívajú pracovníci v USA AI? Nine section teasers. Strict validation: 1 checked, 0 with problems.
+
+## Daily cover
+
+static/images/digests/2026-12-30.jpg — visually reviewed. OK static/images/digests/2026-12-30.jpg (435135 bytes).

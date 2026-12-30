@@ -16,3 +16,7 @@ All nine desk files arrived. YouTube stopped on HTTP 429 at its third channel. O
 Marlin: the community headline implies an advantage over Gemma 12B, while the repository reports a lower six-test average. https://news.ycombinator.com/item?id=51105330 and https://github.com/simeronAI/marlin
 
 No named major provider released a flagship model. One release slot, all slots filled.
+
+## English digest
+
+Read the worker-interview preprint in full-text HTML, the Guardian interview, OpenBMB’s model card, the Marlin repository and vLLM’s scheduling report. Worker accounts are self-reported, Reed covers one site, and performance comparisons are developer measurements.

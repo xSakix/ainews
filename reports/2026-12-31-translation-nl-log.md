@@ -29,3 +29,7 @@ ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-pa
 
 ## poisoned-pretraining-data-can-become-agent-code-execution.nl.md (backlog)
 ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pretraining-data-can-become-agent-code-execution.md
+
+## ai-displaced-workers-take-longer-to-find-new-jobs.nl.md (backlog)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-displaced-workers-take-longer-to-find-new-jobs.md
+English source refers to Pierfrancesco Mei with "her colleague" ("Mei and her colleague Jessica Rindels"); translated faithfully as "haar collega".

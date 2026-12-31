@@ -38,3 +38,7 @@ ok: 5 headings, 15 paragraphs, 4 list items and 4 source URLs match postings-for
 
 ## ai-daily-digest-for-2-december-2026.es.md (backlog)
 ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-december-2026.md
+
+## ai2-trained-a-research-agent-without-the-live-web.es.md (backlog)
+ok: 6 headings, 22 paragraphs, 4 list items and 4 source URLs match ai2-trained-a-research-agent-without-the-live-web.md
+Source discrepancy preserved faithfully: the English article reports an average score of 49.3 for DR Tulu 2 and then states Ai2 reports 49.3 for Qwen3.5-397B-A17B in the same table, describing it as 'a difference of 0.9 points'.

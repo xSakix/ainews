@@ -41,3 +41,6 @@ ok: 5 headings, 16 paragraphs, 4 list items and 4 source URLs match frontier-mod
 
 ## freshworks-hits-1-billion-arr-with-a-third-fewer-staff.fr.md (backlog)
 ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match freshworks-hits-1-billion-arr-with-a-third-fewer-staff.md
+
+## ai-daily-digest-for-3-november-2026.fr.md (backlog)
+ok: 13 headings, 157 paragraphs and 77 source URLs match ai-daily-digest-for-3-november-2026.md

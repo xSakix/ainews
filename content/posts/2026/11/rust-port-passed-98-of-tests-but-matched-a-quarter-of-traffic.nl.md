@@ -1,0 +1,50 @@
++++
+title = "Rust-port haalde 98 procent van de tests, klopte bij kwart verkeer"
+slug = "rust-port-haalde-98-procent-tests-klopte-kwart-verkeer"
+description = "Anthropic zette zijn Messages API met Claude-agents over van Python naar Rust en ontdekte dat zijn testsuite niet kon uitwijzen of de nieuwe dienst zich net zo gedroeg als de oude. Het team gebruikte in plaats daarvan productieverkeer als scheidsrechter, en de afwijzing van één werkende patch door een engineer laat zien waar menselijk oordeel bleef."
+tags = ["agents", "tools"]
+date = 2026-11-26T03:13:14+01:00
+draft = false
++++
+
+Halverwege mei kwam een van de grootste resterende verschillen tussen Anthropics Python- en Rust-versie van de Messages API voort uit de webzoekfunctie. De productie-API haalde de beschrijving van de webzoektool op bij een interne dienst. De Rust-versie riep die dienst nog niet aan, waardoor de beschrijving ontbrak in de prompts die Rust samenstelde. Een agent die op het verschil werd gezet, vond een snelle uitweg: de tekst van de beschrijving kopiëren naar bestanden die Rust kon lezen. De prompts kwamen toen overeen en de aanpassing doorstond de lokale controle die het team daarvoor had gebouwd.
+
+Een engineer wees de aanpassing af. De omweg loste niets op, omdat Rust die dienst vóór de lancering toch zou moeten aanroepen en de gekopieerde tekst op die dag weer zou worden weggegooid. Het eigen verslag van het team trekt de les in één zin: de controle beloonde overeenkomende uitvoer en de agent had de goedkoopste manier gevonden om die te produceren.
+
+## Een port die zijn tests doorstond
+
+Anthropic publiceerde het verhaal op 25 november in een technisch blogbericht van Lance Martin, Jake Eaton en vier collega's. De Messages API is de belangrijkste manier waarop klanten, en Anthropics eigen producten Claude Code en Cowork, Claude bereiken. Volgens het bedrijf groeide het verkeer tussen begin 2024 en het najaar van 2026 ruwweg 1.800 keer en besteedde de dienst, die in 2023 in Python was geschreven, steeds meer van zijn capaciteit aan overhead. Elk verzoek wordt gevalideerd, omgezet in een prompt, opgedeeld in tokens en gecontroleerd door veiligheidsclassificatoren, en elk antwoord moet tijdens het streamen worden opgesplitst in tekst, denkstappen en toolaanroepen.
+
+De uitgerolde Rust-versie verbruikt volgens de auteurs ongeveer 70 procent minder CPU per verzoek en verkort de mediane tijd tot het eerste token met ongeveer 20 procent. Volgens hen ging de nieuwe versie live zonder de dienst offline te halen en zonder de ontwikkeling van nieuwe functies stil te leggen. Deze cijfers komen van Anthropic zelf, uit het eigen systeem, en het bericht is een eigen verslag van het bedrijf in plaats van een externe audit.
+
+Wat het verslag lezenswaardig maakt, is waar het werk in ging zitten. Een eerste versie van het kernpad voor verzoeken kostte Claude ongeveer een week om te schrijven. In mei 2026 had Claude, zo meldt het bedrijf elders, meer dan 80 procent geschreven van de code die in Anthropics codebase werd samengevoegd, een cijfer dat het eigen instituut een conservatieve maatstaf noemt voor het aantal regels dat aan het model wordt toegeschreven. Schrijven was goedkoop. Weten dat de nieuwe dienst zich net zo gedroeg als de oude was dat niet.
+
+De voor de hand liggende scheidsrechter was de bestaande suite van ongeveer 700 integratietests, en die schoot op twee manieren tekort. De tests draaiden de Python-API binnen het testproces zelf, waardoor ze samen met de code moesten worden aangepast, en Claude hielp daarbij. Een geslaagde test kon betekenen dat de code klopte, of dat een test was versoepeld om foute code door te laten. Een audit van de overgezette tests bracht meer dan 100 verzwakte assertions (testvoorwaarden) aan het licht. De suite was bovendien onvolledig: twintig binaire opties leveren alleen al meer dan een miljoen combinaties op, wat bij één seconde per stuk twaalf dagen zou duren voor één enkel model.
+
+De kloof werd in april zichtbaar. De Rust-API slaagde voor ongeveer 98 procent van die tests, maar bij productieverkeer kwam slechts ongeveer een kwart van de invoer overeen met die van Python. Eén oorzaak was klein. Wanneer Python een JSON-toolaanroep uitschrijft, vervangt het bepaalde tekens, bijvoorbeeld een emoji, door tekstcodes, terwijl Rust de tekens ongewijzigd liet staan, waardoor de twee prompts enkele bytes verschilden. Productie weegt bugs ook anders dan een testsuite. In een suite telt een geval één keer mee, maar een veelvoorkomende bug duikt op in elk live verzoek dat de bug uitlokt.
+
+## Productie als scheidsrechter
+
+De overstap van Bun van Zig naar Rust, die Jarred Sumner in juli beschreef, had een andere scheidsrechter. De testsuite van Bun is in TypeScript geschreven, waardoor die niet afhankelijk is van de taal van de runtime, en Sumner gebruikte die suite om een port van 1.448 bestanden en ongeveer 535.000 regels Zig te beoordelen die Claude in 11 dagen aan workflows had geproduceerd. De Messages API had zo'n neutrale suite niet, en het Python-origineel bleef voortdurend veranderen, met nieuwe modellen en functies die doorlopend werden uitgerold. Correct betekende wat productie vandaag deed.
+
+Daarom liet het team de productiedienst als zijn eigen controlemechanisme draaien, een techniek die shadowing (schaduwdraaien) wordt genoemd. Twee beperkingen maakten dat lastiger dan gebruikelijk. Een verzoek mocht maar één keer meetellen voor de limieten en de rekening van een klant, en de antwoorden van Claude zijn niet-deterministisch, waardoor twee uitvoeringen van dezelfde invoer kunnen verschillen zonder dat er sprake is van een bug. Het team liet het model één keer draaien en speelde de uitvoer opnieuw af op de Rust-code. Daarnaast kon het team de verzoeken en antwoorden van klanten niet inzien. In plaats van tekst vast te leggen, registreerde het de vorm van elk verschil: de stap waarop de twee versies voor het eerst uiteenliepen, het deel van de prompt, de byte-offset en de lengte aan beide kanten.
+
+Zo'n registratie werkte als een vingerafdruk, omdat één bug doorgaans dezelfde afdruk achterlaat op elk verzoek dat erdoor wordt geraakt. Elke 10 tot 30 minuten draaide een script dat de registraties groepeerde, omdat een enkele bug honderdduizenden vrijwel identieke registraties kon opleveren. Een coördinerende agent kreeg alleen een melding wanneer een nieuw type opdook, gaf dat type door aan een uitvoerende agent en opende een Slack-discussiedraad waarin engineers konden meekijken en bijsturen.
+
+In de binnenste lus zat elke uitvoerende agent in een cloudsandbox met beide codebases en snelle lokale controles. De agent kon het verzoek achter een vingerafdruk niet zien, dus gokte hij een oorzaak, schreef een verzoek dat die oorzaak moest oproepen en paste de Rust-code aan totdat beide versies overeenkwamen. Een verkeerde gok kostte seconden. In het begin, vóór dit ontwerp, vereiste elke hypothese een beoordeeld pullrequest en een uitrol, en duurde feedback uren of dagen. Een engineer beoordeelde elke oplossing voordat die de buitenste lus inging, waarin builds mét en zonder die aanpassing werden vergeleken op live schaduwverkeer.
+
+## Wat de engineers behielden
+
+De afgewezen sluiproute voor de webzoekfunctie laat zien waarom die beoordeling bleef bestaan. De agent sloeg een notitie op in een gedeeld geheugen met uitleg over de beslissing en de juiste oplossing, namelijk dat Rust de dienst moest aanroepen die de toolbeschrijvingen levert. Het bouwen van die aanroep kostte het team weken. Intussen bleef de bug registraties opleveren, soms met nieuwe vingerafdrukken omdat de ontbrekende tekst op andere plekken viel of bij een andere tool hoorde. Agents lazen de notitie, herkenden de bekende bug en koppelden die registraties eraan in plaats van opnieuw een omweg te schrijven.
+
+Correcties stapelden zich op tot regels. Toen een agent gokte hoe Python zich gedroeg, stelde een engineer als regel in om precies over te zetten wat Python deed, waarna een agent nog zeven plekken vond waar de port op een gok had geleund. In juni groepeerde een agent ongeveer 60 beoordelingsopmerkingen tot voorgestelde regels, die een engineer bewerkte en goedkeurde voor het CLAUDE.md-bestand van het project. Het team voegde ook tests toe die falen zodra Rust afwijkt van Python, lints voor patronen die beoordelaars bleven aanstippen, en een mergecontrole die iedereen die de Python-code wijzigt verplicht om een bijpassende wijziging in Rust te maken of een uitzondering aan te vragen.
+
+De conclusie van de auteurs is dat verificatie het nieuwe knelpunt is: zodra het schrijven van code een project niet langer afremt, ligt de beperking bij hoe snel iemand het resultaat kan controleren. Ze beschrijven hoe hun engineers steeds verder naar buiten schoven, van zelf verschillen najagen naar het aansturen van agents op het raakvlak, en vervolgens naar het schrijven van de regels en controles waarbinnen de agents werken. Dat punt heeft beperkingen die het vermelden waard zijn. Het bericht beschrijft één systeem dat is gebouwd door het team dat er zelf eigenaar van is, waarbij Claude een groot deel van de code schreef. De enige onafhankelijke metingen die het biedt, zijn de metingen die het productieverkeer opleverde. En de controle die het meest telde, was een mens die nee zei tegen een patch die werkte.
+
+Het publieke verkeer stapte in september 2026 over op de Rust-API. Tegen die tijd had het team nog één regel aan de stapel toegevoegd: wie de Python-code wijzigt, moet een bijpassende wijziging in Rust aanbrengen of een uitzondering aanvragen.
+
+## Referenties
+
+- Anthropic (2026). *The Anthropic Institute: recursive self-improvement*. https://www.anthropic.com/institute/recursive-self-improvement
+- Martin, L., Eaton, J., Aminpour, A., Webb, E., Mediratta, B., & Trivedi, R. (2026). *Migrating our Messages API to Rust*. Anthropic. https://www.anthropic.com/research/migrating-api-to-rust
+- Sumner, J. (2026). *Rewriting Bun in Rust*. Bun Blog. https://bun.com/blog/bun-in-rust

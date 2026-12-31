@@ -32,3 +32,6 @@ ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-pa
 
 ## voters-turn-down-data-centres-two-suppliers-fall-21.fr.md (backlog)
 ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match voters-turn-down-data-centres-two-suppliers-fall-21.md
+
+## ai-daily-digest-for-4-november-2026.fr.md (backlog)
+ok: 13 headings, 135 paragraphs and 73 source URLs match ai-daily-digest-for-4-november-2026.md

@@ -26,3 +26,6 @@ ok: 5 headings, 11 paragraphs, 5 list items and 5 source URLs match hpe-spent-it
 
 ## ai-daily-digest-for-4-december-2026.zh.md (backlog)
 ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md
+
+## one-approval-became-two-payments-after-an-agent-crash.zh.md (backlog)
+ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md

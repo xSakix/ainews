@@ -22,3 +22,7 @@ Reviewed Gilly's full paper, Google's price sheet, Ant's model card, Weng's tech
 ## Translation notes
 ok: 11 headings, 162 paragraphs and 118 source URLs match ai-daily-digest-for-31-december-2026.md
 ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match what-a-coding-agent-hears-when-you-press-ctrl-c.md
+
+## LinkedIn edition
+
+Len jedna z 24 štúdií zisťovala zdravotné znevýhodnenie. Nine section teasers. 1 checked, 0 with problems.

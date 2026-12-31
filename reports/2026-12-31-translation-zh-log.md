@@ -23,3 +23,6 @@ ok: 6 headings, 27 paragraphs and 22 source URLs match the-hidden-cost-of-a-codi
 
 ## hpe-spent-its-quarterly-ai-budget-in-one-month.zh.md (backlog)
 ok: 5 headings, 11 paragraphs, 5 list items and 5 source URLs match hpe-spent-its-quarterly-ai-budget-in-one-month.md
+
+## ai-daily-digest-for-4-december-2026.zh.md (backlog)
+ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md

@@ -9,3 +9,8 @@ ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match what-a-codin
 ## nist-gives-p-256-and-ed25519-one-year-before-it-disallows.nl.md (missing)
 ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives-p-256-and-ed25519-one-year-before-it-disallows.md
 
+## Run summary
+- Translated: 3 (missing: 3, stale: 0, backlog: 0)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 14

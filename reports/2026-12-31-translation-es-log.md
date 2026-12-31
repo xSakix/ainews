@@ -45,3 +45,9 @@ Source discrepancy preserved faithfully: the English article reports an average 
 
 ## drivers-sue-gas-chains-over-shared-ai-pricing-software.es.md (backlog)
 ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-gas-chains-over-shared-ai-pricing-software.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 108

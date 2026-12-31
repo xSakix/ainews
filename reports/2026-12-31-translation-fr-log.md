@@ -3,3 +3,6 @@
 ## ai-daily-digest-for-31-december-2026.fr.md (missing)
 ok: 11 headings, 162 paragraphs and 118 source URLs match ai-daily-digest-for-31-december-2026.md
 
+## what-a-coding-agent-hears-when-you-press-ctrl-c.fr.md (missing)
+ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match what-a-coding-agent-hears-when-you-press-ctrl-c.md
+

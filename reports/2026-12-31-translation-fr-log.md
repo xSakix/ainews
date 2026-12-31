@@ -29,3 +29,6 @@ ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match sandboxed-mo
 
 ## rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.fr.md (backlog)
 ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.md
+
+## voters-turn-down-data-centres-two-suppliers-fall-21.fr.md (backlog)
+ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match voters-turn-down-data-centres-two-suppliers-fall-21.md

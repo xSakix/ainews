@@ -33,3 +33,6 @@ ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pre
 ## ai-displaced-workers-take-longer-to-find-new-jobs.nl.md (backlog)
 ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-displaced-workers-take-longer-to-find-new-jobs.md
 English source refers to Pierfrancesco Mei with "her colleague" ("Mei and her colleague Jessica Rindels"); translated faithfully as "haar collega".
+
+## anthropics-s-1-pairs-fixed-compute-bills-with-customers.nl.md (backlog)
+ok: 6 headings, 18 paragraphs, 5 list items and 5 source URLs match anthropics-s-1-pairs-fixed-compute-bills-with-customers.md

@@ -29,3 +29,6 @@ ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-
 
 ## the-locks-that-held-and-the-machine-that-tested-them.es.md (backlog)
 ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-the-machine-that-tested-them.md
+
+## a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.es.md (backlog)
+ok: 6 headings, 21 paragraphs, 3 list items and 3 source URLs match a-gpu-checked-1-36-billion-tla-states-in-3-65-seconds.md

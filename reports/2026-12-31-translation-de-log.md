@@ -26,3 +26,6 @@ ok: 5 headings, 21 paragraphs, 3 list items and 3 source URLs match the-model-kn
 
 ## sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.de.md (backlog)
 ok: 6 headings, 15 paragraphs, 6 list items and 6 source URLs match sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.md
+
+## ai-daily-digest-for-27-november-2026.de.md (backlog)
+ok: 11 headings, 62 paragraphs, 2 list items and 67 source URLs match ai-daily-digest-for-27-november-2026.md

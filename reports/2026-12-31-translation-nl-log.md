@@ -36,3 +36,6 @@ English source refers to Pierfrancesco Mei with "her colleague" ("Mei and her co
 
 ## anthropics-s-1-pairs-fixed-compute-bills-with-customers.nl.md (backlog)
 ok: 6 headings, 18 paragraphs, 5 list items and 5 source URLs match anthropics-s-1-pairs-fixed-compute-bills-with-customers.md
+
+## a-language-model-proposed-safety-proofs-lean-checked.nl.md (backlog)
+ok: 6 headings, 20 paragraphs, 5 list items and 5 source URLs match a-language-model-proposed-safety-proofs-lean-checked.md

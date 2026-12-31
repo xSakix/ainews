@@ -18,3 +18,6 @@ No named major provider released a new flagship. One release slot. All slots fil
 ## English digest
 
 Reviewed Gilly's full paper, Google's price sheet, Ant's model card, Weng's technical account and the PyTorch engineering report. Gilly's sample cannot estimate disability prevalence. The hardware and classifier figures are developer measurements. Court filings do not identify use of AI systematically.
+
+## Translation notes
+ok: 11 headings, 162 paragraphs and 118 source URLs match ai-daily-digest-for-31-december-2026.md

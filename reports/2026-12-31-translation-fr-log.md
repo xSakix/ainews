@@ -35,3 +35,6 @@ ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match voters-turn-
 
 ## ai-daily-digest-for-4-november-2026.fr.md (backlog)
 ok: 13 headings, 135 paragraphs and 73 source URLs match ai-daily-digest-for-4-november-2026.md
+
+## frontier-models-lose-track-of-changing-state-in-long-contexts.fr.md (backlog)
+ok: 5 headings, 16 paragraphs, 4 list items and 4 source URLs match frontier-models-lose-track-of-changing-state-in-long-contexts.md

@@ -14,3 +14,7 @@ All nine desk briefings arrived. Reddit was inaccessible. Video coverage rests o
 | TriDrake | Builder | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
 
 No named major provider released a new flagship. One release slot. All slots filled.
+
+## English digest
+
+Reviewed Gilly's full paper, Google's price sheet, Ant's model card, Weng's technical account and the PyTorch engineering report. Gilly's sample cannot estimate disability prevalence. The hardware and classifier figures are developer measurements. Court filings do not identify use of AI systematically.

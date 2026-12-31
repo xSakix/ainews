@@ -14,3 +14,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 132
+
+## ai-daily-digest-for-5-december-2026.zh.md (backlog)
+ok: 11 headings, 61 paragraphs and 51 source URLs match ai-daily-digest-for-5-december-2026.md

@@ -42,3 +42,6 @@ ok: 6 headings, 20 paragraphs, 5 list items and 5 source URLs match a-language-m
 
 ## after-a-copilot-rollout-office-staff-reached-more-colleagues.nl.md (backlog)
 ok: 5 headings, 16 paragraphs, 6 list items and 6 source URLs match after-a-copilot-rollout-office-staff-reached-more-colleagues.md
+
+## ai-daily-digest-for-21-october-2026.nl.md (backlog)
+ok: 12 headings, 272 paragraphs and 87 source URLs match ai-daily-digest-for-21-october-2026.md

@@ -17,3 +17,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 
 ## ai-daily-digest-for-27-november-2026.nl.md (backlog)
 ok: 11 headings, 62 paragraphs, 2 list items and 67 source URLs match ai-daily-digest-for-27-november-2026.md
+
+## ai-daily-digest-for-26-november-2026.nl.md (backlog)
+ok: 11 headings, 69 paragraphs, 3 list items and 68 source URLs match ai-daily-digest-for-26-november-2026.md

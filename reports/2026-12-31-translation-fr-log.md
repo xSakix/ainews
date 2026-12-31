@@ -23,3 +23,6 @@ ok: 11 headings, 62 paragraphs, 2 list items and 67 source URLs match ai-daily-d
 
 ## ai-daily-digest-for-26-november-2026.fr.md (backlog)
 ok: 11 headings, 69 paragraphs, 3 list items and 68 source URLs match ai-daily-digest-for-26-november-2026.md
+
+## sandboxed-models-found-a-way-to-talk.fr.md (backlog)
+ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match sandboxed-models-found-a-way-to-talk.md

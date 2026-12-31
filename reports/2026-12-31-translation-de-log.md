@@ -38,3 +38,6 @@ ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match sandboxed-mo
 
 ## rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.de.md (backlog)
 ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.md
+
+## speed-to-power-beats-cheap-power-for-ai-data-centres.de.md (backlog)
+ok: 4 headings, 12 paragraphs, 8 list items and 8 source URLs match speed-to-power-beats-cheap-power-for-ai-data-centres.md

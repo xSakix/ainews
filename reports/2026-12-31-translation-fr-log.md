@@ -14,3 +14,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 50
+
+## sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.fr.md (backlog)
+ok: 6 headings, 15 paragraphs, 6 list items and 6 source URLs match sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.md

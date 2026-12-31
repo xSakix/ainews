@@ -32,3 +32,6 @@ ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval
 
 ## ai-daily-digest-for-3-december-2026.zh.md (backlog)
 ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md
+
+## the-locks-that-held-and-the-machine-that-tested-them.zh.md (backlog)
+ok: 4 headings, 17 paragraphs and 14 source URLs match the-locks-that-held-and-the-machine-that-tested-them.md

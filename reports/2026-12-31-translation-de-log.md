@@ -44,3 +44,9 @@ ok: 4 headings, 12 paragraphs, 8 list items and 8 source URLs match speed-to-pow
 
 ## researchers-find-a-portable-goal-code-inside-an-llm.de.md (backlog)
 ok: 5 headings, 17 paragraphs, 4 list items and 4 source URLs match researchers-find-a-portable-goal-code-inside-an-llm.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 88

@@ -44,3 +44,9 @@ ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match freshworks-h
 
 ## ai-daily-digest-for-3-november-2026.fr.md (backlog)
 ok: 13 headings, 157 paragraphs and 77 source URLs match ai-daily-digest-for-3-november-2026.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 40

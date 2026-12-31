@@ -17,3 +17,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 
 ## sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.fr.md (backlog)
 ok: 6 headings, 15 paragraphs, 6 list items and 6 source URLs match sap-weighs-10-000-job-cuts-while-its-cloud-business-grows.md
+
+## ai-daily-digest-for-27-november-2026.fr.md (backlog)
+ok: 11 headings, 62 paragraphs, 2 list items and 67 source URLs match ai-daily-digest-for-27-november-2026.md

@@ -17,3 +17,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 
 ## ai-daily-digest-for-6-december-2026.es.md (backlog)
 ok: 10 headings, 55 paragraphs and 54 source URLs match ai-daily-digest-for-6-december-2026.md
+
+## ai-daily-digest-for-4-december-2026.es.md (backlog)
+ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-december-2026.md

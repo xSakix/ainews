@@ -9,3 +9,8 @@ ok: 3 headings, 10 paragraphs, 3 list items and 3 source URLs match why-a-coding
 ## daniel-lemire-stops-taking-pull-requests-from-outsiders.fr.md (missing)
 ok: 5 headings, 18 paragraphs, 12 list items and 12 source URLs match daniel-lemire-stops-taking-pull-requests-from-outsiders.md
 
+## Run summary
+- Translated: 3 (missing: 3, stale: 0, backlog: 0)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 50

@@ -26,3 +26,6 @@ ok: 5 headings, 21 paragraphs, 4 list items and 4 source URLs match sandboxed-mo
 
 ## rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.nl.md (backlog)
 ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-passed-98-of-tests-but-matched-a-quarter-of-traffic.md
+
+## poisoned-pretraining-data-can-become-agent-code-execution.nl.md (backlog)
+ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pretraining-data-can-become-agent-code-execution.md

@@ -23,3 +23,6 @@ ok: 12 headings, 111 paragraphs and 70 source URLs match ai-daily-digest-for-4-d
 
 ## one-approval-became-two-payments-after-an-agent-crash.es.md (backlog)
 ok: 5 headings, 23 paragraphs, 7 list items and 7 source URLs match one-approval-became-two-payments-after-an-agent-crash.md
+
+## ai-daily-digest-for-3-december-2026.es.md (backlog)
+ok: 12 headings, 167 paragraphs and 136 source URLs match ai-daily-digest-for-3-december-2026.md

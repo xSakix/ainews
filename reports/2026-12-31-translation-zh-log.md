@@ -17,3 +17,6 @@ ok: 5 headings, 19 paragraphs, 13 list items and 13 source URLs match nist-gives
 
 ## ai-daily-digest-for-5-december-2026.zh.md (backlog)
 ok: 11 headings, 61 paragraphs and 51 source URLs match ai-daily-digest-for-5-december-2026.md
+
+## the-hidden-cost-of-a-coding-agent-harness.zh.md (backlog)
+ok: 6 headings, 27 paragraphs and 22 source URLs match the-hidden-cost-of-a-coding-agent-harness.md

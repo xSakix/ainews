@@ -26,3 +26,7 @@ ok: 4 headings, 12 paragraphs, 3 list items and 3 source URLs match what-a-codin
 ## LinkedIn edition
 
 Len jedna z 24 štúdií zisťovala zdravotné znevýhodnenie. Nine section teasers. 1 checked, 0 with problems.
+
+## Daily cover
+
+Classroom illustration reviewed at final crop. OK static/images/digests/2026-12-31.jpg (407545 bytes).

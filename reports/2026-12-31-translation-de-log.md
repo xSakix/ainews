@@ -41,3 +41,6 @@ ok: 4 headings, 15 paragraphs, 3 list items and 3 source URLs match rust-port-pa
 
 ## speed-to-power-beats-cheap-power-for-ai-data-centres.de.md (backlog)
 ok: 4 headings, 12 paragraphs, 8 list items and 8 source URLs match speed-to-power-beats-cheap-power-for-ai-data-centres.md
+
+## researchers-find-a-portable-goal-code-inside-an-llm.de.md (backlog)
+ok: 5 headings, 17 paragraphs, 4 list items and 4 source URLs match researchers-find-a-portable-goal-code-inside-an-llm.md

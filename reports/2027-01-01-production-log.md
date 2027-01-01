@@ -18,3 +18,6 @@ No new qualifying major-provider model release in the releases desk window. Grok
 ## English digest
 
 Opened the CRS review, Federal Reserve minutes, River release, Nightwatch setup and Raschka’s architecture survey. Survey findings concern specific age groups and jobs. River's compute cost is an estimate; Nightwatch did not measure code quality. No independent rate of Claude refusals is available.
+
+## Translation notes
+ok: 11 headings, 123 paragraphs and 134 source URLs match ai-daily-digest-for-1-january-2027.md

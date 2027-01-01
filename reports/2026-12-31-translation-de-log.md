@@ -59,3 +59,6 @@ ok: 6 headings, 16 paragraphs, 8 list items and 8 source URLs match token-spend-
 
 ## the-same-answer-can-hide-a-different-belief.de.md (backlog)
 ok: 6 headings, 21 paragraphs, 4 list items and 4 source URLs match the-same-answer-can-hide-a-different-belief.md
+
+## bank-of-england-puts-ais-uk-productivity-gain-at-half-a-percent.de.md (backlog)
+ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match bank-of-england-puts-ais-uk-productivity-gain-at-half-a-percent.md

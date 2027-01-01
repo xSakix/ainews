@@ -50,3 +50,9 @@ ok: 11 headings, 86 paragraphs and 101 source URLs match ai-daily-digest-for-2-d
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 122
+
+## Run summary
+- Translated: 0 (missing: 0, stale: 0, backlog: 0)
+- Skipped: 10
+- Recent queue remaining: 0
+- Backlog remaining: 122

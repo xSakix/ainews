@@ -65,3 +65,6 @@ ok: 5 headings, 12 paragraphs, 5 list items and 5 source URLs match bank-of-engl
 
 ## why-irrelevant-context-changes-a-models-answer.de.md (backlog)
 ok: 4 headings, 18 paragraphs, 5 list items and 5 source URLs match why-irrelevant-context-changes-a-models-answer.md
+
+## metr-finds-anthropics-progress-doubled-key-proof-redacted.de.md (backlog)
+ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match metr-finds-anthropics-progress-doubled-key-proof-redacted.md

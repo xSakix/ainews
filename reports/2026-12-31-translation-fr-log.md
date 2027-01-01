@@ -79,3 +79,6 @@ Source English post duplicates the bold lead sentence verbatim as body text in i
 
 ## ai-writing-worked-better-when-it-felt-worse.fr.md (backlog)
 ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match ai-writing-worked-better-when-it-felt-worse.md
+
+## what-teams-pay-for-ai-coding-tools-and-what-they-get.fr.md (backlog)
+ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match what-teams-pay-for-ai-coding-tools-and-what-they-get.md

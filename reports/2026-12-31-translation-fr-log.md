@@ -63,3 +63,6 @@ ok: 4 headings, 24 paragraphs and 12 source URLs match ai-daily-digest-for-27-oc
 
 ## anthropics-s-1-pairs-fixed-compute-bills-with-customers.fr.md (backlog)
 ok: 6 headings, 18 paragraphs, 5 list items and 5 source URLs match anthropics-s-1-pairs-fixed-compute-bills-with-customers.md
+
+## a-language-model-proposed-safety-proofs-lean-checked.fr.md (backlog)
+ok: 6 headings, 20 paragraphs, 5 list items and 5 source URLs match a-language-model-proposed-safety-proofs-lean-checked.md

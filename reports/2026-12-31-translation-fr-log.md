@@ -69,3 +69,6 @@ ok: 6 headings, 20 paragraphs, 5 list items and 5 source URLs match a-language-m
 
 ## after-a-copilot-rollout-office-staff-reached-more-colleagues.fr.md (backlog)
 ok: 5 headings, 16 paragraphs, 6 list items and 6 source URLs match after-a-copilot-rollout-office-staff-reached-more-colleagues.md
+
+## ai-suppliers-fell-faster-than-their-biggest-spenders.fr.md (backlog)
+ok: 5 headings, 12 paragraphs, 7 list items and 7 source URLs match ai-suppliers-fell-faster-than-their-biggest-spenders.md

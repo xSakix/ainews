@@ -71,3 +71,9 @@ ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match metr-finds-a
 
 ## harmless-false-facts-can-make-a-model-broadly-misaligned.de.md (backlog)
 ok: 4 headings, 16 paragraphs, 4 list items and 4 source URLs match harmless-false-facts-can-make-a-model-broadly-misaligned.md
+
+## Run summary
+- Translated: 7 (missing: 0, stale: 0, backlog: 7)
+- Skipped: 3
+- Recent queue remaining: 0
+- Backlog remaining: 81

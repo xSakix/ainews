@@ -60,3 +60,6 @@ ok: 5 headings, 15 paragraphs, 7 list items and 7 source URLs match why-ai-layof
 
 ## london-rail-face-scan-trial-yields-no-alert-led-arrests.nl.md (backlog)
 ok: 2 headings, 12 paragraphs, 8 table rows and 1 source URLs match london-rail-face-scan-trial-yields-no-alert-led-arrests.md
+
+## openai-adds-shared-spaces-and-team-tasks.nl.md (backlog)
+ok: 1 headings, 8 paragraphs, 6 table rows and 5 source URLs match openai-adds-shared-spaces-and-team-tasks.md

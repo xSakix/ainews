@@ -57,3 +57,6 @@ ok: 5 headings, 22 paragraphs, 3 list items and 3 source URLs match planning-age
 
 ## why-ai-layoffs-have-not-yet-shown-up-in-the-job-market.nl.md (backlog)
 ok: 5 headings, 15 paragraphs, 7 list items and 7 source URLs match why-ai-layoffs-have-not-yet-shown-up-in-the-job-market.md
+
+## london-rail-face-scan-trial-yields-no-alert-led-arrests.nl.md (backlog)
+ok: 2 headings, 12 paragraphs, 8 table rows and 1 source URLs match london-rail-face-scan-trial-yields-no-alert-led-arrests.md

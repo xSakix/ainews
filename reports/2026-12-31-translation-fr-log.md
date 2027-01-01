@@ -57,3 +57,6 @@ ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pre
 ## ai-displaced-workers-take-longer-to-find-new-jobs.fr.md (backlog)
 ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-displaced-workers-take-longer-to-find-new-jobs.md
 Source English text refers to Pierfrancesco Mei with the pronoun "her" ("Mei and her colleague Jessica Rindels"); translated neutrally in French ("sa collègue Jessica Rindels").
+
+## ai-daily-digest-for-27-october-2026.fr.md (backlog)
+ok: 4 headings, 24 paragraphs and 12 source URLs match ai-daily-digest-for-27-october-2026.md

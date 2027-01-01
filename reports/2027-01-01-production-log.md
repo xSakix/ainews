@@ -26,3 +26,7 @@ ok: 4 headings, 11 paragraphs, 3 list items and 3 source URLs match the-answer-a
 ## LinkedIn edition
 
 V USA slabne nábor mladých ľudí v profesiách vystavených AI. Nine section teasers. 1 checked, 0 with problems.
+
+## Daily cover
+
+Office doorway illustration reviewed at final crop. OK static/images/digests/2027-01-01.jpg (394380 bytes).

@@ -53,3 +53,7 @@ ok: 13 headings, 157 paragraphs and 77 source URLs match ai-daily-digest-for-3-n
 
 ## poisoned-pretraining-data-can-become-agent-code-execution.fr.md (backlog)
 ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pretraining-data-can-become-agent-code-execution.md
+
+## ai-displaced-workers-take-longer-to-find-new-jobs.fr.md (backlog)
+ok: 6 headings, 16 paragraphs, 4 list items and 4 source URLs match ai-displaced-workers-take-longer-to-find-new-jobs.md
+Source English text refers to Pierfrancesco Mei with the pronoun "her" ("Mei and her colleague Jessica Rindels"); translated neutrally in French ("sa collègue Jessica Rindels").

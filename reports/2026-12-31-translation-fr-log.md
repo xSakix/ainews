@@ -60,3 +60,6 @@ Source English text refers to Pierfrancesco Mei with the pronoun "her" ("Mei and
 
 ## ai-daily-digest-for-27-october-2026.fr.md (backlog)
 ok: 4 headings, 24 paragraphs and 12 source URLs match ai-daily-digest-for-27-october-2026.md
+
+## anthropics-s-1-pairs-fixed-compute-bills-with-customers.fr.md (backlog)
+ok: 6 headings, 18 paragraphs, 5 list items and 5 source URLs match anthropics-s-1-pairs-fixed-compute-bills-with-customers.md

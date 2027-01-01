@@ -72,3 +72,7 @@ ok: 5 headings, 16 paragraphs, 6 list items and 6 source URLs match after-a-copi
 
 ## ai-suppliers-fell-faster-than-their-biggest-spenders.fr.md (backlog)
 ok: 5 headings, 12 paragraphs, 7 list items and 7 source URLs match ai-suppliers-fell-faster-than-their-biggest-spenders.md
+
+## ai-daily-digest-for-23-october-2026.fr.md (backlog)
+ok: 12 headings, 133 paragraphs and 124 source URLs match ai-daily-digest-for-23-october-2026.md
+Source English post duplicates the bold lead sentence verbatim as body text in items 8-15 of ## Research (translated faithfully per fidelity rule 1).

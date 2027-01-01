@@ -56,3 +56,6 @@ ok: 5 headings, 19 paragraphs, 6 list items and 6 source URLs match when-clean-d
 
 ## token-spend-tracks-who-uses-agents-not-what-gets-shipped.de.md (backlog)
 ok: 6 headings, 16 paragraphs, 8 list items and 8 source URLs match token-spend-tracks-who-uses-agents-not-what-gets-shipped.md
+
+## the-same-answer-can-hide-a-different-belief.de.md (backlog)
+ok: 6 headings, 21 paragraphs, 4 list items and 4 source URLs match the-same-answer-can-hide-a-different-belief.md

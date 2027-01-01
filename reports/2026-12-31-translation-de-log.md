@@ -53,3 +53,6 @@ ok: 5 headings, 17 paragraphs, 4 list items and 4 source URLs match researchers-
 
 ## when-clean-data-activates-a-hidden-backdoor.de.md (backlog)
 ok: 5 headings, 19 paragraphs, 6 list items and 6 source URLs match when-clean-data-activates-a-hidden-backdoor.md
+
+## token-spend-tracks-who-uses-agents-not-what-gets-shipped.de.md (backlog)
+ok: 6 headings, 16 paragraphs, 8 list items and 8 source URLs match token-spend-tracks-who-uses-agents-not-what-gets-shipped.md

@@ -68,3 +68,6 @@ ok: 4 headings, 18 paragraphs, 5 list items and 5 source URLs match why-irreleva
 
 ## metr-finds-anthropics-progress-doubled-key-proof-redacted.de.md (backlog)
 ok: 6 headings, 14 paragraphs, 6 list items and 6 source URLs match metr-finds-anthropics-progress-doubled-key-proof-redacted.md
+
+## harmless-false-facts-can-make-a-model-broadly-misaligned.de.md (backlog)
+ok: 4 headings, 16 paragraphs, 4 list items and 4 source URLs match harmless-false-facts-can-make-a-model-broadly-misaligned.md

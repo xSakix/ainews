@@ -82,3 +82,9 @@ ok: 5 headings, 16 paragraphs, 5 list items and 5 source URLs match ai-writing-w
 
 ## what-teams-pay-for-ai-coding-tools-and-what-they-get.fr.md (backlog)
 ok: 6 headings, 15 paragraphs, 5 list items and 5 source URLs match what-teams-pay-for-ai-coding-tools-and-what-they-get.md
+
+## Run summary
+- Translated: 10 (missing: 0, stale: 0, backlog: 10)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 30

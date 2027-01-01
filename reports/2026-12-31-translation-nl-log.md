@@ -54,3 +54,6 @@ ok: 12 headings, 272 paragraphs and 87 source URLs match ai-daily-digest-for-21-
 
 ## planning-agents-acted-before-checking-whether-they-could.nl.md (backlog)
 ok: 5 headings, 22 paragraphs, 3 list items and 3 source URLs match planning-agents-acted-before-checking-whether-they-could.md
+
+## why-ai-layoffs-have-not-yet-shown-up-in-the-job-market.nl.md (backlog)
+ok: 5 headings, 15 paragraphs, 7 list items and 7 source URLs match why-ai-layoffs-have-not-yet-shown-up-in-the-job-market.md

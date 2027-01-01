@@ -63,3 +63,9 @@ ok: 2 headings, 12 paragraphs, 8 table rows and 1 source URLs match london-rail-
 
 ## openai-adds-shared-spaces-and-team-tasks.nl.md (backlog)
 ok: 1 headings, 8 paragraphs, 6 table rows and 5 source URLs match openai-adds-shared-spaces-and-team-tasks.md
+
+## Run summary
+- Translated: 4 (missing: 0, stale: 0, backlog: 4)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 0

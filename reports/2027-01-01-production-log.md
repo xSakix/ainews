@@ -1,0 +1,16 @@
+# Production log — 1 January 2027
+
+All nine desks reported. Reddit unavailable; video results from descriptions. Search covered prior English posts and briefing URLs across the year boundary. Kimi's Bedrock access and the fresh state registrations are developments in previously reported stories.
+
+| Candidate | Slot | Substance | Consequence | Tension | Novelty | Fit | Total | Lens |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| Junior employment | Work | 2 | 2 | 1 | 1 | 2 | 8 | Consequence |
+| River base weights | Releases | 2 | 1 | 1 | 2 | 1 | 7 | Capability |
+| Fed minutes | Work | 2 | 2 | 0 | 1 | 2 | 7 | Consequence |
+| Nightwatch on Mac | Builder | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Raschka’s architecture survey | Reading | 2 | 1 | 0 | 1 | 1 | 5 | Practice |
+| Korean workplace panel | Work | 1 | 1 | 0 | 1 | 2 | 5 | Consequence |
+| Sparrow | Builder | 1 | 1 | 1 | 1 | 1 | 5 | Practice |
+| Xing | Release | 1 | 1 | 0 | 1 | 1 | 4 | Capability |
+
+No new qualifying major-provider model release in the releases desk window. Grok coverage concerns beta pricing; Kimi concerns availability on Bedrock. One release slot, all slots filled. Korean workplace panel is observational and predates widespread generative AI adoption.

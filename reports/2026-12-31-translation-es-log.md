@@ -51,3 +51,9 @@ ok: 5 headings, 14 paragraphs, 6 list items and 6 source URLs match drivers-sue-
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 108
+
+## Run summary
+- Translated: 0 (missing: 0, stale: 0, backlog: 0)
+- Skipped: 10
+- Recent queue remaining: 0
+- Backlog remaining: 108

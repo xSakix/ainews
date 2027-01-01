@@ -66,3 +66,6 @@ ok: 6 headings, 18 paragraphs, 5 list items and 5 source URLs match anthropics-s
 
 ## a-language-model-proposed-safety-proofs-lean-checked.fr.md (backlog)
 ok: 6 headings, 20 paragraphs, 5 list items and 5 source URLs match a-language-model-proposed-safety-proofs-lean-checked.md
+
+## after-a-copilot-rollout-office-staff-reached-more-colleagues.fr.md (backlog)
+ok: 5 headings, 16 paragraphs, 6 list items and 6 source URLs match after-a-copilot-rollout-office-staff-reached-more-colleagues.md

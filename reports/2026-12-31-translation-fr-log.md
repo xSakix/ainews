@@ -50,3 +50,6 @@ ok: 13 headings, 157 paragraphs and 77 source URLs match ai-daily-digest-for-3-n
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 40
+
+## poisoned-pretraining-data-can-become-agent-code-execution.fr.md (backlog)
+ok: 6 headings, 18 paragraphs, 4 list items and 5 source URLs match poisoned-pretraining-data-can-become-agent-code-execution.md

@@ -14,3 +14,7 @@ All nine desks reported. Reddit unavailable; video results from descriptions. Se
 | Xing | Release | 1 | 1 | 0 | 1 | 1 | 4 | Capability |
 
 No new qualifying major-provider model release in the releases desk window. Grok coverage concerns beta pricing; Kimi concerns availability on Bedrock. One release slot, all slots filled. Korean workplace panel is observational and predates widespread generative AI adoption.
+
+## English digest
+
+Opened the CRS review, Federal Reserve minutes, River release, Nightwatch setup and Raschka’s architecture survey. Survey findings concern specific age groups and jobs. River's compute cost is an estimate; Nightwatch did not measure code quality. No independent rate of Claude refusals is available.

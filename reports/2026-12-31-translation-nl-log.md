@@ -51,3 +51,6 @@ ok: 12 headings, 272 paragraphs and 87 source URLs match ai-daily-digest-for-21-
 - Skipped: 0
 - Recent queue remaining: 0
 - Backlog remaining: 4
+
+## planning-agents-acted-before-checking-whether-they-could.nl.md (backlog)
+ok: 5 headings, 22 paragraphs, 3 list items and 3 source URLs match planning-agents-acted-before-checking-whether-they-could.md

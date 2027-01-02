@@ -9,3 +9,8 @@ ok: 4 headings, 11 paragraphs, 4 list items and 4 source URLs match the-speech-d
 ## china-s-draft-ai-law-would-let-officials-order-an-ai-system.de.md (missing)
 ok: 6 headings, 17 paragraphs, 5 list items and 5 source URLs match china-s-draft-ai-law-would-let-officials-order-an-ai-system.md
 
+## Run summary
+- Translated: 3 (missing: 3, stale: 0, backlog: 0)
+- Skipped: 0
+- Recent queue remaining: 0
+- Backlog remaining: 81

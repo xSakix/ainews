@@ -27,3 +27,7 @@ ok: 4 headings, 11 paragraphs, 4 list items and 4 source URLs match the-speech-d
 ## LinkedIn edition
 
 Microsoft zdražil predplatené kredity Copilot o 25 %. Nine section teasers. 1 checked, 0 with problems.
+
+## Daily cover
+
+Balanced prepaid and individual tokens; reviewed final crop. OK static/images/digests/2027-01-02.jpg (307005 bytes).

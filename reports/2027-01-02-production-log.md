@@ -15,3 +15,7 @@ All nine research desks reported. Reddit access was limited. Anthropic’s confi
 | Qwen Audio | Release | 1 | 1 | 0 | 1 | 1 | 4 | Capability |
 
 Alibaba released a new hosted image model and audio family. Two release slots; all slots filled. Microsoft’s partner page showed its heading only; reseller documentation corroborates the exact terms.
+
+## English digest
+
+Opened Microsoft's partner notice, Universal.cloud's purchasing guide, QwenCloud's pricing and model pages, Srinath et al.'s paper, Arcee's announcement, the code-vad paper and Ronacher's account. The price examples are arithmetic using list rates. Code-vad's development set helped tune the detector; its real-world results favour Silero. Survey outcomes are self-reported.

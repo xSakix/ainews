@@ -22,3 +22,4 @@ Opened Microsoft's partner notice, Universal.cloud's purchasing guide, QwenCloud
 
 ## Translation notes
 ok: 10 headings, 118 paragraphs and 116 source URLs match ai-daily-digest-for-2-january-2027.md
+ok: 4 headings, 11 paragraphs, 4 list items and 4 source URLs match the-speech-detector-that-heard-singing.md

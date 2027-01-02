@@ -19,3 +19,6 @@ Alibaba released a new hosted image model and audio family. Two release slots; a
 ## English digest
 
 Opened Microsoft's partner notice, Universal.cloud's purchasing guide, QwenCloud's pricing and model pages, Srinath et al.'s paper, Arcee's announcement, the code-vad paper and Ronacher's account. The price examples are arithmetic using list rates. Code-vad's development set helped tune the detector; its real-world results favour Silero. Survey outcomes are self-reported.
+
+## Translation notes
+ok: 10 headings, 118 paragraphs and 116 source URLs match ai-daily-digest-for-2-january-2027.md

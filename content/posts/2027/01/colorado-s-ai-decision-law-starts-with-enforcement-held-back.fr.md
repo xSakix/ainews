@@ -1,0 +1,62 @@
++++
+title = "Au Colorado, la loi sur les décisions par IA démarre avec un sursis"
+slug = "au-colorado-loi-decisions-par-ia-demarre-avec-un-sursis"
+description = "À compter du 1er janvier, les entreprises qui laissent un logiciel noter des candidats à l'emploi, des emprunteurs ou des locataires au Colorado doivent les en informer, leur fournir une explication après un refus et, lorsque c'est raisonnable, un réexamen humain. La loi plus large de 2024 a été abrogée avant son entrée en vigueur, et le procureur général a indiqué qu'il attendrait plusieurs mois avant d'agir."
+tags = ["policy", "business"]
+date = 2027-01-01T03:27:32+01:00
+draft = false
++++
+
+Le 3 mai 2024, Robert Rodriguez, chef de la majorité au Sénat du Colorado, a demandé à ses collègues d'adopter un projet de loi sur l'intelligence artificielle. « Je sais que… c'est une politique effrayante, parce que nous vivons une époque effrayante sur le plan technologique », a-t-il déclaré. Il n'a pas prétendu que le projet de loi était complet. « Ce projet de loi contient-il tout ce que je voulais ? Non, il a débuté avec un champ de technologies envisagées bien plus large… Au cœur de ce texte se trouve la discrimination à haut risque. »
+
+L'assemblée législative l'a adopté, et le gouverneur Jared Polis l'a promulgué deux semaines plus tard « avec des réserves ». Dans sa lettre accompagnant la promulgation, il a écrit qu'il était « préoccupé par l'impact que cette loi pourrait avoir sur un secteur qui alimente des avancées technologiques essentielles dans tout notre État, tant pour les consommateurs que pour les entreprises ».
+
+Cette loi n'est jamais entrée en vigueur. Les législateurs l'ont reportée à juin 2026, puis l'ont abrogée pour en rédiger une autre, avec Robert Rodriguez de nouveau parmi les principaux auteurs. Jared Polis a promulgué le texte de remplacement le 14 mai 2026, et celui-ci entre en vigueur aujourd'hui, le 1er janvier 2027. Il s'applique aux décisions prises à compter de cette date concernant l'emploi, la scolarité, le logement, les prêts, l'assurance, les soins de santé ou les prestations publiques d'une personne, lorsqu'un logiciel traitant des données personnelles les a influencées de manière substantielle.
+
+## Ce qui est dû à un candidat refusé
+
+La loi qualifie ce logiciel de technologie de prise de décision automatisée. Elle couvre tout outil qui calcule une prédiction, un score, un classement ou une recommandation servant à prendre ou à orienter une décision concernant une personne. Le fabricant n'a pas besoin de le présenter comme de l'intelligence artificielle. Les correcteurs orthographiques, calculatrices, bases de données et pare-feu en sont exclus, tout comme certains outils qui se contentent de résumer ou de trier des informations destinées à être lues par un humain.
+
+Les candidats à l'emploi résidant au Colorado ainsi que les salariés sont considérés comme des consommateurs au sens de la loi. Une entreprise qui utilise un outil visé par le texte doit les en informer avant que celui-ci n'influence une décision, un avis affiché bien en évidence suffisant à remplir cette obligation. Si la décision est défavorable à la personne, l'entreprise dispose de 30 jours pour décrire en langage clair ce qui a été décidé et le rôle joué par l'outil. Elle doit également expliquer comment obtenir davantage d'informations, notamment le nom de l'outil, son développeur ainsi que les types et sources de données personnelles utilisées, dans la mesure où le développeur les a fournis.
+
+La personne peut ensuite demander à consulter et à corriger des données personnelles factuellement inexactes, et demander qu'un humain réexamine la décision. La loi définit le rôle de cet examinateur avec un certain soin. Il doit disposer de l'autorité nécessaire pour annuler la décision, avoir reçu une formation, examiner les éléments de preuve directs pertinents et ne pas « s'en remettre par défaut au résultat du système ». Ce droit est assorti d'une condition : le réexamen est dû « dans la mesure où il est commercialement raisonnable ».
+
+Les services du procureur général ont adopté en novembre des règles détaillées, qui entrent en vigueur le 14 janvier. Selon Michael Hoog, avocat au Colorado qui a suivi chaque version du texte, ces règles présument qu'un score ou un classement portant sur une personne a influencé de manière substantielle une décision dès lors que quelqu'un l'a consulté ou utilisé pour réduire la sélection. L'entreprise peut tenter de réfuter cette présomption. L'avis envoyé après un refus n'a pas à indiquer les motifs principaux ni le score, bien qu'une personne puisse obtenir son score en demandant ses données. Une entreprise dispose de dix jours pour accuser réception d'une demande de réexamen et de 45 jours pour y répondre, avec une prolongation possible. Michael Hoog indique également qu'une entreprise confrontée à de nombreuses contestations visant un même outil peut justifier un refus en démontrant qu'elle a examiné un échantillon aléatoire suffisamment large pour que davantage d'éléments ne changent pas le résultat.
+
+## Ce qu'exigeait la loi de 2024
+
+La loi abrogée s'articulait autour de la discrimination. Elle imposait aux développeurs et aux utilisateurs de systèmes à haut risque de faire preuve d'une diligence raisonnable pour protéger les personnes contre les risques connus ou prévisibles de discrimination. Le texte présumait qu'un utilisateur d'un tel système avait satisfait à cette obligation s'il remplissait plusieurs conditions, notamment gérer les risques au moyen d'un programme dédié, réaliser des analyses d'impact, réexaminer chaque déploiement une fois par an et publier une déclaration sur les systèmes utilisés. Développeurs et utilisateurs devaient également signaler au procureur général les risques ou cas de discrimination dans un délai de 90 jours.
+
+Le texte de remplacement abandonne cette obligation de diligence et les programmes qui l'entouraient. Il demande aux développeurs de fournir aux entreprises utilisant leurs outils une documentation portant sur les usages prévus, les limites connues, les catégories de données d'entraînement et la manière dont un humain doit examiner les résultats. Les deux parties doivent conserver des dossiers pendant au moins trois ans. Dans les grandes lignes, les contrôles internes ont cédé la place à l'information et aux recours pour la personne concernée. Michael Hoog décrit la nouvelle version comme plus étroite dans ce qu'elle exige et plus large dans les acteurs qu'elle vise, sans aucune exemption pour les petites entreprises.
+
+Les recours pour discrimination ne disparaissent pas. La nouvelle loi maintient les droits existants au titre du Colorado Anti-Discrimination Act et d'autres textes. Elle précise qu'un développeur ou un utilisateur peut être tenu responsable en vertu de la législation antidiscrimination pour une décision que l'outil a influencée de manière substantielle, la faute étant partagée entre eux, et elle rend nulles les clauses contractuelles qui tentent de transférer à l'autre partie sa propre part de responsabilité.
+
+## Qui peut agir, et quand
+
+Seul le procureur général peut faire appliquer les obligations d'information et les droits des consommateurs, et la loi ne crée aucun nouveau droit d'agir en justice. Une infraction est assimilée à une pratique commerciale trompeuse. Jusqu'en 2030, une entreprise en mesure de corriger une infraction reçoit un avis et dispose de 60 jours pour s'y conformer, sauf si elle a enfreint la loi sciemment ou de manière répétée.
+
+Un délai supplémentaire s'ajoute. Dans une lettre datée du 11 décembre, le procureur général Phil Weiser a indiqué que ses services n'engageraient aucune mesure d'exécution au titre de la loi pendant les trois premiers mois suivant l'entrée en vigueur des règles, selon le cabinet d'avocats Moore & Van Allen, qui situe la fin de cette période aux alentours du 14 avril. La Cloud Security Alliance, une organisation professionnelle, avertit qu'il s'agit d'un choix en matière de poursuites et non d'une immunité juridique : un comportement survenu durant cette fenêtre reste probablement une infraction qu'une action ultérieure pourrait viser. Phil Weiser quitte en outre ses fonctions ce mois-ci.
+
+Une ordonnance judiciaire est venue compliquer la situation. En avril, xAI, l'entreprise d'IA d'Elon Musk, a intenté un procès pour bloquer la loi de 2024 de l'État, et le ministère américain de la Justice s'est joint à la procédure. Le procureur général a accepté une ordonnance lui interdisant de faire appliquer la loi de 2024 ou son texte de remplacement pour des faits survenus jusqu'à 14 jours après que le tribunal se serait prononcé sur une demande de suspension formulée par xAI. Aucune décision de ce type n'a été rendue. xAI a retiré sa plainte le 18 décembre et le ministère de la Justice a fait de même le 23 décembre, tous deux sans préjudice, ce qui leur laisse la liberté d'engager une nouvelle action. Aucun des comptes rendus cités ici n'indique ce qu'il reste de l'ordonnance d'avril maintenant que l'affaire est close.
+
+## La Californie démarre le même jour
+
+Les entreprises soumises à la loi californienne sur la protection de la vie privée doivent également se conformer dès aujourd'hui à des règles sur les décisions automatisées, y compris en matière de recrutement. La définition californienne est plus étroite. Elle vise les technologies qui remplacent ou remplacent en grande partie la prise de décision humaine, ce que les règles décrivent comme l'utilisation d'un résultat sans l'intervention d'un humain qui le comprend, le met en balance avec d'autres informations et dispose de l'autorité nécessaire pour le modifier.
+
+Dans ce périmètre, la Californie accorde aux personnes un droit que le Colorado ne prévoit pas : la possibilité de refuser l'utilisation de l'outil avant qu'il ne leur soit appliqué. Ce droit comporte des exceptions. Une entreprise n'est notamment pas tenue de le proposer si elle offre un recours auprès d'un humain habilité à infirmer la décision. Les outils de recrutement et d'admission qui se bornent à évaluer la capacité d'une personne à effectuer le travail ou à suivre le programme sont également exemptés, à condition qu'ils soient efficaces à cette fin et ne pratiquent pas de discrimination illégale.
+
+Au Colorado, le premier compte à rebours peut déjà avoir commencé. Un résident écarté d'un emploi aujourd'hui par un outil couvert par la loi doit recevoir une explication au plus tard le 31 janvier, soit plus de deux semaines après l'entrée en vigueur des règles détaillées et plus de deux mois avant la mi-avril.
+
+## Références
+
+- California Privacy Protection Agency. *CCPA Updates, Cyber, Risk, ADMT, and Insurance Regulations: Text of Regulations*. https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf
+- Cloud Security Alliance AI Safety Initiative (2026). *Colorado's Final ADMT and Chatbot Rules: What Deployers Face in 2027*. https://labs.cloudsecurityalliance.org/research/csa-research-note-colorado-admt-chatbot-final-rules-20261222/
+- Colorado General Assembly (2024). *SB24-205: Consumer Protections for Artificial Intelligence*. https://leg.colorado.gov/bills/sb24-205
+- Colorado General Assembly (2025). *SB25B-004: Increase Transparency for Algorithmic Systems*. https://leg.colorado.gov/bills/sb25b-004
+- Colorado General Assembly (2026). *SB26-189: Automated Decision-Making Technology*. https://leg.colorado.gov/bills/sb26-189
+- Hoog, M. (2026). *Colorado SB 26-189 Guide: What to Do Before January 1, 2027*. https://hooglaw.com/ai-compliance/
+- Hoog, M. (2026). *Colorado's Final AI Rules: Lighter Notices, a Wider Net*. https://hooglaw.com/ai-compliance/colorado-final-ai-rules-adopted.html
+- Hoog, M. (2026). *When Can Colorado Enforce Its AI Law?* https://hooglaw.com/ai-compliance/colorado-ai-law-enforcement-stay-final-rules.html
+- Moore & Van Allen (2026). *Colorado's AI Law: Lawsuits Exit, Compliance Enters*. https://www.legal500.com/intelligence/united-states/privacy/colorados-ai-law-lawsuits-exit-compliance-enters
+- Sealover, E. (2024). *"With reservations," Polis signs landmark AI regulation bill*. https://tsscolorado.com/with-reservations-polis-signs-landmark-ai-regulation-bill/
+- X.AI LLC (2026). *Notice of Dismissal Without Prejudice, X.AI LLC v. Weiser*. https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.31.0.pdf

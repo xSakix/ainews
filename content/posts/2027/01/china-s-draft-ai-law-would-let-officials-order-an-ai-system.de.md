@@ -1,0 +1,60 @@
++++
+title = "Chinas KI-Gesetzentwurf: Behörden dürften KI-Systeme zerstören lassen"
+slug = "chinas-ki-gesetzentwurf-behoerden-ki-systeme-zerstoeren"
+description = "China hat den vollständigen Entwurf seines ersten umfassenden KI-Gesetzes veröffentlicht und bis zum 29. Januar zur öffentlichen Stellungnahme gestellt. Er erfasst Entwickler sowie ausländische Anbieter, nennt den Verlust menschlicher Kontrolle als abzuwendendes Risiko und lässt offen, für welche Systeme die strengsten Pflichten gelten sollen."
+tags = ["policy", "safety"]
+date = 2027-01-02T03:40:31+01:00
+draft = false
++++
+
+Wer bei Chinas erstem umfassenden Gesetz für künstliche Intelligenz mitreden möchte, kann noch die Post nutzen. Briefe gehen an die Kommission für Gesetzgebungsangelegenheiten des Ständigen Ausschusses des Nationalen Volkskongresses an der Adresse No. 1 West Qianmen Avenue in Peking. Auf den Umschlag sollen Absender deutlich und auf Chinesisch den Namen des Entwurfs sowie den Vermerk zur Einholung von Stellungnahmen schreiben. Stellungnahmen lassen sich auch online einreichen; die Frist endet am 29. Januar.
+
+Das Parlament veröffentlichte alle 81 Artikel des Entwurfs am 31. Dezember. Drei Tage zuvor hatte Justizministerin He Rong ihn den Abgeordneten zusammen mit der Begründung der Regierung vorgestellt; bis zum 31. Dezember war lediglich eine Zusammenfassung im Umlauf gewesen. Der vollständige Text zeigt, welche Pflichten auf KI-Entwickler und -Anbieter zukämen, welche Bußgelder drohten und wie der Staat in ein laufendes System eingreifen könnte. Es handelt sich um einen Entwurf für die erste Lesung, der sich noch ändern kann. NPC Observer, eine Website zur Beobachtung der chinesischen Gesetzgebung, rechnet mit drei Lesungen und einer Verabschiedung bis Ende 2027. Die im Folgenden zitierten Passagen sind aus dem Chinesischen übersetzt.
+
+Die Begründung beschreibt eine von fünf Stellen geleitete Arbeitsgruppe, darunter die Wirtschaftsplanungskommission, das Justizministerium und die Internetregulierungsbehörde, die Treffen mit lokalen Behörden, Unternehmen und Fachleuten abhielt. Zudem erklärt sie, warum der Entwurf stellenweise allgemein bleibt: Da KI-Technologie kurze Entwicklungszyklen durchlaufe, sich rasch weiterentwickle und in ganz unterschiedlichen Bereichen eingesetzt werde, schaffe der Entwurf einen Grundrahmen und lasse Spielraum für branchenspezifische Regeln.
+
+## Von Einzelregeln zu einem Gesetz
+
+China reguliert KI bereits, bislang meist für jeweils eine bestimmte Art von Dienst. NPC Observer nennt verbindliche Vorschriften der Internetregulierungsbehörde zu Empfehlungsalgorithmen (2021), synthetischen Medien (2022), generativen KI-Diensten (2023) und KI-Begleitern (2026) und geht davon aus, dass das Gesetz einige davon kodifizieren dürfte. Über ein nationales Gesetz wird seit Jahren diskutiert. Bereits 2017 brachte die Regierung ein solches Vorhaben ins Spiel. Der derzeitige Ständige Ausschuss machte es 2023 zu einem Schwerpunktprojekt, doch in den jährlichen Arbeitsplänen wurde es weiter als Reservevorhaben mit weiterem Forschungsbedarf geführt.
+
+Die Vorschriften von 2023 für generative KI zeigen, wie viel weiter der neue Text reicht. Sie gelten für Dienste, die der Öffentlichkeit in China angeboten werden, und nehmen Unternehmen, Universitäten und andere ausdrücklich aus, die die Technologie entwickeln oder nutzen, ohne sie öffentlich anzubieten. Der Entwurf hingegen gilt für Entwicklung, Bereitstellung und Nutzung von KI innerhalb Chinas. Er erfasst auch ausländische Organisationen und Personen, die KI in das Land hinein anbieten, und sieht vor, dass Aktivitäten im Ausland, die Chinas nationale Sicherheit oder die rechtmäßigen Interessen von Personen und Organisationen dort beeinträchtigen, rechtlich verfolgt werden können. Seine KI-Definition umfasst Technologien und Dienste, die mit einem gewissen Maß an Autonomie vorhersagen, erzeugen, empfehlen, entscheiden oder Aufgaben ausführen.
+
+## Pflichten und Bußgelder
+
+Artikel 8 legt fest, dass bei jeder KI-Tätigkeit sichergestellt sein muss, dass KI stets unter menschlicher Kontrolle bleibt. Artikel 52 macht daraus eine Pflicht für Entwickler und Anbieter: Sie müssen strenge Maßnahmen gegen vier Arten extremer Risiken ergreifen. Die erste ist der Kontrollverlust, „wie autonomes Entkommen und die Manipulation von Menschen“. Die übrigen sind die Verbreitung kontrollierter biologischer, chemischer, radiologischer und nuklearer Güter, die Durchführung oder Unterstützung hochautonomer Cyberangriffe sowie sonstige schwerwiegende Gefahren für die nationale Sicherheit, das öffentliche Interesse oder das menschliche Wohlergehen.
+
+Vor der Veröffentlichung eines Systems oder einer größeren Aktualisierung müsste ein Anbieter selbst prüfen, ob seine Schutzmechanismen funktionieren, und jedes dabei festgestellte erhebliche Risiko beheben. Anbieter müssten sicherheitsrelevante Protokolle aufbewahren, und erzeugte Inhalte müssten gekennzeichnet werden, wie es seit September 2025 geltende Kennzeichnungsvorschriften bereits vorschreiben. Netzwerkdienste, die KI einsetzen, bräuchten gemäß staatlichen Vorgaben eine strenge Sicherheitsbewertung ihrer Fähigkeit, die öffentliche Meinung zu beeinflussen und Menschen zu mobilisieren, sowie eine Anmeldung bei den Behörden. Anbieter von Agenten müssten Nutzer klar darüber informieren, wozu der Agent befugt ist und welche Risiken bestehen, und ihm rechtswidrige Handlungen verwehren. Für Agenten, die mit hoher Autonomie in der physischen Welt agieren, gelten zusätzliche Pflichten an öffentlichen Orten, in Wohnungen und am Arbeitsplatz.
+
+Ein Verstoß gegen die aufgeführten Sicherheitspflichten zieht zunächst eine Anordnung zur Behebung und eine Verwarnung nach sich. Weigert sich ein Unternehmen oder liegt ein schwerwiegender Fall vor, droht ein Bußgeld von bis zu 500.000 Yuan. Bei schwerwiegenden Folgen liegt der Rahmen zwischen 500.000 und 2 Millionen Yuan, in besonders schweren Fällen zwischen 2 Millionen und 10 Millionen Yuan. In dieser höchsten Stufe könnten Behörden zudem die Löschung von Daten anordnen, eine App oder Website schließen, die Geschäftslizenz entziehen oder das Unternehmen anweisen, „die künstliche Intelligenz abzuschalten oder zu zerstören“. Führungskräfte und andere unmittelbar Verantwortliche können persönlich mit einem Bußgeld von bis zu 1 Million Yuan belegt werden. Die Pflicht zur Selbstprüfung zählt nicht zu den Artikeln, die diese Strafvorschrift nennt. Ein späterer Artikel bestimmt, dass dort, wo der Entwurf keine Verwaltungsstrafe vorsieht, die Strafen anderer Gesetze gelten.
+
+Die Vorschriften von 2023 verweisen bei Strafen weitgehend auf andere Gesetze und sehen dort, wo diese schweigen, Verwarnungen, öffentliche Rügen und die Aussetzung des Dienstes vor. Der Entwurf führt einen eigenen Bußgeldkatalog ein.
+
+Eine weitere Befugnis setzt überhaupt keinen Verstoß voraus. Um einen plötzlichen, schwerwiegenden KI-Sicherheitsvorfall zu bewältigen, könnten Behörden im Rahmen eines vom Staatsrat genehmigten Notfallplans ein bestimmtes System unterbrechen, einzelne Funktionen aussetzen oder den Nutzerkreis einschränken.
+
+## Kritische KI muss noch definiert werden
+
+Die strengsten Pflichten gelten für sogenannte kritische KI. Der Entwurf unterscheidet dabei zwischen allgemeinen Systemen, die branchenübergreifend arbeiten und sich in andere Anwendungen einbauen lassen, und Systemen für einzelne Branchen. Deren Anbieter bräuchten eine Stelle für Sicherheitsmanagement mit einer benannten verantwortlichen Person, menschliche Aufsicht und Eingriffsmöglichkeiten sowie regelmäßige Schulungen der Beschäftigten. Vor der Einführung oder nach einem Upgrade, das Leistungsfähigkeit und Risiko erheblich verändert, müssten sie Sicherheitstests und eine Folgenabschätzung durchführen und den Regulierungsbehörden Bericht erstatten. Die Bewertung umfasst die Cybersicherheit sowie die Frage, ob menschliche Aufsicht und Notabschaltung funktionieren. Stellt ein Anbieter einen Dienst ein, müsste er dies 30 Tage im Voraus ankündigen.
+
+Welche Systeme dazu zählen, sagt der Entwurf nicht. Er beauftragt ein nationales Koordinierungsgremium damit, Regeln zu ihrer Bestimmung auszuarbeiten und dabei ihre Bedeutung für Wirtschaft und Gesellschaft, den Grad ihrer Entscheidungsautonomie sowie den möglichen Schaden eines Angriffs oder Ausfalls abzuwägen. Die Internetregulierungsbehörde und die Nationale Entwicklungs- und Reformkommission würden diese Regeln gemeinsam mit anderen Ressorts anwenden. Ein Unternehmen, das den Text heute liest, kann nicht erkennen, ob sein Modell darunterfiele.
+
+## Was der Entwurf Entwicklern und Nutzern bietet
+
+Ein großer Teil des Entwurfs dreht sich um Wachstum. Er stellt Unterstützung für Forschung, Rechenleistung, Daten, Training und Finanzierung in Aussicht und ermutigt Organisationen, KI in Management und Geschäftsentscheidungen einzusetzen. Entwickler und Anbieter dürfen Modelle mit rechtmäßig beschafften Daten trainieren und testen, wobei das Urheberrecht für geschützte Werke weiterhin gilt. Soweit Gesetz und Verträge nicht regeln, wem die Rechte an KI-Ergebnissen zustehen, fallen sie dem Nutzer zu. Ein Entwickler, der ein Modell oder eine Komponente kostenlos unter einer Open-Source-Lizenz veröffentlicht und deren Funktionen sowie Sicherheitsrisiken öffentlich beschreibt, kann von der Haftung für Schäden befreit werden, die andere damit verursachen, sofern er nicht vorsätzlich oder grob fahrlässig gehandelt hat.
+
+Eine Klausel betrifft alle, die Software für sich verhandeln oder einkaufen lassen. Was eine Person in einem zivilrechtlichen Geschäft über einen Agenten erklärt, gälte als ihre eigene Willenserklärung, sofern keine hinreichend starken Beweise diese Vermutung widerlegen.
+
+Für Beschäftigte enthält der Entwurf eine allgemeine Zusage. Der Staat würde im Zusammenhang mit KI gleichberechtigte Beschäftigung, faire Bezahlung und Ruhezeiten schützen, Anbietern und Nutzern untersagen, Arbeitnehmerrechte durch ihre Algorithmen zu beeinträchtigen, und die Auswirkungen von KI auf die Beschäftigung beobachten. Zudem fördert der Text den Einsatz von KI in Berufen mit Arbeitskräftemangel oder hohen Gefahren.
+
+Der Entwurf blickt auch nach außen. Verstößt ein Staat oder eine internationale Organisation gegen Völkerrecht und grundlegende Normen, indem er oder sie diskriminierende Verbote oder Beschränkungen gegen China im KI-Bereich verhängt und dessen Interessen schädigt, könnten chinesische Behörden im Gegenzug mit Sperren, Gegenmaßnahmen oder Beschränkungen reagieren. Der Artikel nennt kein Land beim Namen.
+
+## Wie es weitergeht
+
+Nach der Konsultation folgen weitere Lesungen; NPC Observer erwartet dabei eine zweite Runde öffentlicher Stellungnahmen. Der letzte der 81 Artikel besagt, dass das Gesetz an einem bestimmten Tag eines bestimmten Monats eines bestimmten Jahres in Kraft tritt – im veröffentlichten Entwurf sind alle drei Felder noch leer.
+
+## Quellen
+
+- Cyberspace Administration of China and others. *Interim Measures for the Management of Generative Artificial Intelligence Services* (in Chinese), 2023. https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+- Cyberspace Administration of China and others. *Measures for the Labelling of AI-Generated Synthetic Content* (in Chinese), 2025. https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm
+- National People's Congress Standing Committee. *Artificial Intelligence Law of the People's Republic of China (Draft)* (in Chinese), 2026. http://www.npc.gov.cn/flcaw/flca/ff808181a22bcb4901a2c618964b5329/attachment.pdf
+- NPC Observer. *China Solicits Public Comment on Draft Artificial Intelligence Law* (with the State Council's explanation of the draft), 2026. https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/
+- Wei, C., & Hu, T. *NPCSC Session Watch: AI, Criminal Procedure, Price Wars, Expressway Tolls, Teachers & Financial Regulation*, 2026. https://npcobserver.com/2026/12/23/china-npc-ai-criminal-procedure-finance-pricing-teaher-highway-law/
